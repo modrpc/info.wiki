@@ -11,7 +11,7 @@
 | [[나무위키 | https://namu.wiki/w/%ED%9A%8C%EA%B3%84%ED%95%99]], [[위키 | https://ko.wikipedia.org/wiki/%ED%9A%8C%EA%B3%84]], [[창업회계학교 | https://brunch.co.kr/magazine/account]]
 |-
 | style="text-align:right;" | 마케팅
-| 
+| [[나무위키 | https://namu.wiki/w/%EB%A7%88%EC%BC%80%ED%8C%85]], [[위키 | https://ko.wikipedia.org/wiki/%EB%A7%88%EC%BC%80%ED%8C%85]]
 |-
 | style="text-align:right;" | 기타관리
 | [[건축]], [[안전관리]], [[위생관리]]
@@ -19,6 +19,9 @@
 !colspan="2" | 투자
 |-
 !colspan="2" | 세금
+|-
+| style="text-align:right;" | 기본
+| '''[[국세청 세금관련 자료 | https://www.nts.go.kr/info/info_04_02.asp?minfoKey=MINF7120080211211607&top_code=&sub_code=&sleft_code=&ciphertext]]''' ([[생활세금 | https://github.com/mvcode/money/blob/master/2016%20%EC%83%9D%ED%99%9C%EC%84%B8%EA%B8%88%EC%8B%9C%EB%A6%AC%EC%A6%88.pdf]], [[세금절약 가이드 1|https://github.com/mvcode/money/blob/master/2016%20%EC%84%B8%EA%B8%88%EC%A0%88%EC%95%BD%EA%B0%80%EC%9D%B4%EB%93%9C%201.pdf]], [[세금절약 가이드 2 | https://github.com/mvcode/biz/money/master/2016%20%EC%84%B8%EA%B8%88%EC%A0%88%EC%95%BD%EA%B0%80%EC%9D%B4%EB%93%9C%202.pdf]], [[신규사업자 세금정보 | https://github.com/mvcode/biz/money/master/2016%20%EC%84%B8%EA%B8%88%EC%A0%88%EC%95%BD%EA%B0%80%EC%9D%B4%EB%93%9C%202.pdf]])
 |-
 !colspan="2" | 법
 |- 
