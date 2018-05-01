@@ -53,3 +53,6 @@
 * Ratio of a company's stock price to the company's earnings per share (EPS)
 * PER이 높으면 고평가, 낮으면 저평가
 
+= 투자 용어 =
+== 파생상품 (Derivatives) ==
+* Derivatives: securities that move in terms of one or more underlying assets (stock, bond, commodity, currency, index, interest rate)
