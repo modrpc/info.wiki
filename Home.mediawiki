@@ -1,6 +1,12 @@
 {| class="wikitable"
 !colspan="2"| 일반
 |-
+| style="text-align:right;" | 행정
+| 
+|-
+| style="text-align:right;" | 회계
+| 
+|-
 !colspan="2" | 사업
 |- 
 !colspan="2" | 투자
