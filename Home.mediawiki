@@ -20,7 +20,7 @@
 |-
 !colspan="2" | 투자
 |- 
-| style="text-align:right;" | 경제 기초
+| style="text-align:right;" | 경제
 | [[기초수학]], '''[[기초용어]]'''. [[금리]], [[환율]]
 |-
 | style="text-align:right;" | 투자 
