@@ -49,8 +49,11 @@
 | style="text-align:right;" | 헌법
 | 
 |-
-| style="text-align:right;" | 법률
-| [[민법]], [[형법]]
+| style="text-align:right;" | 민법
+| [[민법총칙]], [[재산법]], [[가족법]]
+|-
+| style="text-align:right;" | 형법
+| [[형사소송법]], [[노동법]]
 |-
 | style="text-align:right;" | 기타
 | [[법규명령]], [[조례]], [[행정규칙]]
