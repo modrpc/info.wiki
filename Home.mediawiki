@@ -62,5 +62,8 @@
 |-
 | style="text-align:right;" | 목포
 | [[목포투데이 |http://www.mokpotoday.com/default/index.php]]
+|-
+| style="text-align:right;" | 제과점
+| [[사업계획]]
 |}
 
