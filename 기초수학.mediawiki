@@ -1,0 +1,3 @@
+= 기초수학 =
+== 평균 ==
+* 산술/기하/조화평균:  [[http://www.statground.org/index.php?mid=FreeArticles&document_srl=1037]]
