@@ -1,30 +1,28 @@
-
-= 용어 =
-== 자산 (Assets), 부채 (Liability), 자본 (Equity) ==
+= 자산 (Assets), 부채 (Liability), 자본 (Equity) =
 * [[Equity|https://www.investopedia.com/terms/e/equity.asp]] = Assets - Liability
 
-== 재무재표 (Financial Statements) ==
+= 재무재표 (Financial Statements) =
 * [[Investopia|https://www.investopedia.com/terms/f/financial-statements.asp]], [[위키피디아|https://ko.wikipedia.org/wiki/%EC%9E%AC%EB%AC%B4%EC%A0%9C%ED%91%9C]]
 
-=== 재무상태표 aka 대차대조표 (Statement of Financial Position; Balance Sheet) ===
+== 재무상태표 aka 대차대조표 (Statement of Financial Position; Balance Sheet) ==
 * [[Investopia|https://www.investopedia.com/terms/b/balancesheet.asp]], [[위키피디아 | https://ko.wikipedia.org/wiki/%EC%9E%AC%EB%AC%B4%EC%83%81%ED%83%9C%ED%91%9C]]
 * 회사의 자본 (assets), 부채 (liabilities), shareholder's equity
 
-==== 유동비율 ====
+=== 유동비율 ===
 * =유동자산/유동비채
 * 단기 부채상환 능력 -- 기업도산은 대개 "유동부채"를 갚지 못해 도산함
 ** 유동자산: 현금, 예금, 외상판매대금, 재고자산 등 단시간 내에 자금화 할수 있거나 바로 사용할수 있는 자산
 
-==== 자기자본비율 ====
+=== 자기자본비율 ===
 * =순자산/자산
 ** 부채: 타인자본; 갚아야 하는 돈
 ** 순자산: 자기자본; (폐업하지 않는한) 갚지 않아도 되는 돈 -- 자본근, 이익잉여금, 주주 예탁금
 
-==== 단기유동성 ====
+=== 단기유동성 ===
 * =(현금.예금+금방~유가증권)/월간총매출액
 ** 월간총매출액 = 손익계산서의 연간매출액/12
 
-== 손익계산서 (P&L(Profit&Loss) Statement; Income Statement) ==
+= 손익계산서 (P&L(Profit&Loss) Statement; Income Statement) =
 * [[Investopia| https://www.investopedia.com/terms/p/plstatement.asp]], [[위키피디아 | https://ko.wikipedia.org/wiki/%EC%86%90%EC%9D%B5%EA%B3%84%EC%82%B0%EC%84%9C]]
 * aka '''income statement''', earning statement, revenue statement, statement of financial performance
 * 회사의 매출과 비용 관리 보고서
@@ -35,21 +33,22 @@
 ** '''법인세비용차감전 순이익''' = 영업이익 + 영업외수익 - 영업외비용
 ** '''당기순이익''' = 법인세비용차감전 순이익 - 법인세비용
 
-=== 현금흐름표 (Cash Flow Statement) ===
-=== 자본변동표   ===
+== 현금흐름표 (Cash Flow Statement) ==
 
-== Gross margin vs Net margin ==
+== 자본변동표 ==
+
+= Gross margin vs Net margin =
 * '''Gross (profit) margin''': Revenue - COGS (cost of goods sold)
 * '''Net (profit) margin''': Revenue - all business expenses (not simply COGS)
 
-== PBR (주가순자산비율) ==
+= PBR (주가순자산비율) =
 * P/B Ratio; Price-to-Book Ratio; Priice-Equity Ratio 
 * [[http://merrow.tistory.com/451]], [[https://www.investopedia.com/terms/p/price-to-bookratio.asp]]
 * PBR = 시가총액/순자산
 ** 회사의 자산 = 순자산 + 부채
 * PBR이 높으면 고평가, 낮으면 저평가
 
-== PER (주가수익비율) ==
+= PER (주가수익비율) =
 * P/E ratio; Price/Earnings Ratio
 * Ratio of a company's stock price to the company's earnings per share (EPS)
 * PER이 높으면 고평가, 낮으면 저평가
