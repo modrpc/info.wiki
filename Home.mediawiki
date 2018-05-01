@@ -17,6 +17,22 @@
 | [[건축]], [[안전관리]], [[위생관리]]
 |-
 !colspan="2" | 투자
+|- 
+| style="text-align:right;" | 기초
+| [[기초수학]], '''[[기초용어]]'''
+|-
+|- 
+| style="text-align:right;" | 경제
+| [[금리]], [[환율]]
+|-
+| style="text-align:right;" | 투자 
+|
+|-
+| style="text-align:right;" | Computational Finance 
+|
+|-
+| style="text-align:right;" | 부동산
+| 
 |-
 !colspan="2" | 세금
 |-
