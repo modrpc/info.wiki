@@ -1,14 +1,21 @@
 {| class="wikitable"
 !colspan="2"| 일반
 |-
+
+!colspan="2" | 사업
+|- 
 | style="text-align:right;" | 행정
 | 
 |-
 | style="text-align:right;" | 회계
 | 
 |-
-!colspan="2" | 사업
-|- 
+| style="text-align:right;" | 마케팅
+| 
+|-
+| style="text-align:right;" | 기타관리
+| [[건축]], [[안전관리]], [[위생관리]]
+|-
 !colspan="2" | 투자
 |-
 !colspan="2" | 세금
@@ -28,4 +35,14 @@
 
 = 세금 =
 
-= 법률 =
+= 법 =
+|- 
+| style="text-align:right;" | 헌법
+| 
+|-
+| style="text-align:right;" | 법률
+| [[민법]], [[형법]]
+|-
+| style="text-align:right;" | 기타
+| [[법규명령]], [[조례]], [[행정규칙]]
+|-
