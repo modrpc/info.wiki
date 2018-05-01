@@ -8,7 +8,7 @@
 | 
 |-
 | style="text-align:right;" | 회계
-| 
+| [[나무위키 | https://namu.wiki/w/%ED%9A%8C%EA%B3%84%ED%95%99]], [[위키 | https://ko.wikipedia.org/wiki/%ED%9A%8C%EA%B3%84]], [[창업회계학교 | https://brunch.co.kr/magazine/account]]
 |-
 | style="text-align:right;" | 마케팅
 | 
@@ -20,7 +20,7 @@
 |-
 !colspan="2" | 세금
 |-
-!colspan="2" | 법률
+!colspan="2" | 법
 |- 
 | style="text-align:right;" | 헌법
 | 
