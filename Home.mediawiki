@@ -6,7 +6,7 @@
 |-
 !colspan="2" | 사업
 |- 
-| style="text-align:right;" | 기초/행정
+| style="text-align:right;" | 기초
 | [[회사기초지식]], [[행자부 생활공감지도 | http://www.gmap.go.kr]], [[공무원 직급체계 | http://watchrabbit.tistory.com/200]]
 |-
 | style="text-align:right;" | 회계
@@ -15,7 +15,7 @@
 | style="text-align:right;" | 마케팅
 | [[나무위키 | https://namu.wiki/w/%EB%A7%88%EC%BC%80%ED%8C%85]], [[위키 | https://ko.wikipedia.org/wiki/%EB%A7%88%EC%BC%80%ED%8C%85]]
 |-
-| style="text-align:right;" | 기타관리
+| style="text-align:right;" | 관리
 | [[건축]], [[안전관리]], [[위생관리]]
 |-
 !colspan="2" | 투자
