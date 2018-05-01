@@ -21,6 +21,15 @@
 !colspan="2" | 세금
 |-
 !colspan="2" | 법률
+|- 
+| style="text-align:right;" | 헌법
+| 
+|-
+| style="text-align:right;" | 법률
+| [[민법]], [[형법]]
+|-
+| style="text-align:right;" | 기타
+| [[법규명령]], [[조례]], [[행정규칙]]
 |-
 !colspan="2" | 기타
 |}
@@ -36,13 +45,3 @@
 = 세금 =
 
 = 법 =
-|- 
-| style="text-align:right;" | 헌법
-| 
-|-
-| style="text-align:right;" | 법률
-| [[민법]], [[형법]]
-|-
-| style="text-align:right;" | 기타
-| [[법규명령]], [[조례]], [[행정규칙]]
-|-
