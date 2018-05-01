@@ -24,13 +24,10 @@
 | [[기초수학]], '''[[기초용어]]'''. [[금리]], [[환율]]
 |-
 | style="text-align:right;" | 투자 
-| [[채권]], [[주식]], [[옵션]], [[스왑]], [[선물]]
+| [[채권]], [[주식]], [[옵션]], [[스왑]], [[선물]], [[부동산]]
 |-
 | style="text-align:right;" | Computational Finance 
 |
-|-
-| style="text-align:right;" | 부동산
-| 
 |-
 !colspan="2" | 세금
 |-
