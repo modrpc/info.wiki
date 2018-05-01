@@ -61,9 +61,9 @@
 !colspan="2" | 기타
 |-
 | style="text-align:right;" | 목포
-| [[목포투데이 |http://www.mokpotoday.com/default/index.php]]
+| [[목포투데이 |http://www.mokpotoday.com/default/index.php]], [[사업계획]]
 |-
-| style="text-align:right;" | 제과점
-| [[사업계획]]
+| style="text-align:right;" | 생활
+| [[건강]], [[일본어]]
 |}
 
