@@ -1,2 +1,2 @@
 = 옵션 (Options) =
-* [[Technical indicators for optioni trading | https://www.investopedia.com/articles/active-trading/101314/top-technical-indicators-options-trading.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=13043773&utm_medium=email]]
+* [[Technical indicators for option trading | https://www.investopedia.com/articles/active-trading/101314/top-technical-indicators-options-trading.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=13043773&utm_medium=email]]
