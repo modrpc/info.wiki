@@ -1,7 +1,10 @@
 {| class="wikitable"
 !colspan="2"| 일반
 |-
-
+| style="text-align:right;" | 공통
+| [[학술정보서비스 (RISS) | http://www.riss.kr]], 
+ [[국가통계포털 (KOSIS) | http://www.kosis.kr]] [[프레젠테이션 서식| http://www.presentationmagazine.com]], [[Icons | http://www.thenounproject.com]]
+|-
 !colspan="2" | 사업
 |- 
 | style="text-align:right;" | 행정
