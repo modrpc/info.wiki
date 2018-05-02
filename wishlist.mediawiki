@@ -72,6 +72,11 @@
 * Bookshelf Speaker
 * Rocking Chair
 
+=== 사무실 ===
+* 실험장비
+** Linux box + Asus 27" monitor + IoT 실험 장비
+** Lenovo laptop + Docking station + 32" monitor
+
 == Development ==
 * 오사카 도톤보리 게 가게 같은 landmark  (큰 빵 모양 간판)
 * 피부과 치료
