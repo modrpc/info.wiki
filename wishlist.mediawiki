@@ -1,15 +1,9 @@
 = Essentials =
-== Clothing ==
+== 옷, 장신구 ==
 * Brooks Brothers Clarks Chino ($80)
 * Frye Oxford ($300)
 * Nordstrom Polo ($60)
-* Coach Belt ($150)
 * Rolex DateJust 36mm ($7000)
-
-== Fragrances ==
-* Creed Aventus
-* Creed Silver Water?
-* Chanel Egoiste Platinum
 
 == Gadgets/PC ==
 * iPhone 
@@ -31,7 +25,6 @@
 * Pilot Custom 74 F-nib (and Montblanc 145 Platinum EF-nib)
 * Parker Jotter Ballpoint Pen
 * Moleskine Large Ruled Hardcover + Cahier Small (EDC)
-* Hero 616 Fountain Pen
 * SouthWorth Linen Paper
 * Sailor Kiwakuro Ink
 
@@ -47,14 +40,6 @@
 * Oral-B Electric Toothbrush
 * Baxter of California Soap
 
-= Travel =
-* 75L Backpack
-* Camping Equipment
-* Sleeping Bag
-* Mattress (for sleeping in SUV)
-* Emergency Kits
-* Bose Portable Speaker
-* Large Duffel Bags -- for Clothes, etc.
 
 = Houses =
 == New York/New Jersey ==
@@ -68,9 +53,6 @@
 === Location ===
 * 잠원동 or 이촌동
 
-=== Cars ===
-* Porsche 911 Carrera ($100K)
-* Genesis G80 Sport
 
 === Room ===
 * Large Monitor
@@ -80,8 +62,7 @@
 
 == Mokpo ==
 === Cars ===
-* 기아 소렌토 (or 제네시스 SUV)
-* Genesis G80
+* 기아 소렌토
 
 === Room ===
 * Large Monitor
