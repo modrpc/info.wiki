@@ -7,7 +7,7 @@
 !colspan="2" | 사업
 |- 
 | style="text-align:right;" | 기초
-| [[회사기초지식]], [[행자부 생활공감지도 | http://www.gmap.go.kr]], [[공무원 직급체계 | http://watchrabbit.tistory.com/200]]
+| [[회사기초지식]], [[창업]], [[행자부 생활공감지도 | http://www.gmap.go.kr]], [[공무원 직급체계 | http://watchrabbit.tistory.com/200]]
 |-
 | style="text-align:right;" | 회계
 | [[나무위키 | https://namu.wiki/w/%ED%9A%8C%EA%B3%84%ED%95%99]], [[위키 | https://ko.wikipedia.org/wiki/%ED%9A%8C%EA%B3%84]], [[창업회계학교 | https://brunch.co.kr/magazine/account]]
