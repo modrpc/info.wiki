@@ -4,6 +4,8 @@
 ** 퇴직소득세
 ** 양도소득세
 
+[[https://github.com/modrpc/money/blob/master/tax/tax-cat.png]]
+
 
 = 종합소득세 (종소세) =
 * 개인의 각종 소득을 종합해 하나의 과세 단위로 보고 세금을 부과하는 누진세
