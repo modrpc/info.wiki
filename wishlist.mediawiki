@@ -14,10 +14,8 @@
 == Gadgets/PC ==
 * iPhone 
 * iPad Mini
-* Galaxy Tab S2 10"
-* Lenovo x240 (or Dell XPS 13 QHD or Surface Pro Laptop or MacBook Pro)
-* 4TB Portable Hard Drive
-* OTG 128GB Flash Drive
+* Lenovo x280
+* MacBook Pro
 * Bose Portable Speaker
 * Bose Headphone
 
