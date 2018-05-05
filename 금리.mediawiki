@@ -25,4 +25,4 @@
 ** compounded periodically
 *** e.g. annual nominal interest rate 5% compounded semiannually
 ** 그리고, 어느 시점에서든 nominal rate ''r''로 돈을 빌리거나 빌려줄수 있다고 가정하자.
-* 만약 period ''i''에 ''v''만큼의 돈을 받을수 있다고 하면,  '''present value of payoff of ''v'' to be made at time period ''i''''' is ''v(1+r)^{-i}''.
+* 만약 period ''i''에 ''v''만큼의 돈을 받을수 있다고 하면,  '''present value of payoff of ''v'' to be made at time period ''i''''' is '''''v(1+r)^{-i}'''''.
