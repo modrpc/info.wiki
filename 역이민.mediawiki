@@ -16,5 +16,7 @@
 == 운전면허 ==
 * 외국면허 교환발급: [[http://dl.koroad.or.kr/PAGE_license/view.jsp?code=101404]]
 ** 대신 미국 면허증을 맡겨놔야 함
+* 운전면허 갱신
+** [[http://dl.koroad.or.kr/PAGE_license/view.jsp?code=101407]]
 
 == 의료보험 ==
