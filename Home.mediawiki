@@ -7,7 +7,7 @@
 !colspan="2" | 사업
 |- 
 | style="text-align:right;" | 기초
-| [[회사기초지식]], '''[[창업]]''', [[행자부 생활공감지도 | http://www.gmap.go.kr]], [[공무원 직급체계 | http://watchrabbit.tistory.com/200]]
+| [[회사기초지식]], '''[[창업]]''', [[행자부 생활공감지도 | http://www.gmap.go.kr]] 
 |-
 | style="text-align:right;" | 회계
 | '''[[회계]]''' ([[나무위키 | https://namu.wiki/w/%ED%9A%8C%EA%B3%84%ED%95%99]], [[위키 | https://ko.wikipedia.org/wiki/%ED%9A%8C%EA%B3%84]]), [[창업회계학교 | https://brunch.co.kr/magazine/account]], [[전산세무회계|https://namu.wiki/w/%EC%A0%84%EC%82%B0%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84]]
@@ -19,7 +19,7 @@
 | 민법 ([[민법총칙]], [[재산법]], [[가족법]]), 형법 ([[형사소송법]], '''[[노동법]]'''), [[법규명령]], [[조례]], [[행정규칙]]
 |-
 | style="text-align:right;" | 관리/마케팅
-| [[건축]], [[안전관리]], [[위생관리]],  [[마케팅]] ([[나무위키 | https://namu.wiki/w/%EB%A7%88%EC%BC%80%ED%8C%85]], [[위키 | https://ko.wikipedia.org/wiki/%EB%A7%88%EC%BC%80%ED%8C%85]])
+| [[건축]], [[안전관리]], [[위생관리]],  [[마케팅]] ([[나무위키 | https://namu.wiki/w/%EB%A7%88%EC%BC%80%ED%8C%85]], [[위키 | https://ko.wikipedia.org/wiki/%EB%A7%88%EC%BC%80%ED%8C%85]]), [[공무원 직급체계 | http://watchrabbit.tistory.com/200]]
 |-
 !colspan="2" | 투자
 |- 
