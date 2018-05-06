@@ -6,30 +6,8 @@
 * Then, what? Should you be making decisions?
 * SNS -- everyone does that. Do you think SNS alone made it work?
 
-= 아이템 =
-== 아시아 빵 ==
-* 로티번 (roti bun), 85C 빵,딤섬집에서 파는 빵
-* 85C 타로빵: 
-** [[https://food52.com/recipes/36519-marble-taro-bread-like-85c-degrees-bakery]]
-** [[http://fromscratchmostly.com/from-scratch-mostly-home-page/taro-marble-bread-like-85-degree-bakery]]
-* 홋카이도 식빵: [[http://ladyandpups.com/2012/10/04/the-dreamiest-of-dreamy-milk-toast-eng]]
-* '''공장인력 2-3명 데리고 서울/일본/대만 견학'''
-* 블루베리 앙금 + 소보로 조각
-
-== 식사빵 ==
-* 뉴질랜드 고기빵/slider: 아침/브런치/점심 대용
-* Lobster roll 식으로 해산물이 들어간것
-* 오뚜기 고추참치를 빵에 넣은것?
-
-== Howto ==
 * Reverse Engineering: 푸드 스캐너, 음식 성분 분석기
 ** SCIO: [https://www.consumerphysics.com/myscio/order]
-
-== 벤치마킹 ==
-* 롯데 지하 백미당 소프트 아이스크림; 빙수
-* SF Tartine Bakery: [[http://www.tartinebakery.com/]]
-** Yelp: [[https://www.yelp.com/biz/tartine-bakery-and-cafe-san-francisco]]
-
 
 = 인테리어/외장 =
 * 바닥은 나무 마루로 바꿀것
@@ -48,6 +26,7 @@
 ** 아니면 on-demand version과 regular sales version
 * 자동화 기술: 계란 자동으로 까는 기계, 기타 등등
 * 어떻게 빵을 신선하게/따뜻하게 유지할수 있는지
+* '''공장인력 2-3명 데리고 서울/일본/대만 견학'''
 
 == Logo ==
 * 좀 더 고급스러운 로고로 바꿀것
