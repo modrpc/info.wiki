@@ -1,28 +1,27 @@
-= Basics =
-* Smooth take over
-** 법적 정당성
-** 주인의식 -- 잘 안 될 때에도 계속 지킬수 있는지?
-** employee 이탈하지 않도록
-** 집세도 이전에 비해 낮음
-** Then, what? Should you be making decisions?
-** SNS -- everyone does that. Do you think SNS alone made it work?
+= Takeover =
+* 법적 정당성
+* 주인의식 -- 잘 안 될 때에도 계속 지킬수 있는지?
+* employee 이탈하지 않도록
+* 집세도 이전에 비해 낮음
+* Then, what? Should you be making decisions?
+* SNS -- everyone does that. Do you think SNS alone made it work?
 
-== 아이템 ==
-=== 아시아 빵 ===
+= 아이템 =
+== 아시아 빵 ==
 * 로티번 (roti bun), 85C 빵,딤섬집에서 파는 빵
 * 85C 타로빵: 
 ** [[https://food52.com/recipes/36519-marble-taro-bread-like-85c-degrees-bakery]]
 ** [[http://fromscratchmostly.com/from-scratch-mostly-home-page/taro-marble-bread-like-85-degree-bakery]]
 * 홋카이도 식빵: [[http://ladyandpups.com/2012/10/04/the-dreamiest-of-dreamy-milk-toast-eng]]
-* '''공장인력 2-3명 데리고 대만 견학'''
+* '''공장인력 2-3명 데리고 서울/일본/대만 견학'''
 * 블루베리 앙금 + 소보로 조각
 
-=== 식사빵 ===
+== 식사빵 ==
 * 뉴질랜드 고기빵/slider: 아침/브런치/점심 대용
 * Lobster roll 식으로 해산물이 들어간것
 * 오뚜기 고추참치를 빵에 넣은것?
 
-=== Howto ===
+== Howto ==
 * Reverse Engineering: 푸드 스캐너, 음식 성분 분석기
 ** SCIO: [https://www.consumerphysics.com/myscio/order]
 
@@ -30,12 +29,6 @@
 * 롯데 지하 백미당 소프트 아이스크림; 빙수
 * SF Tartine Bakery: [[http://www.tartinebakery.com/]]
 ** Yelp: [[https://www.yelp.com/biz/tartine-bakery-and-cafe-san-francisco]]
-
-== 포장 등 기타 관련 기구 구입 ==
-* R. S. Hughes: [[https://www.rshughes.com/]]
-
-== 고객 연구 ==
-* Yelp등을 보고 무엇을 고객이 중요하게 생각하는지 연구
 
 
 = 인테리어/외장 =
@@ -64,6 +57,8 @@
 
 == 마케팅 ==
 * sns로 나오는 시간공지
+* Yelp등을 보고 무엇을 고객이 중요하게 생각하는지 연구
+
 
 
 = 경영 =
@@ -79,6 +74,9 @@
 * 지적재산권 보호 방법 생각할것
 * consolidate 
 * 계수관리: 철저히 수치로 계산할것. 품목당 생산수/판매수/ 자격/ 만드는 시간
+
+== 포장 등 기타 관련 기구 구입 ==
+* R. S. Hughes: [[https://www.rshughes.com/]]
 
 == 위생 관리 ==
 
