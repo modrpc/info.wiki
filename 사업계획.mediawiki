@@ -3,7 +3,6 @@
 
 == Basics ==
 * 오사카 crab 처럼 일종의 빵모양 간판 (명물로)
-* 바닥은 나무 마루로 바꿀것
 * Smooth take over
 ** 법적 정당성
 ** 주인의식 -- 잘 안 될 때에도 계속 지킬수 있는지?
@@ -12,24 +11,32 @@
 ** Then, what? Should you be making decisions?
 ** SNS -- everyone does that. Do you think SNS alone made it work?
 
+* sns로 나오는 시간공지
+
+
 == 아이템 ==
+=== 아시아 빵 ===
 * 로티번 (roti bun), 85C 빵,딤섬집에서 파는 빵
-* 뉴질랜드 고기빵/slider: 아침/브런치/점심 대용
 * 85C 타로빵: 
 ** [[https://food52.com/recipes/36519-marble-taro-bread-like-85c-degrees-bakery]]
 ** [[http://fromscratchmostly.com/from-scratch-mostly-home-page/taro-marble-bread-like-85-degree-bakery]]
 * 홋카이도 식빵: [[http://ladyandpups.com/2012/10/04/the-dreamiest-of-dreamy-milk-toast-eng]]
 * '''공장인력 2-3명 데리고 대만 견학'''
-** Reverse Engineering: 푸드 스캐너, 음식 성분 분석기
-** SCIO: [https://www.consumerphysics.com/myscio/order]
-* 롯데 지하 백미당 소프트 아이스크림; 빙수
-* sns로 나오는 시간공지
 * 블루베리 앙금 + 소보로 조각
 
+=== 식사빵 ===
+* 뉴질랜드 고기빵/slider: 아침/브런치/점심 대용
+* Lobster roll 식으로 해산물이 들어간것
+* 오뚜기 고추참치를 빵에 넣은것?
+
+=== Howto ===
+* Reverse Engineering: 푸드 스캐너, 음식 성분 분석기
+** SCIO: [https://www.consumerphysics.com/myscio/order]
+
 == 벤치마킹 ==
+* 롯데 지하 백미당 소프트 아이스크림; 빙수
 * SF Tartine Bakery: [[http://www.tartinebakery.com/]]
 ** Yelp: [[https://www.yelp.com/biz/tartine-bakery-and-cafe-san-francisco]]
-
 
 == 포장 등 기타 관련 기구 구입 ==
 * R. S. Hughes: [[https://www.rshughes.com/]]
@@ -46,8 +53,11 @@
 
 
 == 인테리어 ==
+* 바닥은 나무 마루로 바꿀것
 * 빵 만드는 공장 공개/유리로 (Boudin 과 같은 식으로)
 * 미국/유럽식 인테리어 참고 (pinterest)
+* 테이블, 의자는 고급스럽지만, 단단한것
+* 커피 냄새
 
 == 경영 ==
 * 제빵학원을 다닐것 (나중에 동료나 알게된 사람을 채용할수 있음)
