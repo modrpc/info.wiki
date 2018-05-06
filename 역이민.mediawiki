@@ -14,5 +14,7 @@
 * [[ 국내 거소 신고|http://overseas.mofa.go.kr/us-ko/brd/m_4478/view.do?seq=1110183&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=&page=1]]
 
 == 운전면허 ==
+* 외국면허 교환발급: [[http://dl.koroad.or.kr/PAGE_license/view.jsp?code=101404]]
+** 대신 미국 면허증을 맡겨놔야 함
 
 == 의료보험 ==
