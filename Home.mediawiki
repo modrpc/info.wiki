@@ -32,7 +32,7 @@
 !colspan="2" | 기타
 |-
 | style="text-align:right;" | 목포
-| [[목포투데이 |http://www.mokpotoday.com/default/index.php]], [[사업계획]]. [[todo]]
+| [[목포투데이 |http://www.mokpotoday.com/default/index.php]], [[사업계획]], [[recipe]], [[todo]]
 |-
 | style="text-align:right;" | 생활
 | [[역이민]], [[건강]], [[일본어]], [[여행]], [[wishlist]], [[bucketlist]]
