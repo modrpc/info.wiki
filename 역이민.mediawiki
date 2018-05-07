@@ -4,9 +4,17 @@
 * 재외국민등록: [[https://www.mofa.go.kr/www/pgm/m_3448/uss/overseas/overseas.do]]
 
 = 미국에서 할일 =
-== 신용카드, 은행계좌 ==
+== 신용카드 ==
+* Amazon card 남겨놓을것
+* Amex, Chase sapphire, Brooks brothers card, 그외 카드들 다 없앨것
+
+== 은행계좌 ==
+* BOA 하나만 놔둘것
+
 == Social Security ==
 == 401(k), IRA ==
+* Fidelity, empower-retirement, jpmorganfunds 한곳으로  roll over
+
 == 아파트 구입(?) ==
 
 
