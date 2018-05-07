@@ -2,6 +2,7 @@
 == Customer Tracking ==
 * 방문 통계
 * [[http://www.behavioranalyticsretail.com/7-technologies-to-track-people/]]
+* irisys: [[https://www.irisys.net/]]
 
 == 두가지 방법론 ==
 * Extremely accurate detection이 가능할 경우, 한 사람이 들어오면 하나의 process를 할당해서 계속 follow up
