@@ -1,0 +1,4 @@
+= Shop =
+== Customer Tracking ==
+* 방문 통계
+* [[http://www.behavioranalyticsretail.com/7-technologies-to-track-people/]]
