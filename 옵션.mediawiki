@@ -2,5 +2,5 @@
 * [[Technical indicators for option trading | https://www.investopedia.com/articles/active-trading/101314/top-technical-indicators-options-trading.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=13043773&utm_medium=email]]
 
 = Basics =
-* '''long''': long a security menas that you '''own''' the security through purchase, etc.
-* '''short''': short a security means that you '''dont own''' the security through selling, etc.
+* '''long''': position of ownership; long a security menas that you '''own''' the security through purchase, etc.
+* '''short''': short a security means that you sell the security without owning it.
