@@ -12,7 +12,9 @@
 = PER (주가수익비율) =
 * P/E ratio; Price/Earnings Ratio
 * Ratio of a company's stock price to the company's earnings per share (EPS)
-* PER이 높으면 고평가, 낮으면 저평가
+* PER이 높으면 고평가, 낮으면 저평가(?)  사실은 그 반대의 성향; 
+* '''PER''': more growth potential as perceived by investors
+** how much investors are willing to pay per doallar of earnings
 
 
 = 투자 용어 =
