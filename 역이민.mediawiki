@@ -18,7 +18,8 @@
 * Amex, Amazon, Brooks brothers card, 그외 카드들 다 없앨것
 
 == 은행계좌 ==
-* BOA 하나만 놔둘것
+* BOA를 없애고, Citibank로 바꿀것
+* Citibank credit card 좋은것으로 하나 발급
 
 == Social Security ==
 == 401(k), IRA ==
