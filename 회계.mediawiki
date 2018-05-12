@@ -20,13 +20,12 @@
 *** 판관비 (SG & A expenses; Selling, General, and Administrative Expenses): 판매비와 관리비
 **** 급여 (영업, 마케팅, 경영관리, 재무, 경영기획등, 판매영업이나 경영관리 지원활동 인력에 대한 인건비), 각종 수수료, 감가상각비
 
+** '''세전이익''' (법인세비용 차감 전 이익; Pre-tax Profit) = 영업이익 + 영업외수익 - 영업외비용
+*** 영업외수익: 금융수익, 기타수익
+*** 영업외비용: 금융비용, 기타비용
 
-** '''법인세비용차감전 순이익''' = 영업이익 + 영업외수익 - 영업외비용
-** '''당기순이익''' = 법인세비용차감전 순이익 - 법인세비용
-
-=== Gross margin vs Net margin ===
-* '''Gross (profit) margin''': Revenue - COGS (cost of goods sold)
-* '''Net (profit) margin''': Revenue - all business expenses (not simply COGS)
+** '''당기순이익''' (Net Income) =  세전이익 - 법인세비용
+*** 법인세비용
 
 
 == 재무상태표 aka 대차대조표 (Statement of Financial Position; Balance Sheet) ==
