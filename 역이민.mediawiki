@@ -22,7 +22,10 @@
 
 == Social Security ==
 == 401(k), IRA ==
-* Fidelity, empower-retirement, jpmorganfunds 한곳으로  roll over
+* Fidelity, empower-retirement, jpmorganfunds를 Vanguard 한곳으로 roll over
+* $100M 투자
+** IT, 500 Index Fund, REIT ETF, US Treasury Fund, Long Term Bond Index Fund 에 분산
+
 
 == 아파트 구입(?) ==
 
