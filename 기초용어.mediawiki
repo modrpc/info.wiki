@@ -2,12 +2,6 @@
 * [[Equity|https://www.investopedia.com/terms/e/equity.asp]] = Assets - Liability
 
 
-= PBR (주가순자산비율) =
-* P/B Ratio; Price-to-Book Ratio; Priice-Equity Ratio 
-* [[http://merrow.tistory.com/451]], [[https://www.investopedia.com/terms/p/price-to-bookratio.asp]]
-* PBR = 시가총액/순자산
-** 회사의 자산 = 순자산 + 부채
-* PBR이 높으면 고평가, 낮으면 저평가
 
 = PER (주가수익비율) =
 * P/E ratio; Price/Earnings Ratio
@@ -16,6 +10,12 @@
 * '''PER''': more growth potential as perceived by investors
 ** how much investors are willing to pay per doallar of earnings
 
+= PBR (주가순자산비율) =
+* P/B Ratio; Price-to-Book Ratio; Priice-Equity Ratio 
+* [[http://merrow.tistory.com/451]], [[https://www.investopedia.com/terms/p/price-to-bookratio.asp]]
+* PBR = 시가총액/순자산
+** 회사의 자산 = 순자산 + 부채
+* PBR이 높으면 고평가, 낮으면 저평가
 
 = 투자 용어 =
 == 파생상품 (Derivatives) ==
