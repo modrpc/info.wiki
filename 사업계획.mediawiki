@@ -6,12 +6,16 @@
 * 집세도 이전에 비해 낮음
 * Then, what? Should you be making decisions?
 * SNS -- everyone does that. Do you think SNS alone made it work?
+
 == 문답사항 ==
 * 종업원 현황
 ** 신상정보, 성격, 연봉정보, 보너스
 ** 회식횟수, 휴가 일정
+** 식사 관련
+
 * 세금정보
 ** 절세사항
+
 * 제과점 관련
 ** 협회가입, todo list
 
