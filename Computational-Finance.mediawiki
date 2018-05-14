@@ -3,4 +3,4 @@
 ** Pandas datareader: [[https://pandas-datareader.readthedocs.io/en/latest]]
 ** data sources: [[http://pandas-datareader.readthedocs.io/en/latest/remote_data.html]]
 ** 네이버 금융에서 data 가져오기 [[http://excelsior-cjh.tistory.com/109]]
-** 한국 주식분석 (Creon): [[http://excelsior-cjh.tistory.com/category/Python/주식분석]]
+** 한국 주식분석 (Creon): [[http://excelsior-cjh.tistory.com/category/Python/주식\ 분석]]
