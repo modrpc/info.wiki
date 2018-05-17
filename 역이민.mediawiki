@@ -23,6 +23,22 @@
 
 == 주식 사이트 ==
 * 비미국인 주식 capital gain tax: [[https://www.investopedia.com/ask/answers/06/nonusresidenttax.asp]]
+** [[http://international.schwab.com/public/international/pricing_services/us_tax]]
+```
+U.S. Tax for Foreign Investors
+Current American tax laws can be a powerful incentive for investing in the U.S. As a general rule, Non-U.S. citizens and residents  (foreign) )investors with no U.S. business operations are typically not obligated to file a U.S. tax return. Instead, when investing with Schwab as their broker-dealer (withholding agent) Schwab will withhold the required taxes on U.S. income and pay the IRS directly. Foreign investors who certify their non-U.S. citizen and resident status through filing required documentation (ex: W-8BEN form) may receive special tax treatment from U.S. tax authorities.
+
+Schwab foreign clients typically pay no U.S. capital gains on U.S. securities trades. And their dividends from non-U.S. (offshore) sources.
+
+Schwab foreign investors who are non-U.S residents and are a resident of a tax treaty country with a valid Form W-8BEN on file can receive tax rates on interest and dividend income from U.S. securities investments often at lower rates than U.S. residents. Other foreign investors generally pay a flat 30% withholding tax on interest and dividend income from U.S. securities investments. Also as a withholding agent, Schwab is required to report interest and dividend income from U.S. securities to the IRS and to the client on Form 1042-S.
+
+Please see IRS Publication 515 for more information on tax rates applicable to non-residents.
+
+U.S. Estate Tax for Foreign Investors
+Current U.S. estate tax laws also provide significant advantages to foreign investors. While foreign investors are subject to a low estate tax threshold of $60,000 on U.S. situated assets, certain asset classes—including non-U.S. registered mutual funds, U.S. treasury and government agency securities, and bonds and commercial paper—are exempt from U.S. estate taxes. Other assets are taxed progressively up to 55% above the $60,000 threshold.
+
+Please see IRS Publication 515 for more information on tax rates applicable to non-residents.
+```
 
 == Social Security ==
 == 401(k), IRA ==
