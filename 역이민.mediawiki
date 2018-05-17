@@ -21,6 +21,9 @@
 * BOA를 없애고, Citibank로 바꿀것
 * Citibank credit card 좋은것으로 하나 발급
 
+== 주식 사이트 ==
+* 비미국인 주식 capital gain tax: [[https://www.investopedia.com/ask/answers/06/nonusresidenttax.asp]]
+
 == Social Security ==
 == 401(k), IRA ==
 * Fidelity, empower-retirement, jpmorganfunds를 Vanguard 한곳으로 roll over
