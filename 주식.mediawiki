@@ -1,6 +1,7 @@
 = Basics =
 * '''금감원 DART 전자공시 시스템''': [[http://dart.fss.or.kr]]: 기업들이 공시하는 공식 정보 제공; 비상장된 기업정보까지 올라옴; 각 회사별 실적보고서, 주요 주주 주식현황, etc.
 * 한국거래소: KIND 전자공시 시스템: [[http://kind.krx.co.kr]]
+* 주식 세금: [[http://biz.chosun.com/site/data/html_dir/2018/02/11/2018021101792.html]]
 
 * 해외 증시 살피기 
 ** 아침출근길: "뉴욕마감" 검색
