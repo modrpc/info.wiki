@@ -5,9 +5,6 @@
 * 공공주택: [[http://portal.newplus.go.kr]]
 * 경매: [[http://www.courtauction.go.kr]]
 
-= 기타 =
-* [[오마이뉴스: 부동산 이야기 | http://www.ohmynews.com/NWS_Web/Issue/series_pg.aspx?srscd=0000010499]]
-* [[땅집고 | http://realty.chosun.com/]]
 
 == 인허가 진단 ==
 * [[http://www.gmap.go.kr/tcportal/lds/ldsMainPage.do]]
@@ -19,6 +16,11 @@
 * 부동산114: [[http://www.r114.com]]
 * 닥터아파트: [[http://www.drapt.com]]
 * 온나라 부동산정보 통합포털: [[http://www.onnara.go.kr]]
+
+== 기타 ==
+* [[오마이뉴스: 부동산 이야기 | http://www.ohmynews.com/NWS_Web/Issue/series_pg.aspx?srscd=0000010499]]
+* [[땅집고 | http://realty.chosun.com/]]
+
 
 = 관련서류 (부동산 서류의 정식명칭은 "공부서류") =
 * '''등기부등본''' (등기사항 전부증명서): 
