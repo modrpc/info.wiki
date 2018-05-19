@@ -5,6 +5,9 @@
 * 공공주택: [[http://portal.newplus.go.kr]]
 * 경매: [[http://www.courtauction.go.kr]]
 
+= 기타 =
+* [[오마이뉴스: 부동산 이야기 | http://www.ohmynews.com/NWS_Web/Issue/series_pg.aspx?srscd=0000010499]]
+* [[땅집고 | http://realty.chosun.com/]]
 
 == 인허가 진단 ==
 * [[http://www.gmap.go.kr/tcportal/lds/ldsMainPage.do]]
@@ -26,12 +29,8 @@
 * '''지적도''': 토지의 모양과 옆 토지와의 경계 확인
 * '''토지이용계획 확인서''': 토지를 원하는대로 이용하는데 제한이 없는지 확인 (개발 가능성을 살필때)
 
-= 부동산종합증명서 =
+== 부동산종합증명서 ==
 * 2014년 1/18부터 18종 공부서류를 '''부동산종합증명서''' 하나로 통합
-
-= 기타 =
-* [[오마이뉴스: 부동산 이야기 | http://www.ohmynews.com/NWS_Web/Issue/series_pg.aspx?srscd=0000010499]]
-** [[건폐율과 용적률이란? | http://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000338958]]
 
 = 용어 =
 == 저당권, 근저당권 ==
@@ -39,3 +38,6 @@
 * [[http://www.ohmynews.com/NWS_Web/view/at_pg.aspx?CNTN_CD=A0000383327]]
 * '''저당권''': 채무자 또는 제3자(물상보증인)가 채무의 담보로서 제공한 부동산을 채권자가 인도받지 않고서 그 목적물을 다만 관념상으로만 지배하여 채무의 변제가 없는 경우에 그 목적물로부터 우선변제를 받는 약정담보물권이다.
 * '''근저당권''': 계속적인 거래관계로부터 발생하는 불특정다수의 채권을 일정한 한도액까지 담보하기 위하여 설정하는 저당권이다. 근저당은 저당권과 유사한 개념인데 주로 은행과의 신용거래에서 이용된다. 
+
+== 건폐율, 용적율 ==
+* [[건폐율과 용적률이란? | http://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000338958]]
