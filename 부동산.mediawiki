@@ -5,7 +5,10 @@
 * 경매: [[http://www.courtauction.go.kr]]
 * 온나라 부동산정보 통합포털: [[http://www.onnara.go.kr]]
 
-= 부동산 시세 사이트 =
+== 인허가 진단 ==
+* [[http://www.gmap.go.kr/tcportal/lds/ldsMainPage.do]]
+
+== 부동산 시세 사이트 ==
 * '''호갱노노: [[https://hogangnono.com]]'''
 * 네이버 부동산: [[http://land.naver.com]]
 * 부동산뱅크: [[http://www.neonet.co.kr]]
