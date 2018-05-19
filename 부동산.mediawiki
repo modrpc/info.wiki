@@ -5,6 +5,9 @@
 * 공공주택: [[http://portal.newplus.go.kr]]
 * 경매: [[http://www.courtauction.go.kr]]
 
+== 부동산 관련법 ==
+* '''[[생활법령: 부동산/임대차|http://easylaw.go.kr/CSP/CsmSortRetrieveLst.laf?sortType=cate&csmAstSeq=3]]'''
+
 
 == 인허가 진단 ==
 * [[http://www.gmap.go.kr/tcportal/lds/ldsMainPage.do]]
