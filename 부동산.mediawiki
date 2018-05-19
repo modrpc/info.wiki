@@ -1,9 +1,10 @@
 = 웹사이트 =
+== 국토교통부 ==
 * 국토교통부: [[http://www.molit.go.kr]]
 * 토지이용규제정보서비스: [[http://luris.molit.go.kr]]
 * 공공주택: [[http://portal.newplus.go.kr]]
 * 경매: [[http://www.courtauction.go.kr]]
-* 온나라 부동산정보 통합포털: [[http://www.onnara.go.kr]]
+
 
 == 인허가 진단 ==
 * [[http://www.gmap.go.kr/tcportal/lds/ldsMainPage.do]]
@@ -14,6 +15,7 @@
 * 부동산뱅크: [[http://www.neonet.co.kr]]
 * 부동산114: [[http://www.r114.com]]
 * 닥터아파트: [[http://www.drapt.com]]
+* 온나라 부동산정보 통합포털: [[http://www.onnara.go.kr]]
 
 = 관련서류 (부동산 서류의 정식명칭은 "공부서류") =
 * '''등기부등본''' (등기사항 전부증명서): 
