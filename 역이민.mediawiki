@@ -34,6 +34,9 @@ States Tax Withholding and Reporting (Individuals) | https://www.irs.gov/pub/irs
 *** Please see IRS Publication 515 for more information on tax rates applicable to non-residents.
 
 == Social Security ==
+* [[https://www.ssa.gov/]]
+*
+
 == 401(k), IRA ==
 * Fidelity, empower-retirement, jpmorganfunds를 Vanguard 한곳으로 roll over
 * $100M 투자
