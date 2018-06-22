@@ -38,7 +38,7 @@ States Tax Withholding and Reporting (Individuals) | https://www.irs.gov/pub/irs
 
 == Social Security ==
 * [[https://www.ssa.gov/]]
-*
+
 
 == 401(k), IRA ==
 * Fidelity, empower-retirement, jpmorganfunds를 Vanguard 한곳으로 roll over
