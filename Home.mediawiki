@@ -31,8 +31,8 @@
 |-
 !colspan="2" | 기타
 |-
-| style="text-align:right;" | 목포
-| [[목포]], [[사업계획]], '''''[[benchmarking]]''''', '''[[technology]]''',  [[todo]]
+| style="text-align:right;" | 목포/미국
+| [[목포]], [[미국]], [[사업계획]], '''''[[benchmarking]]''''', '''[[technology]]''',  [[todo]]
 |-
 | style="text-align:right;" | 생활
 | [[역이민]], [[건강]], [[일본어]], [[여행]], [[wishlist]], [[bucketlist]]
