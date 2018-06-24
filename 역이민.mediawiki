@@ -2,8 +2,8 @@
 * 다음카페: [[http://cafe.daum.net/back2korea]]
 * 역이민 절차: [[http://blog.koreadaily.com/view/myhome.html?fod_style=B&med_usrid=jamesusj&cid=396823&fod_no=6]]
 * 재외국민등록: [[https://www.mofa.go.kr/www/pgm/m_3448/uss/overseas/overseas.do]]
-* '''재외동포 생활법령''': [[http://easylaw.go.kr/CSP/CsmMain.laf?csmSeq=1136]] (<u>[[PDF | https://github.com/modrpc/money/blob/master/law/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC.pdf]]</u>)
-* [[재외동포의 출입국과 법적지위에 관한 법령 | http://www.mofa.go.kr/www/brd/m_3454/view.do?seq=274435&srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&page=8]]
+** '''재외동포 생활법령''': [[http://easylaw.go.kr/CSP/CsmMain.laf?csmSeq=1136]] (<u>[[PDF | https://github.com/modrpc/money/blob/master/law/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC.pdf]]</u>)
+** [[재외동포의 출입국과 법적지위에 관한 법령 | http://www.mofa.go.kr/www/brd/m_3454/view.do?seq=274435&srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&page=8]]
 * 서울 글로벌 센터: [[http://www.global.seoul.go.kr]]
 
 = 시민권자 한국 거주 세무가이드 =
