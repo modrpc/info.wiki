@@ -8,11 +8,8 @@
 * Decide:
 ** 영주권 2년간 더 유지후 포기
 ** 시민권 따고 [[재외동포 비자 (F-4) | http://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1136&ccfNo=3&cciNo=2&cnpClsNo=2&menuType=onhunqna]] 로 한국에서 살기
-* 매경: 한국에 거주하는 미국시민권자와 영주권자를 위한 세무가이드
-** [[http://uberin.mk.co.kr/read.php?sc=51500129&year=2017&no=830437]]
-** [[http://uberin.mk.co.kr/read.php?sc=51500129&year=2017&no=847063]]
-** [[http://uberin.mk.co.kr/read.php?sc=51500129&year=2018&no=27816]]
-** [[http://uberin.mk.co.kr/read.php?sc=51500129&year=2018&no=42954]]
+* <u>'''IRS guide for International Taxpayers: [[https://www.irs.gov/individuals/international-taxpayers]]'''</u>
+* 매경: 한국에 거주하는 미국시민권자와 영주권자를 위한 세무가이드 ([[#1 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2017&no=830437]], [[#2 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2017&no=847063]], [[#3 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2018&no=27816]], [[#4 |http://uberin.mk.co.kr/read.php?sc=51500129&year=2018&no=42954]])
 * '''FATCA''':
 ** [[https://news.sbs.co.kr/news/endPage.do?news_id=N1002977216]]
 * 한국세금 vs 미국세금: [[http://blog.naver.com/PostView.nhn?blogId=dodonest&logNo=220640049809]]
