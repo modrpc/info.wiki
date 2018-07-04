@@ -4,15 +4,11 @@
 ** 퇴직소득세
 ** 양도소득세
 
-[[https://github.com/modrpc/money/blob/master/tax/tax-cat.png]]
-
 
 == 종합소득세 (종소세) ==
 * 개인의 각종 소득을 종합해 하나의 과세 단위로 보고 세금을 부과하는 누진세
 * 종합소득
 ** 금융소득 (이자소득, 배당소득), 사업 (부동산임대 포함), 근로소득, 연금소득, 기타소득
-
-[[https://github.com/modrpc/money/blob/master/tax/total-tax.png]]
 
 === 사업소득세 ===
 * 자신의 계산과 책임 아래 이뤄지는 반복적인 영리활동을 통해 벌어들인 돈
