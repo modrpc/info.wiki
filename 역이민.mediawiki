@@ -19,6 +19,7 @@
 * US Tax Service 업체: [[https://www.ustaxes.co.kr/index.php/personal/]]
 * [[시민권자의 한국근무시|http://ask.koreadaily.com/ask/ask_read.asp?qca_code=&cot_userid=&page=&qna_idx=22593&status=&branch=&searchOpt=&searchTxt=]]
 * '''[[Foreign Tax Credit for Individuals|https://www.irs.gov/publications/p514]]'''
+* CA tax: [[https://www.ftb.ca.gov/]]
 
 == 상속세 증여세 ==
 * [[e상속연구센터 | esangsok.com]]
