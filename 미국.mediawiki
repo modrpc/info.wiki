@@ -6,17 +6,23 @@
 ** [[재외동포의 출입국과 법적지위에 관한 법령 | http://www.mofa.go.kr/www/brd/m_3454/view.do?seq=274435&srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&page=8]]
 * 서울 글로벌 센터: [[http://www.global.seoul.go.kr]]
 
-= 시민권자 한국 거주 세무가이드 =
+= 미국 정부 기관 =
+* <u>[[서울 미대사관 | https://kr.usembassy.gov/embassy-consulate/seoul/]]</u>
+
+= 세금 =
 * Decide:
 ** 영주권 2년간 더 유지후 포기
 ** 시민권 따고 [[재외동포 비자 (F-4) | http://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1136&ccfNo=3&cciNo=2&cnpClsNo=2&menuType=onhunqna]] 로 한국에서 살기
+== 시민권자 한국 거주 세무가이드 ==
 * <u>'''[[IRS guide for International Taxpayers | https://www.irs.gov/individuals/international-taxpayers]]'''</u>
 * 매경: 한국에 거주하는 미국시민권자와 영주권자를 위한 세무가이드 ([[#1 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2017&no=830437]], [[#2 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2017&no=847063]], [[#3 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2018&no=27816]], [[#4 |http://uberin.mk.co.kr/read.php?sc=51500129&year=2018&no=42954]])
 ** [[한국거주 시민권자의 세금보고 | http://sundayjournalusa.com/2015/03/15/%ED%95%9C%EA%B5%AD%EC%97%90-%EA%B1%B0%EC%A3%BC%ED%95%98%EB%8A%94-%EB%AF%B8%EA%B5%AD%EC%8B%9C%EB%AF%BC%EA%B6%8C%EC%9E%90-%EC%98%81%EC%A3%BC%EA%B6%8C%EC%9E%90%EC%9D%98-%EC%84%B8%EA%B8%88-%EB%B3%B4/]]
 * '''FATCA''':
 ** [[https://news.sbs.co.kr/news/endPage.do?news_id=N1002977216]]
 * 한국세금 vs 미국세금: [[http://blog.naver.com/PostView.nhn?blogId=dodonest&logNo=220640049809]]
-* US Tax Service 업체: [[https://www.ustaxes.co.kr/index.php/personal/]]
+* US Tax Service 업체: 
+** [[ustaxes|https://www.ustaxes.co.kr/index.php/personal/]]
+** [[taxesforexpats|https://www.taxesforexpats.com/korea/us-tax-preparation-in-south-korea.html]]
 * [[시민권자의 한국근무시|http://ask.koreadaily.com/ask/ask_read.asp?qca_code=&cot_userid=&page=&qna_idx=22593&status=&branch=&searchOpt=&searchTxt=]]
 * '''[[Foreign Tax Credit for Individuals|https://www.irs.gov/publications/p514]]'''
 * CA tax: [[https://www.ftb.ca.gov/]]
