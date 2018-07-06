@@ -35,6 +35,6 @@
 | [[목포]], [[사업계획]], '''''[[benchmarking]]''''', '''[[technology]]''',  [[todo]]
 |-
 | style="text-align:right;" | 생활
-| [[미국]], [[역이민]], [[건강]], [[일본어]], [[여행]], [[wishlist]], [[bucketlist]]
+| '''[[미국]]''', [[건강]], [[일본어]], [[여행]], [[wishlist]], [[bucketlist]]
 |}
 
