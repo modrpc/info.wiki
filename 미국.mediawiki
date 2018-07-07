@@ -63,7 +63,7 @@
 
 == 401(k), IRA ==
 * Fidelity, empower-retirement, jpmorganfunds를 Vanguard 한곳으로 roll over
-* $100M 투자
+* $1M 투자
 ** IT, 500 Index Fund, REIT ETF, US Treasury Fund, Long Term Bond Index Fund 에 분산
 * [[해외금융계좌 신고제도|http://www.nts.go.kr/tax/tax_13.asp?cinfo_key=MINF6820110317170006]]
 
