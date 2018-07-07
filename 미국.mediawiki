@@ -41,8 +41,7 @@
 * Citibank credit card 좋은것으로 하나 발급
 
 == 주식 사이트 ==
-* '''W-8BEN''': [[Certificate of Foreign Status of Beneficial Owner for United
-States Tax Withholding and Reporting (Individuals) | https://www.irs.gov/pub/irs-pdf/fw8ben.pdf]]
+* '''W-8BEN''': [[Certificate of Foreign Status of Beneficial Owner for United States Tax Withholding and Reporting (Individuals) | https://www.irs.gov/pub/irs-pdf/fw8ben.pdf]]
 * 비미국인 주식 capital gain tax: [[https://www.investopedia.com/ask/answers/06/nonusresidenttax.asp]]
 ** [[http://international.schwab.com/public/international/pricing_services/us_tax]]
 *** <u>U.S. Tax for Foreign Investors</u>: Current American tax laws can be a powerful incentive for investing in the U.S. As a general rule, Non-U.S. citizens and residents  (foreign) )investors with no U.S. business operations are typically not obligated to file a U.S. tax return. Instead, when investing with Schwab as their broker-dealer (withholding agent) Schwab will withhold the required taxes on U.S. income and pay the IRS directly. Foreign investors who certify their non-U.S. citizen and resident status through filing required documentation (ex: W-8BEN form) may receive special tax treatment from U.S. tax authorities.
