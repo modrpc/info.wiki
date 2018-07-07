@@ -12,35 +12,16 @@
 
 
 
-= 미국 생활 =
+= 미국 =
 == 미국내 주소 ==
 * State Income Tax: [[https://en.wikipedia.org/wiki/State_income_tax]]
 * State Property tax: [[https://taxfoundation.org/how-high-are-property-taxes-your-state/]]
 ** [[https://wallethub.com/edu/states-with-the-highest-and-lowest-property-taxes/11585/]]
 * 중앙일보 그곳에 살고싶다: [[http://www.koreadaily.com/news/list.asp?rel_id=6445#]]
 
-== 미국 세금 ==
- 
-=== 시민권자 한국 거주 세무가이드 ===
-* <u>'''[[IRS guide for International Taxpayers | https://www.irs.gov/individuals/international-taxpayers]]'''</u>
-* 매경: 한국에 거주하는 미국시민권자와 영주권자를 위한 세무가이드 ([[#1 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2017&no=830437]], [[#2 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2017&no=847063]], [[#3 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2018&no=27816]], [[#4 |http://uberin.mk.co.kr/read.php?sc=51500129&year=2018&no=42954]])
-** [[한국거주 시민권자의 세금보고 | http://sundayjournalusa.com/2015/03/15/%ED%95%9C%EA%B5%AD%EC%97%90-%EA%B1%B0%EC%A3%BC%ED%95%98%EB%8A%94-%EB%AF%B8%EA%B5%AD%EC%8B%9C%EB%AF%BC%EA%B6%8C%EC%9E%90-%EC%98%81%EC%A3%BC%EA%B6%8C%EC%9E%90%EC%9D%98-%EC%84%B8%EA%B8%88-%EB%B3%B4/]]
-* '''FATCA''':
-** [[https://news.sbs.co.kr/news/endPage.do?news_id=N1002977216]]
-* 한국세금 vs 미국세금: [[http://blog.naver.com/PostView.nhn?blogId=dodonest&logNo=220640049809]]
-* US Tax Service 업체: 
-** [[ustaxes|https://www.ustaxes.co.kr/index.php/personal/]]
-** [[taxesforexpats|https://www.taxesforexpats.com/korea/us-tax-preparation-in-south-korea.html]]
-* [[시민권자의 한국근무시|http://ask.koreadaily.com/ask/ask_read.asp?qca_code=&cot_userid=&page=&qna_idx=22593&status=&branch=&searchOpt=&searchTxt=]]
-* '''[[Foreign Tax Credit for Individuals|https://www.irs.gov/publications/p514]]'''
-* CA tax: [[https://www.ftb.ca.gov/]]
-
-=== 상속세 증여세 ===
-* [[e상속연구센터 | esangsok.com]]
-** [[시민권자 한국재산 증여세 정보 | http://blog.naver.com/PostView.nhn?blogId=tssangsok&logNo=220996862797&parentCategoryNo=&categoryNo=&viewDate=&isShowPopularPosts=false&from=postView]]
 
 == 신용카드 ==
-* Chase Sapphire Card 남겨놓을것
+* Chase Sapphire Card 남겨놓을것: KoreaAir mileage
 * Amex, Amazon, Brooks brothers card, 그외 카드들 다 없앨것
 
 == 은행 ==
@@ -62,6 +43,27 @@
 ** IT, 500 Index Fund, REIT ETF, US Treasury Fund, Long Term Bond Index Fund 에 분산
 * [[해외금융계좌 신고제도|http://www.nts.go.kr/tax/tax_13.asp?cinfo_key=MINF6820110317170006]]
 
+
+
+== 미국 세금 ==
+ 
+=== 시민권자 한국 거주 세무가이드 ===
+* <u>'''[[IRS guide for International Taxpayers | https://www.irs.gov/individuals/international-taxpayers]]'''</u>
+* 매경: 한국에 거주하는 미국시민권자와 영주권자를 위한 세무가이드 ([[#1 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2017&no=830437]], [[#2 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2017&no=847063]], [[#3 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2018&no=27816]], [[#4 |http://uberin.mk.co.kr/read.php?sc=51500129&year=2018&no=42954]])
+** [[한국거주 시민권자의 세금보고 | http://sundayjournalusa.com/2015/03/15/%ED%95%9C%EA%B5%AD%EC%97%90-%EA%B1%B0%EC%A3%BC%ED%95%98%EB%8A%94-%EB%AF%B8%EA%B5%AD%EC%8B%9C%EB%AF%BC%EA%B6%8C%EC%9E%90-%EC%98%81%EC%A3%BC%EA%B6%8C%EC%9E%90%EC%9D%98-%EC%84%B8%EA%B8%88-%EB%B3%B4/]]
+* '''FATCA''':
+** [[https://news.sbs.co.kr/news/endPage.do?news_id=N1002977216]]
+* 한국세금 vs 미국세금: [[http://blog.naver.com/PostView.nhn?blogId=dodonest&logNo=220640049809]]
+* US Tax Service 업체: 
+** [[ustaxes|https://www.ustaxes.co.kr/index.php/personal/]]
+** [[taxesforexpats|https://www.taxesforexpats.com/korea/us-tax-preparation-in-south-korea.html]]
+* [[시민권자의 한국근무시|http://ask.koreadaily.com/ask/ask_read.asp?qca_code=&cot_userid=&page=&qna_idx=22593&status=&branch=&searchOpt=&searchTxt=]]
+* '''[[Foreign Tax Credit for Individuals|https://www.irs.gov/publications/p514]]'''
+* CA tax: [[https://www.ftb.ca.gov/]]
+
+=== 상속세 증여세 ===
+* [[e상속연구센터 | esangsok.com]]
+** [[시민권자 한국재산 증여세 정보 | http://blog.naver.com/PostView.nhn?blogId=tssangsok&logNo=220996862797&parentCategoryNo=&categoryNo=&viewDate=&isShowPopularPosts=false&from=postView]]
 
 = 한국 =
 == 거소증 (시민권자만) ==
