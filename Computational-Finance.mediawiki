@@ -1,4 +1,4 @@
-= Data Analysis =
+= Python for Data Analysis =
 == Pandas ==
 * Pandas (Python Data Access Library): [[https://pandas.pydata.org]]
 ** builds on top of '''NumPy''' and provides richer classes for analysis of time series and tabular data
