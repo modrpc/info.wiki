@@ -1,6 +1,7 @@
 = Data Analysis =
 == Pandas ==
 * Pandas (Python Data Access Library): [[https://pandas.pydata.org]]
+** builds on top of '''NumPy''' and provides richer classes for analysis of time series and tabular data
 * '''DataFrame''': [[https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html]]
 * '''Pandas datareader''': [[https://pandas-datareader.readthedocs.io/en/latest]]
 ** data sources: [[http:/pandas-datareader.readthedocs.io/en/latest/remote_data.html]]
@@ -18,3 +19,6 @@
 * collection of sublibraries and functions for science or finance
 * e.g. functions for cubic splies interpolations, numerical integration, etc.
 
+== PyTables ==
+* Popular wrapper for the HDF5 data storage library ([[http://www.hdfgroup.org/HDF5]])
+* implement optimized, disk-based I/O operations based on hierarchical database/file format
