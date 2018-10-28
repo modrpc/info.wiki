@@ -2,7 +2,7 @@
 !colspan="2"| 일반
 |-
 | style="text-align:right;" | 공통
-| [[무료서식|http://www.freeforms.co.kr/]], [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]),  [[프레젠테이션 서식| http://www.presentationmagazine.com]], [[Icons | http://www.thenounproject.com]], [[학술정보서비스| http://www.riss.kr]], [[한글TeX| www.ktug.org]]
+| [[무료서식|http://www.freeforms.co.kr/]], [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]),  [[프레젠테이션 서식| http://www.presentationmagazine.com]], [[Icons | http://www.thenounproject.com]], [[학술정보서비스| http://www.riss.kr]], [[한글TeX| http://www.ktug.org]]
 |-
 !colspan="2" | 사업
 |- 
