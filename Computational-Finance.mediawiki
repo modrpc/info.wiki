@@ -9,3 +9,12 @@
 
 == Matplotlib ==
 * [[https://matplotlib.org/index.html]]
+
+== NumPy ==
+* multi-dim array objects to store homogeneous or heterogeneous data
+* functions/methods to operate on such array objects
+
+== SciPy ==
+* collection of sublibraries and functions for science or finance
+* e.g. functions for cubic splies interpolations, numerical integration, etc.
+
