@@ -1,1 +1,2 @@
 = 맥주 = 
+[[https://github.com/modrpc/money/blob/master/recipe/beer.jpg]]
