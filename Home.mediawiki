@@ -12,7 +12,7 @@
 | '''[[세금]]''', <u>[[국세청 | http://www.nts.go.kr]]</u>, '''[[국세청 세금관련 자료 | https://www.nts.go.kr/info/info_04_02.asp?minfoKey=MINF7120080211211607&top_code=&sub_code=&sleft_code=&ciphertext]]''' ([[생활세금 | https://github.com/modrpc/money/blob/master/tax/2017_%EC%83%9D%ED%99%9C%EC%84%B8%EA%B8%88%EC%8B%9C%EB%A6%AC%EC%A6%88.pdf]], [[세금절약 가이드 1|https://github.com/modrpc/money/blob/master/tax/2017_%EC%84%B8%EA%B8%88%EC%A0%88%EC%95%BD%EA%B0%80%EC%9D%B4%EB%93%9C_1.pdf]], [[세금절약 가이드 2 | https://github.com/modrpc/money/blob/master/tax/2017_%EC%84%B8%EA%B8%88%EC%A0%88%EC%95%BD%EA%B0%80%EC%9D%B4%EB%93%9C_2.pdf]], [[신규사업자 세금정보 | https://github.com/modrpc/money/blob/master/tax/2018%20%EC%8B%A0%EA%B7%9C%EC%82%AC%EC%97%85%EC%9E%90%EA%B0%80%20%EC%95%8C%EC%95%84%EB%91%90%EB%A9%B4%20%EC%9C%A0%EC%9D%B5%ED%95%9C%20%EC%84%B8%EA%B8%88%EC%A0%95%EB%B3%B4.pdf]])
 |-
 | style="text-align:right;" | 법
-| [[민법]] ([[민법총칙]], [[재산법]], [[가족법]]), 형법 ([[형사소송법]], '''[[노동법]]'''), [[법규명령]], [[조례]], [[행정규칙]], [[상속]]
+| [[민법]], [[형법]] ([[형사소송법]], '''[[노동법]]'''), [[법규명령]], [[조례]], [[행정규칙]], [[상속]]
 |-
 | style="text-align:right;" | 관리/마케팅
 | [[건축]], [[안전관리]], [[위생관리]],  [[마케팅]] ([[나무위키 | https://namu.wiki/w/%EB%A7%88%EC%BC%80%ED%8C%85]], [[위키 | https://ko.wikipedia.org/wiki/%EB%A7%88%EC%BC%80%ED%8C%85]]), [[공무원 직급체계 | http://watchrabbit.tistory.com/200]]
