@@ -18,7 +18,7 @@
 사회법 ([[노동법]], [[경제법]], [[사회보장법]]) 
 |-
 | style="text-align:right;" | 관리/마케팅
-| [[건축]], [[안전관리]], [[위생관리]],  [[마케팅]] ([[나무위키 | https://namu.wiki/w/%EB%A7%88%EC%BC%80%ED%8C%85]], [[위키 | https://ko.wikipedia.org/wiki/%EB%A7%88%EC%BC%80%ED%8C%85]]), [[공무원 직급체계 | http://watchrabbit.tistory.com/200]]
+| [[건축]], [[안전관리]], [[위생관리]],  [[마케팅]], [[공무원 직급체계 | http://watchrabbit.tistory.com/200]]
 |-
 !colspan="2" | 투자
 |- 
