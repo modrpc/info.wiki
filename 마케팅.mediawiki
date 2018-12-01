@@ -1,5 +1,5 @@
 = Sites =
- * [[나무위키 | https://namu.wiki/w/%EB%A7%88%EC%BC%80%ED%8C%85]], [[위키 | https://ko.wikipedia.org/wiki/%EB%A7%88%EC%BC%80%ED%8C%85]]
+* [[나무위키 | https://namu.wiki/w/%EB%A7%88%EC%BC%80%ED%8C%85]], [[위키 | https://ko.wikipedia.org/wiki/%EB%A7%88%EC%BC%80%ED%8C%85]]
 * [[https://www.datalab.naver.com]]: 창업자라면 파악해야할 최신 트렌드를 알 수 있는 사이트
 * [[https://www.tailorbrands.com]]: 로고 디자인 간단하게 만들 수 있어요!
 * [[https://www.otwojob.com]]: 각종 재능있는 프리랜서들에게 저렴한 가격으로 도움을 받을 수 있는 사이트
