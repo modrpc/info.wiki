@@ -2,8 +2,8 @@
 !colspan="2" | 사업
 |- 
 | style="text-align:right;" | 기초
-| [[회사기초지식]], '''[[창업]]''', [[행자부 생활공감지도 | http://www.gmap.go.kr]], [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), '''[[예스폼|http://www.yesform.com]]''', 
-[[무료서식|http://www.freeforms.co.kr/]],  [[프레젠테이션 서식| http://www.presentationmagazine.com]], [[Icons | http://www.thenounproject.com]], [[학술정보서비스| http://www.riss.kr]], [[한글TeX| http://www.ktug.org]], '''[[DOC|https://github.com/modrpc/doc/wiki]]'''
+| [[회사기초지식]], '''[[창업]]''', [[행자부 생활공감지도 | http://www.gmap.go.kr]], [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), __[[서식]]__,
+[[학술정보서비스| http://www.riss.kr]]
 |-
 | style="text-align:right;" | 회계
 | '''[[회계]]''' ([[나무위키 | https://namu.wiki/w/%ED%9A%8C%EA%B3%84%ED%95%99]], [[위키 | https://ko.wikipedia.org/wiki/%ED%9A%8C%EA%B3%84]]), [[창업회계학교 | https://brunch.co.kr/magazine/account]], [[전산세무회계|https://namu.wiki/w/%EC%A0%84%EC%82%B0%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84]]
