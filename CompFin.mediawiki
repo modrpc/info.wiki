@@ -4,7 +4,7 @@
 ** builds on top of '''NumPy''' and provides richer classes for analysis of time series and tabular data
 * '''DataFrame''': [[https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html]]
 * '''Pandas datareader''': [[https://pandas-datareader.readthedocs.io/en/latest]]
-** data sources: [[http:/pandas-datareader.readthedocs.io/en/latest/remote_data.html]]
+** data sources: [[http://pandas-datareader.readthedocs.io/en/latest/remote_data.html]]
 ** 네이버 금융에서 data 가져오기 [[http://excelsior-cjh.tistory.com/109]]
 ** [[DART에서 재무제표 읽어오기|https://m.blog.naver.com/PostView.nhn?blogId=jaden-agent&logNo=221182213710]]
 ** 한국 주식분석 (Creon): [[http://excelsior-cjh.tistory.com/category/Python/주식%20분석]]
