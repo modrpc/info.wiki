@@ -1,7 +1,8 @@
 
 
-= 재무제표 (Financial Statements) =
+= 재무제표 =
 * [[Investopia|https://www.investopedia.com/terms/f/financial-statements.asp]], [[위키피디아|https://ko.wikipedia.org/wiki/%EC%9E%AC%EB%AC%B4%EC%A0%9C%ED%91%9C]]
+* financial statements
 
 == 손익계산서 ==
 * [[Investopia| https://www.investopedia.com/terms/p/plstatement.asp]], [[위키피디아 | https://ko.wikipedia.org/wiki/%EC%86%90%EC%9D%B5%EA%B3%84%EC%82%B0%EC%84%9C]]
