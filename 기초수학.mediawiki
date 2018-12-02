@@ -2,5 +2,8 @@
 == 평균 ==
 * 산술/기하/조화평균:  [[http://www.statground.org/index.php?mid=FreeArticles&document_srl=1037]]
 
-== 확률론 ==
+= 확률론 =
 * [[Kelly criterion|https://en.wikipedia.org/wiki/Kelly_criterion]]
+
+= 시계열분석 =
+* [[나무위키|https://namu.wiki/w/%EC%8B%9C%EA%B3%84%EC%97%B4%20%EB%B6%84%EC%84%9D]]
