@@ -97,6 +97,11 @@
 ** BPS (Book-value per share): 주당 순자산 = 자기자본(자본,순자산)/주식수
 ** 회사의 자산이 주당 얼마의 가치를 가지느냐?
 * '''PER+PBR''': 단순하지만 결정적 포인트
+** PER (Price earning ratio): 주가/주당순이익
+** PBR (price book-value ratio): 주가/주당순자산
+** PER/PBR의 활용; 시장평균 또는 산업평균과 비교하는 것이 가장 원론적인 방법
+*** [[KRX 주식통계 |http://www.krx.co.kr]]에 들어가면 시장평균 PER/PBR을 구할수 있음
+
 
 == 문병로 교수의 메트릭 스튜디오 ==
 * 메트릭: 수치적 계량
