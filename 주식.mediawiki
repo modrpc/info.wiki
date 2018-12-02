@@ -4,6 +4,7 @@
 * 주식 세금: [[http://biz.chosun.com/site/data/html_dir/2018/02/11/2018021101792.html]]
 * 금융포털 파인: [[http://fine.fss.or.kr/main/index.jsp]]
 ** 모든 공인금융회사는 파인에 등록되어 있음; 금융사기 판별시 사용
+* 나이스 평가정보: [[http://niceinfo.co.kr]]
 
 * 해외 증시 살피기 
 ** 아침출근길: "뉴욕마감" 검색
