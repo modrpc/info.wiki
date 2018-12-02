@@ -36,7 +36,7 @@
 ** 법인세비용
 
 
-== 재무상태표 aka 대차대조표 ==
+== 재무상태표 (대차대조표) ==
 * [[Investopia|https://www.investopedia.com/terms/b/balancesheet.asp]], [[위키피디아 | https://ko.wikipedia.org/wiki/%EC%9E%AC%EB%AC%B4%EC%83%81%ED%83%9C%ED%91%9C]]
 * statement of financial position; '''balance sheet'''
 
