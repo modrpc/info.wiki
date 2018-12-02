@@ -4,8 +4,8 @@
 * [[Investopia|https://www.investopedia.com/terms/f/financial-statements.asp]], [[위키피디아|https://ko.wikipedia.org/wiki/%EC%9E%AC%EB%AC%B4%EC%A0%9C%ED%91%9C]]
 
 == 손익계산서 ==
-* P&L Statement; Income Statement
-* [[Investopia| https://www.investopedia.com/terms/p/plstatement.asp]], [[위키피디아 | https://ko.wikipedia.org/wiki/%EC%86%90%EC%9D%B5%EA%B3%84%EC%82%B0%EC%84%9C]]; aka profit & loss statement, earning statement, revenue statement, statement of financial performance
+* [[Investopia| https://www.investopedia.com/terms/p/plstatement.asp]], [[위키피디아 | https://ko.wikipedia.org/wiki/%EC%86%90%EC%9D%B5%EA%B3%84%EC%82%B0%EC%84%9C]]
+* P&L (Profit & Loss) statement, income statement, earning statement, revenue statement, statement of financial performance
 
 * 회사의 매출과 비용 관리 보고서
 
@@ -33,8 +33,9 @@
 
 
 == 재무상태표 aka 대차대조표 ==
-* Statement of Financial Position; Balance Sheet
 * [[Investopia|https://www.investopedia.com/terms/b/balancesheet.asp]], [[위키피디아 | https://ko.wikipedia.org/wiki/%EC%9E%AC%EB%AC%B4%EC%83%81%ED%83%9C%ED%91%9C]]
+* statement of financial position; '''balance sheet'''
+
 * 회사의 자본 (assets), 부채 (liabilities), shareholder's equity
 
 === 유동비율 ===
