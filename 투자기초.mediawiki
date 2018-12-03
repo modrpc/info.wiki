@@ -1,0 +1,5 @@
+= 용어 =
+== Compound Annual Growth Rate (CAGR) ==
+* [[investopedia|https://www.investopedia.com/terms/c/cagr.asp?utm_source=term-of-the-day&utm_campaign=bouncex&utm_term=15218444&utm_medium=email]]
+* profit을 연말에 다시 re-invest한다고 했을때, 해당 기간 내에 beginning balance가 ending balance까지 되는데 필요한 rate of return
+* CAGR = (ending balance/beginning balance)^(1/#years) - 1
