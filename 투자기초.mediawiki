@@ -3,3 +3,7 @@
 * [[investopedia|https://www.investopedia.com/terms/c/cagr.asp?utm_source=term-of-the-day&utm_campaign=bouncex&utm_term=15218444&utm_medium=email]]
 * profit을 연말에 다시 re-invest한다고 했을때, 해당 기간 내에 beginning balance가 ending balance까지 되는데 필요한 rate of return
 * CAGR = (ending balance/beginning balance)^(1/#years) - 1
+
+* CF. Annualized rate of return: year 별 rate of return을 더한 후, 햇수로 나눔
+** 일반적으로 annualized rate of return이 CAGR보다 크게 나옴 (그런 이유로 empower-retirement.com은 ARR 을 보여줌)
+
