@@ -2,5 +2,10 @@
 * [[Technical indicators for option trading | https://www.investopedia.com/articles/active-trading/101314/top-technical-indicators-options-trading.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=13043773&utm_medium=email]]
 
 = Basics =
+== Contract Specifications ==
+* A '''call option''' is the right to buy or take a long position in a given asset (typically a security, commodity, index, or futures contract) at a fixed price on or before a specied date
+* A '''put option''' is the right to sell or take a short position in a given asset.
+
+
 * '''long''': position of ownership; long a security menas that you '''own''' the security through purchase, etc.
 * '''short''': short a security means that you sell the security without owning it.
