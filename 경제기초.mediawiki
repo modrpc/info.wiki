@@ -10,33 +10,6 @@
 ** '''채권금리와 채권가격은 반대로 움직임''' ([[Investopia article | https://www.investopedia.com/ask/answers/why-interest-rates-have-inverse-relationship-bond-prices/]])
 ** 국채금리: 국가에서 발행하는 채권에 적용되는 금리
 
-== 72의 법칙 ==
-* 돈을 10년후에 2배로 늘리기 위한 경우 목표 연수익률 = 7.2%
-* '''72의 법칙''': 연수익률이 X일경우,  자산이 두배가 되는데 걸리는 시간
-** 72 / 연수익률 = 기간
-** 예] 연수익률 = 10%이면, 자산은 72/10 = 7.2년 만에 두배가 됨
-* 돈을 X년 내로 두배로 만들고 싶으면,
-** 72 / 기간 = 연수익률
-** 예] 5년내에 두배로 만들고 싶으면 72/5 = 14.4% 연수익률을 달성해야 함
-
-== Present Value Analysis ==
-=== Present value ===
-* Given:
-** nominal interest rate: ''r'' per period
-** compounded periodically
-*** e.g. annual nominal interest rate 5% compounded semiannually
-** 그리고, 어느 시점에서든 nominal rate ''r''로 돈을 빌리거나 빌려줄수 있다고 가정하자.
-* 만약 period ''i''에 ''v''만큼의 돈을 받을수 있다고 하면,  '''present value of payoff of ''v'' to be made at time period ''i''''' is '''''v(1+r)^{-i}'''''.
-** 100년 후에 받는 100만원은 현재 가치는 100만원에 훨씬 못미친다. 
-
-=== Cash flow analysis ===
-* Given:
-** interest rate: r, compounded yearly
-** '''cash flow stream''' a = a1, a2, ..., an, which returns a_i dollars at the end of year i
-* The casch flow a can be replicated by depositing
-** '''PV(a) = a1/(1+r) + a2/(1+r)^2 + ... + an/(1+r)^n'''
-** in a bank at time 0 and then making the successive withdrawals a1, a2, ..., an.
-
 = 환율 (Exchange rate) =
 * 돈은 금리 (돈의 가치) 가 낮은 곳에서 높은 곳으로 흐른다.
 * '''평가절하''': 환율이 하락하면 화폐 (원화) 의 가치는 높아진다
