@@ -1,5 +1,18 @@
 = 자산 (Assets), 부채 (Liability), 자본 (Equity) =
-* [[Equity|https://www.investopedia.com/terms/e/equity.asp]] = Assets - Liability
+== 자산 ==
+* 자산 (assets) = 부채 (liability) + 자본 (equity)
+** [[Equity|https://www.investopedia.com/terms/e/equity.asp]] = Assets - Liability
+* 유동자산
+* 비유동자산
+
+== 부채 ==
+
+== 자본 ==
+* [[나무위키|https://namu.wiki/w/%EC%9E%90%EB%B3%B8]]
+* 자본총계 = 자본금 + 자본잉여금 + 이익잉여금 + 그 외 다수 항목
+** 자본금: 회사의 근본적인 자금 = 주식액면가 * 총주식수
+** 자본잉여금: 주식발행 후 자본금을 초과한 잉여금
+** 이익잉여금: 회사가 경영하면서 쌓아온 이익금의 합
 
 == 증자 ==
 * [[나무위키|https://namu.wiki/w/%EC%A6%9D%EC%9E%90(%EA%B2%BD%EC%A0%9C)]]
