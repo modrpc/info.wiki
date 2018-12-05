@@ -3,6 +3,10 @@
 
 == 퀀트 데이타: 한국 ==
 * [[네이버 퀀트킹|https://cafe.naver.com/quantking]]: 퀀트 재무데이타 제공
+* Jaden-agent blog:
+** [[DART에서 재무제표 읽어오기|https://blog.naver.com/jaden-agent/221182213710]]
+** [[DART에서 배당 관련 공시 읽어오기|https://blog.naver.com/jaden-agent/221165184133]]
+** [[https://woosa7.github.io/fss_dart/]]
 
 == 퀀트 데이타: 해외 ==
 * '''[[On-line data|https://quant.stackexchange.com/questions/141/what-data-sources-are-available-online]]'''
