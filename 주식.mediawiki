@@ -180,3 +180,18 @@
 ** '''기대수익률''': 모두가 타당하다고 여기는 수익률
 *** 주식: 5-9%, 부동산: 6-9%, 외화예금: 5%
 *** <u>기대수익률이 높을수록 위험도가 높다; 즉, 사람들은 그 정도의 위험을 감수하는 대신 그만큼 높은 수익률을 기대한다</u>
+
+== What Works on Wall Street ==
+=== Key points ===
+* Most small-capitalization strategies owe their superior returns to micro-cap stocks having market capitalizations below $25 million. These stocks are too small for virtually any investor to buy.
+* Buying low PE ratio stocks is most profitable when you stick to larger, better-known issues.
+* The '''price-to-sales ratio (PSR)''' is the most consistent value ratio to use for buying market-beating stocks.
+* Last year’s biggest losers are among the worst stocks you can buy.
+* Last year’s earnings gains alone are worthless when determining if a stock is a good investment.
+* Using several factors dramatically improves long-term performance.
+* You can do ten times as well as the S&P 500 by concentrating on large, well-known stocks with high shareholder yield.
+* Relative strength is the only growth variable that consistently beats the market, but it must always be matched with other factors to mitigate its high levels of risk.
+* Buying Wall Street’s current darlings having the highest PE ratios is
+one of the worst things you can do.
+* A strategy’s risk is one of the most important elements to consider.
+* Uniting growth and value strategies is the best way to improve your investment performance.
