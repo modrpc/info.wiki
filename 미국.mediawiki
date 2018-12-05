@@ -1,13 +1,11 @@
 = 주택 구입 =
 * LA 근교: Irvine
-<code>
-State	House	Property Tax		Income	Income tax
-CA	$500,000 	0.80	$4,000	13.30	
-HI	$700,000 	0.28	$1,960	11.00	
-NY	$1,000,000 	1.90	$19,000	8.82	
-TX	$350,000 	1.90	$6,650	0.00	
-NJ	$400,000 	2.20	$8,800	8.97	
-</code>
+  State	House	Property Tax		Income	Income tax
+  CA	$500,000 	0.80	$4,000	13.30	
+  HI	$700,000 	0.28	$1,960	11.00	
+  NY	$1,000,000 	1.90	$19,000	8.82	
+  TX	$350,000 	1.90	$6,650	0.00	
+  NJ	$400,000 	2.20	$8,800	8.97	
 
 = 정보 =
 * 다음카페: [[http://cafe.daum.net/back2korea]]
