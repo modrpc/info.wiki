@@ -2,6 +2,18 @@
 * [[Technical indicators for option trading | https://www.investopedia.com/articles/active-trading/101314/top-technical-indicators-options-trading.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=13043773&utm_medium=email]]
 
 = Basics =
+* '''option''': a contract to buy or sell a specific underlying asset (e.g. stock or ETF) at a specified price, within a specified time frame
+** called '''derivatives''' because the value of the option is ''derived'' from the underlying asset
+** asset can be different financial product -- e.g. equity (stock), indexes, ETFs, etc.
+
+* when you trade stock, you exchange ownership in a company
+** when you buy/sell an option contract, you buy the <u>potential</u> to buy/sell the underlying stock
+** you don't actually establish a position in the underlying stock (either long or short) unless the option is exercised
+* long vs short positions
+** '''long position''': an option contract, or seucurity that is held in an account. In regard to options, the "buy to open" action is used to initiate a long position
+** '''short position''':  an option, ETF or stock position that has been sold without having previously been purchased or owned in the account. In regard to options, the "sell to open" action is used to initiate a short position. 
+
+
 == Contract Specifications ==
 * A '''call option''' is the right to buy or take a long position in a given asset (typically a security, commodity, index, or futures contract) at a fixed price on or before a specied date
 * A '''put option''' is the right to sell or take a short position in a given asset.
