@@ -3,7 +3,7 @@
 * [[Stock Market|https://eresearch.fidelity.com/eresearch/landing.jhtml]]
 ** [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
 
-= 투자 기초 =
+= Basics =
 
 == 기본적 분석 ==
 * fundamental analysis; 기업의 내재 가치를 계산; 내재 가치가 현재 주가보다 낮으면 구입
