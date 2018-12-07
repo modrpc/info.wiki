@@ -12,7 +12,7 @@
 * '''[[On-line data|https://quant.stackexchange.com/questions/141/what-data-sources-are-available-online]]'''
 ** [[http://www.quandl.com]]
 ** [[https://intrinio.com/]]
-** [[https://www.alphavantage.co/]]
+** [[https://www.alphavantage.co/]]: API key: 7PD21081NWJZS8A5
 * Kenneth French Data Library
 * AQRd Data library
 * portfolio visualizer: 자산배분, 듀얼 모멘텀 등 전력의 백테스트
