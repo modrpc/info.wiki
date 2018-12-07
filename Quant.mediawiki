@@ -17,7 +17,11 @@
 * AQRd Data library
 * portfolio visualizer: 자산배분, 듀얼 모멘텀 등 전력의 백테스트
 
+
 = Python for Data Analysis =
+== DX Analytics ==
+* Python Quant Library: [[https://dx-analytics.com/]]
+
 == Pandas ==
 * Pandas (Python Data Access Library): [[https://pandas.pydata.org]]
 ** builds on top of '''NumPy''' and provides richer classes for analysis of time series and tabular data
