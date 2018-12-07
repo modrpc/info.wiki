@@ -1,5 +1,7 @@
 = Overview =
-* [[Fidelity - Stock Market & Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
+== Fidelity ==
+* [[Stock Market|https://eresearch.fidelity.com/eresearch/landing.jhtml]]
+** [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
 
 = 투자 기초 =
 
