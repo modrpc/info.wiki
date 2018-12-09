@@ -3,8 +3,13 @@
 * [[Stock Market|https://eresearch.fidelity.com/eresearch/landing.jhtml]]
 ** [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
 
-= Basics =
+== Useful Websites ==
+* DQYDJ
+** [[S&P 500 Return Calculator|https://dqydj.com/sp-500-return-calculator/]]
+** [[S&P 500 Periodic Reinvestment Calculator|https://dqydj.com/sp-500-periodic-reinvestment-calculator-dividends/]]
 
+
+= Basics =
 == 기본적 분석 ==
 * fundamental analysis; 기업의 내재 가치를 계산; <u>내재 가치가 현재 주가보다 낮으면 구입</u>
 * '''양적분석''': 관련 통계, 산업 자료, 재무제표 등의 계량적 자료를 분석
