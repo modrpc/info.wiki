@@ -1,9 +1,5 @@
 {| class="wikitable"
 !colspan="2" | 사업
-|- 
-| style="text-align:right;" | 기초
-| [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), '''[[서식]]''',
-[[학술정보서비스| http://www.riss.kr]]
 |-
 | style="text-align:right;" | 회계
 | [[사업기초]],  '''[[회계]]''' ([[나무위키 | https://namu.wiki/w/%ED%9A%8C%EA%B3%84%ED%95%99]], [[위키 | https://ko.wikipedia.org/wiki/%ED%9A%8C%EA%B3%84]]), [[창업회계학교 | https://brunch.co.kr/magazine/account]], [[전산세무회계|https://namu.wiki/w/%EC%A0%84%EC%82%B0%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84]]
@@ -32,5 +28,9 @@
 |-
 | style="text-align:right;" | 생활
 | [[목포]], '''[[미국]]''', [[건강]], [[음식]], [[음악]], [[일본어]], [[여행]], [[항해]], [[wishlist]], [[bucketlist]]
+|- 
+| style="text-align:right;" | 기초
+| [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), '''[[서식]]''',
+[[학술정보서비스| http://www.riss.kr]]
 |}
 
