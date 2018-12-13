@@ -27,7 +27,7 @@
 !colspan="2" | 기타
 |-
 | style="text-align:right;" | 생활
-| [[목포]], '''[[미국]]''', [[건강]], [[음식]], [[음악]], [[일본어]], [[여행]], [[항해]], [[wishlist]], [[bucketlist]]
+| [[목포]], '''[[미국]]''', [[건강]], [[음식]], [[음악]], [[일본어]], [[여행]], [[항해]] 
 |- 
 | style="text-align:right;" | 기타
 | [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), '''[[서식]]''',
