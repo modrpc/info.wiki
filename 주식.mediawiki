@@ -198,3 +198,4 @@ one of the worst things you can do.
 
 = Automated Trading Systems =
 * [[Pros and cons|https://www.investopedia.com/articles/trading/11/automated-trading-systems.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=14112431&utm_medium=email]]
+* [[power of program trades|https://www.investopedia.com/articles/trading/07/program_trading.asp]]
