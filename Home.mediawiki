@@ -18,7 +18,7 @@
 |-
 !colspan="2" | 투자
 |- 
-| style="text-align:right;" | 경제
+| style="text-align:right;" | 경제/경영
 | [[기초수학]], [[경제기초]], '''[[재무기초]]''', [[투자기초]]
 |-
 | style="text-align:right;" | 투자 
@@ -29,7 +29,7 @@
 | style="text-align:right;" | 생활
 | [[목포]], '''[[미국]]''', [[건강]], [[음식]], [[음악]], [[일본어]], [[여행]], [[항해]], [[wishlist]], [[bucketlist]]
 |- 
-| style="text-align:right;" | 기초
+| style="text-align:right;" | 기타
 | [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), '''[[서식]]''',
 [[학술정보서비스| http://www.riss.kr]]
 |}
