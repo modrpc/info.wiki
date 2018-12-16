@@ -5,6 +5,7 @@
 = 확률론 =
 
 == Distributions ==
+=== Uniform distribution ===
 * [[discrete uniform distribution|https://en.wikipedia.org/wiki/Discrete_uniform_distribution]]
 * [[continous uniform distribution|http://mathworld.wolfram.com/UniformDistribution.html]]
 
