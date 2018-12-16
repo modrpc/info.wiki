@@ -5,7 +5,7 @@
 = 확률론 =
 
 == Distributions ==
-* [Uniform distribution|http://mathworld.wolfram.com/UniformDistribution.html]]
+* [[Uniform distribution|http://mathworld.wolfram.com/UniformDistribution.html]]
 
 == Kelly Criterion ==
 * [[Kelly criterion|https://en.wikipedia.org/wiki/Kelly_criterion]]
