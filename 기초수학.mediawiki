@@ -3,6 +3,11 @@
 * 산술/기하/조화평균:  [[http://www.statground.org/index.php?mid=FreeArticles&document_srl=1037]]
 
 = 확률론 =
+
+== Distributions ==
+* [Uniform distribution|http://mathworld.wolfram.com/UniformDistribution.html]]
+
+== Kelly Criterion ==
 * [[Kelly criterion|https://en.wikipedia.org/wiki/Kelly_criterion]]
 
 = 시계열분석 =
