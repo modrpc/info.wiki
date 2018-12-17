@@ -4,9 +4,15 @@
 
 = 확률론 =
 
-== Distributions ==
+== Discrete distributions ==
 === Uniform distribution ===
 * [[discrete uniform distribution|https://en.wikipedia.org/wiki/Discrete_uniform_distribution]]
+
+=== Hypergeometric distribution ==
+* [[hypergeometric distribution|https://en.wikipedia.org/wiki/Hypergeometric_distribution]]
+
+== Continuous distributions ==
+=== Uniform distribution ===
 * [[continous uniform distribution|http://mathworld.wolfram.com/UniformDistribution.html]]
 
 == Kelly Criterion ==
