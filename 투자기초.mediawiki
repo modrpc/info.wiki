@@ -1,4 +1,17 @@
-= Basics =
+= 기초 정보 =
+== 미국 시장 ==
+* DQYDJ
+** [[S&P 500 Return Calculator|https://dqydj.com/sp-500-return-calculator/]]
+** [[S&P 500 Periodic Reinvestment Calculator|https://dqydj.com/sp-500-periodic-reinvestment-calculator-dividends/]]
+** [[10yr treasury return calculator|https://dqydj.com/treasury-return-calculator/]]
+* [[Investment calculator|https://www.calculator.net/investment-calculator.html]]
+* [[US inflation rate|http://www.in2013dollars.com/inflation-rate-in-2018]]
+
+* '''Fidelity'''
+** [[Stock Market|https://eresearch.fidelity.com/eresearch/landing.jhtml]]
+** 섹터: [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
+
+== 한국 시장 ==
 * '''금감원 DART 전자공시 시스템''': [[http://dart.fss.or.kr]]: 기업들이 공시하는 공식 정보 제공; 비상장된 기업정보까지 올라옴; 각 회사별 실적보고서, 주요 주주 주식현황, etc.
 * 한국거래소: KIND 전자공시 시스템: [[http://kind.krx.co.kr]]; [[KRX|http://krx.co.kr]]
 * 주식 세금: [[http://biz.chosun.com/site/data/html_dir/2018/02/11/2018021101792.html]]
@@ -11,18 +24,6 @@
 ** [[이성수 블로그| http://deathornot.tistory.com/2661]]
 * [[퀀트킹|http://cafe.naver.com/quantking]]
 * [[Optimal momentum| http://www.optimalmomentum.com/]]
-
-== Fidelity ==
-* [[Stock Market|https://eresearch.fidelity.com/eresearch/landing.jhtml]]
-** [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
-
-== Useful Websites ==
-* DQYDJ
-** [[S&P 500 Return Calculator|https://dqydj.com/sp-500-return-calculator/]]
-** [[S&P 500 Periodic Reinvestment Calculator|https://dqydj.com/sp-500-periodic-reinvestment-calculator-dividends/]]
-** [[10yr treasury return calculator|https://dqydj.com/treasury-return-calculator/]]
-* [[Investment calculator|https://www.calculator.net/investment-calculator.html]]
-* [[US inflation rate|http://www.in2013dollars.com/inflation-rate-in-2018]]
 
 
 = 투자 =
@@ -45,7 +46,7 @@
 * 보장, 저축, 돈 세탁, 상속/증여 등의 기능을 함
 * 부의 축적보다는 리스크 헤지 또는 부의 유지를 위한 수단
 
-= Basics =
+= 배경지식 =
 == 기본적 분석 ==
 * fundamental analysis; 기업의 내재 가치를 계산; <u>내재 가치가 현재 주가보다 낮으면 구입</u>
 * '''양적분석''': 관련 통계, 산업 자료, 재무제표 등의 계량적 자료를 분석
