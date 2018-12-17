@@ -8,7 +8,7 @@
 === Uniform distribution ===
 * [[discrete uniform distribution|https://en.wikipedia.org/wiki/Discrete_uniform_distribution]]
 
-=== Hypergeometric distribution ==
+=== Hypergeometric distribution ===
 * [[hypergeometric distribution|https://en.wikipedia.org/wiki/Hypergeometric_distribution]]
 
 == Continuous distributions ==
