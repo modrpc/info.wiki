@@ -64,6 +64,15 @@
 ** high inflation is bad for bond holders
 
 == Yield 의 이해 ==
+=== Coupon yield ===
+* coupon yield = Coupon rate
+* for bond funds, it can instead have average coupon yield for all the bonds in the pool
+
+=== Current yield ===
+* derived by taking the bond's coupon yield and dividing it by the bond's price
+* yield/current-price
+** may be different from coupon yield since '''current price may be different from face price'''
+
 
 = 채권 종류 =
 
