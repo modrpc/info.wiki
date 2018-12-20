@@ -63,9 +63,9 @@
 *** more need for capital -- high demand for borrowing => '''interest rate raised''' => '''bond price lowered'''
 ** high inflation is bad for bond holders
 
+== Yield 의 이해 ==
 
-
-= 채권 =
+= 채권 종류 =
 
 == 미국 국채 (Treasury Bonds) ==
 * government goes to debt market to either raise funds for operations or refinance the outstanding debt
