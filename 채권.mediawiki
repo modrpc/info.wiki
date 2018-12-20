@@ -80,6 +80,15 @@
 * interest payment를 매 6개월당 받아서 동일한 현재 interest rate로 reinvest한다고 했을때, maurity에서 얻는 yield
 * calculator: [[http://www.moneychimp.com]]
 
+=== Yield-to-call ===
+* callable bond의 경우, yield-to-maturity는 사실 큰 의미가 없다.
+** issuer가 만약 market interest rate가 낮아지면, call해버리기 때문에
+
+=== Worst-case basis yield ===
+
+=== 30-day SEC yield ===
+
+
 
 = 채권 종류 =
 
