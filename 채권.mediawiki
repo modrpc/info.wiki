@@ -72,6 +72,12 @@
 * derived by taking the bond's coupon yield and dividing it by the bond's price
 * yield/current-price
 ** may be different from coupon yield since '''current price may be different from face price'''
+* 본드를 샀을 경우, 앞으로 몇 달간 발생시킬 income에 대한 추정을 가능케함
+* 즉, 임시적인 값으로서 이 값은 bond current price의 변동에 따라 변할수 있음; current price 변동이 잦을 경우, 예측력이 떨어짐 
+** it's like measuring today's rainfall and multiply it by 30 to get next-month rainfall estimate
+
+=== Yield-to-maturity ===
+* calculator: [[http://www.moneychimp.com]]
 
 
 = 채권 종류 =
