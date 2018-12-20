@@ -1,10 +1,22 @@
 = Basics =
 * [[TreasuryDirect.gov|https://www.treasurydirect.gov]]
 
-== 이자 ==
-* '''face value'''
+== 채권이 바람직한지 판단하는 법 ==
+=== 단계 1: 채권 기본 정보 파악 ===
+===  Face value 확인 ===
+* aka '''par value''' (or '''principal''')
+* face value가 $1000 이라고 반드시 $1000 에 팔리지는 않는다 (더 비싸게도 더 싸게도 팔린다)
+** $1000 불 초과 가격에 팔리면 '''premium bond''' 라고 한다
+** $1000 불 미만 가격에 팔리면 '''discount bond''' 라고 한다
+
+===  Coupon rate 확인 ===
 * '''coupon rate''': interest rate
-* '''maturity''': expiration date
+
+=== 단계 2: 채권 상세 정보 파악 ===
+
+=== Maturity 확인 ===
+
+=== 단계 3: 주변 경제 정보 파악 ===
 
 = 채권 =
 
