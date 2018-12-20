@@ -3,7 +3,7 @@
 
 == 채권이 바람직한지 판단하는 법 ==
 === 단계 1: 채권 기본 정보 파악 ===
-===  Face value 확인 ===
+====  Face value 확인 ====
 * aka '''par value''' (or '''principal''')
 * face value가 $1000 이라고 반드시 $1000 에 팔리지는 않는다 (더 비싸게도 더 싸게도 팔린다)
 ** $1000 불 초과 가격에 팔리면 '''premium bond''' 라고 한다
@@ -11,23 +11,50 @@
 *** 디스카운트의 이유는  1) 다른 본드에 비해서 interest rate가 작은 경우; 2) bond issuer가 default할 가능성이 커지는 경우
 *** 따라서 디스카운트 했다고 반드시 좋은 채권은 아니라는 뜻
 
-===  Coupon rate 확인 ===
+====  Coupon rate 확인 ====
 * '''coupon rate''': bond issuer가 bondholder (creditor) 에게 pay하기로 합의한 interest rate
 * coupon rate는 바뀌지 않는다 (따라서 bond를 fixed-income investment라 부름)
 * 5% coupon rate인 경우, 1년에 $50이 이자인데, 일반적으로 6개월마다 $25불씩 pay된다
 
-=== Sale price 확인 ===
+==== Sale price 확인 ====
 * prevailing interest rate가 bond issue 시점보다 떨어지는 경우, bond는 premium bond 값으로 팔린다
 ** bond가 6% 이자인데, 시중금리가 4%가 되면 bond의 가치가 높아진다.
 ** 시중금리가 더 높아지만 bond의 가치가 떨어지고, discount bond가 된다.  '''왜냐하면, 투자자는 지금 bond를 팔고, 현시점의 시중금리 값으로 팔리는 "latest bond"를 사면 되기 때문'''
 
+* On a scale of 100
+** if a bond is selling at '''par''' (Face value); it's quoted as '''selling at 100'''
+** if a bond is selling at 95, it means it's a discount bond with sale price $950
+** if a bond is selling at 105, it's a premium bond with sale price $1050
 
 
 === 단계 2: 채권 상세 정보 파악 ===
 
-=== Maturity 확인 ===
+==== Ratings: Quality vs junk bond 가려내기 ====
+* Moody's, S&P, Fitch Ratings are bond-rating companies
+
+==== Insurance ====
+* 어떤 채권은 insured
+** municipal bond market에서 더 흔함
+* 즉, 채권이 매력을 높이기 위해 시에서 보험회사에 채권에 대해 보험을 듬
+* insured bond는 더 안전한 만큼 더 낮은 coupon rate를 가질 가능성이 큼
+* insured bond의 경우 insurance company의 health도 검사해봐야 함
+* 이런 배경 검사가 힘들면 그냥 fund나 ETF를 살것
+
+==== Maturity 확인 ====
+* maturity 가 길수록 interest rate가 높다
+
+==== Callability 확인 ====
+* callable bond는 issuer에 의해 maturity 이전에 retire/redeem 될수 있다
+* bond는 일반적으로 interet rate가 떨어질 때 retire되므로 (즉, bond issue입장에서는 시중 금리보다 더 높은 금리를 쳐주고 싶지 않음), retirement는 투자자 입장에서 좋은 것이 아님
+* 따라서, callable bond는 투자자를 끌어들이기 위해서 높은 coupon rate를 줌
+
+==== Tax 확인 ====
+* treasury bond에 투자할 경우, interest에 대한 state/local tax가 없음
+* municipal bond의 경우, federal tax는 없음
 
 === 단계 3: 주변 경제 정보 파악 ===
+==== Prevailing interest rate 확인 ====
+* <u>'''시중금리가 올라가면 채권가격은 내려간다'''</u> 또는 그 반대
 
 = 채권 =
 
