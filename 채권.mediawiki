@@ -77,6 +77,7 @@
 ** it's like measuring today's rainfall and multiply it by 30 to get next-month rainfall estimate
 
 === Yield-to-maturity ===
+* interest payment를 매 6개월당 받아서 동일한 현재 interest rate로 reinvest한다고 했을때, maurity에서 얻는 yield
 * calculator: [[http://www.moneychimp.com]]
 
 
