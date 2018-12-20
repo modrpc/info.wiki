@@ -8,9 +8,20 @@
 * face value가 $1000 이라고 반드시 $1000 에 팔리지는 않는다 (더 비싸게도 더 싸게도 팔린다)
 ** $1000 불 초과 가격에 팔리면 '''premium bond''' 라고 한다
 ** $1000 불 미만 가격에 팔리면 '''discount bond''' 라고 한다
+*** 디스카운트의 이유는  1) 다른 본드에 비해서 interest rate가 작은 경우; 2) bond issuer가 default할 가능성이 커지는 경우
+*** 따라서 디스카운트 했다고 반드시 좋은 채권은 아니라는 뜻
 
 ===  Coupon rate 확인 ===
-* '''coupon rate''': interest rate
+* '''coupon rate''': bond issuer가 bondholder (creditor) 에게 pay하기로 합의한 interest rate
+* coupon rate는 바뀌지 않는다 (따라서 bond를 fixed-income investment라 부름)
+* 5% coupon rate인 경우, 1년에 $50이 이자인데, 일반적으로 6개월마다 $25불씩 pay된다
+
+=== Sale price 확인 ===
+* prevailing interest rate가 bond issue 시점보다 떨어지는 경우, bond는 premium bond 값으로 팔린다
+** bond가 6% 이자인데, 시중금리가 4%가 되면 bond의 가치가 높아진다.
+** 시중금리가 더 높아지만 bond의 가치가 떨어지고, discount bond가 된다.  '''왜냐하면, 투자자는 지금 bond를 팔고, 현시점의 시중금리 값으로 팔리는 "latest bond"를 사면 되기 때문'''
+
+
 
 === 단계 2: 채권 상세 정보 파악 ===
 
