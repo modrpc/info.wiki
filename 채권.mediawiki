@@ -1,5 +1,10 @@
-= Sites =
-* [[TreasuryDirect|https://www.treasurydirect.gov]]
+= Basics =
+* [[TreasuryDirect.gov|https://www.treasurydirect.gov]]
+
+== 이자 ==
+* '''face value'''
+* '''coupon rate''': interest rate
+* '''maturity''': expiration date
 
 = 채권 =
 
