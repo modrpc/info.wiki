@@ -88,6 +88,9 @@
 * callable bond가 최악의 경우에 call한다고 가정했을 때의 yield
 
 === 30-day SEC yield ===
+* bond 별로 꽁수로 잘못된 yield를 제공하는 것을 막기 위해 SEC에서 정한 률에 따라 계산
+
+== Total Return의 계산 ==
 
 
 
