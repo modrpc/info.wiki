@@ -85,6 +85,7 @@
 ** issuer가 만약 market interest rate가 낮아지면, call해버리기 때문에
 
 === Worst-case basis yield ===
+* callable bond가 최악의 경우에 call한다고 가정했을 때의 yield
 
 === 30-day SEC yield ===
 
