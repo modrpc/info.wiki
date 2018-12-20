@@ -56,6 +56,15 @@
 ==== Prevailing interest rate 확인 ====
 * <u>'''시중금리가 올라가면 채권가격은 내려간다'''</u> 또는 그 반대
 
+==== Inflation rate 확인 ====
+* inflation: indication of how hot the economy is
+** high inflation means
+*** high employment, expanding companies
+*** more need for capital -- high demand for borrowing => '''interest rate raised''' => '''bond price lowered'''
+** high inflation is bad for bond holders
+
+
+
 = 채권 =
 
 == 미국 국채 (Treasury Bonds) ==
