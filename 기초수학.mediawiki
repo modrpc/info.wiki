@@ -1,10 +1,14 @@
-= Calculus =
+= 미적분 =
 
 = 통계학 =
 * [[통계학|https://namu.wiki/w/%ED%86%B5%EA%B3%84%ED%95%99
 
 == 평균 ==
 * [[산술/기하/조화평균|http://www.statground.org/index.php?mid=FreeArticles&document_srl=1037]]
+** 산술평균: additive 값들의 "평균"을 낼 때
+** 기하평균: multiplicative 값들의 "평균"을 낼 때; '비율 (rate) 들의 평균"
+** 제곱평균:
+
 
 = 확률론 =
 == Discrete distributions ==
