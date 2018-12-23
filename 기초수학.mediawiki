@@ -7,8 +7,9 @@
 * [[산술/기하/조화평균|http://www.statground.org/index.php?mid=FreeArticles&document_srl=1037]]
 ** 산술평균: additive 값들의 "평균"을 낼 때
 ** 기하평균: multiplicative 값들의 "평균"을 낼 때; '비율 (rate) 들의 평균"
-** 제곱평균:
-
+*** 매출이 한대 50% 상승, 다음해 4% 감소했다면, 성장률 평균은 sqrt(1.5*0.96) = 1.2; 즉 연평균 20% 성장률
+** 제곱평균: 각 데이터를 제곱하여 더하고 총 갯수로 나눈 후 sqrt를 하는 방법
+ 
 
 = 확률론 =
 == Discrete distributions ==
