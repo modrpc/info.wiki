@@ -28,6 +28,10 @@
 === Uniform distribution ===
 * [[continous uniform distribution|http://mathworld.wolfram.com/UniformDistribution.html]]
 
+=== Normal distribution ===
+* [[normal distribution|https://en.wikipedia.org/wiki/Normal_distribution]]
+
+
 == Kelly Criterion ==
 * [[Kelly criterion|https://en.wikipedia.org/wiki/Kelly_criterion]]
 
