@@ -1,7 +1,7 @@
 = 미적분 =
 
 = 통계학 =
-* [[통계학|https://namu.wiki/w/%ED%86%B5%EA%B3%84%ED%95%99
+* [[통계학|https://namu.wiki/w/%ED%86%B5%EA%B3%84%ED%95%99]]
 
 == 평균 ==
 * [[산술/기하/조화평균|http://www.statground.org/index.php?mid=FreeArticles&document_srl=1037]]
