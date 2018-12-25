@@ -19,10 +19,10 @@
 == Discrete distributions ==
 * [[discrete uniform distribution|https://en.wikipedia.org/wiki/Discrete_uniform_distribution]]
 * [[hypergeometric distribution|https://en.wikipedia.org/wiki/Hypergeometric_distribution]]
-* [[Binomial distribution|https://en.wikipedia.org/wiki/Binomial_distribution]]
-* [[Negative binomial distribution|https://en.wikipedia.org/wiki/Negative_binomial_distribution]]
-* [[Geometric distribution|https://en.wikipedia.org/wiki/Geometric_distribution]]
-* [[Poisson distribution|https://en.wikipedia.org/wiki/Poisson_distribution]]
+* [[binomial distribution|https://en.wikipedia.org/wiki/Binomial_distribution]]
+* [[negative binomial distribution|https://en.wikipedia.org/wiki/Negative_binomial_distribution]]
+* [[geometric distribution|https://en.wikipedia.org/wiki/Geometric_distribution]]
+* [[poisson distribution|https://en.wikipedia.org/wiki/Poisson_distribution]]
 
 == Continuous distributions ==
 * [[continous uniform distribution|http://mathworld.wolfram.com/UniformDistribution.html]]
