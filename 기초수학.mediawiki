@@ -27,7 +27,7 @@
 == Continuous distributions ==
 * [[continous uniform distribution|http://mathworld.wolfram.com/UniformDistribution.html]]
 * [[normal distribution|https://en.wikipedia.org/wiki/Normal_distribution]]
-
+* [[chi-squared distribution|https://en.wikipedia.org/wiki/Chi-squared_distribution]]
 
 
 == Kelly Criterion ==
