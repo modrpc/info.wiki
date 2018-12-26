@@ -1,6 +1,6 @@
 = 웹사이트 =
 * [[한국은행 경제통계시스템|http://ecos.bok.or.kr/]]
-
+* [[KDI 경제정보센터|http://eiec.kdi.re.kr/index.jsp]]
 
 = 경제학 기초 =
 == 경제 정책 ==
