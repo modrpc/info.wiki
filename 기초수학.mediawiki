@@ -37,6 +37,7 @@
 * [[나무위키|https://namu.wiki/w/%EC%8B%9C%EA%B3%84%EC%97%B4%20%EB%B6%84%EC%84%9D]]
 
 = 게임 이론 =
-* [[위키|https://ko.wikipedia.org/wiki/%EA%B2%8C%EC%9E%84_%EC%9D%B4%EB%A1%A0]]
+* [[wikipedia|https://en.wikipedia.org/wiki/Game_theory]]
+** [[위키|https://ko.wikipedia.org/wiki/%EA%B2%8C%EC%9E%84_%EC%9D%B4%EB%A1%A0]]
 * [[죄수의 딜레마|https://ko.wikipedia.org/wiki/%EC%A3%84%EC%88%98%EC%9D%98_%EB%94%9C%EB%A0%88%EB%A7%88]]
 
