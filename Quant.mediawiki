@@ -46,3 +46,7 @@
 == PyTables ==
 * Popular wrapper for the HDF5 data storage library ([[http://www.hdfgroup.org/HDF5]])
 * implement optimized, disk-based I/O operations based on hierarchical database/file format
+
+= R for Data Science =
+== R packages ==
+* [[quantmod|https://cran.r-project.org/web/packages/quantmod/quantmod.pdf]]
