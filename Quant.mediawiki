@@ -49,4 +49,5 @@
 
 = R for Data Science =
 == R packages ==
+* [[Emacs ESS mode|http://ess.r-project.org/Manual/ess.html]]
 * [[quantmod|https://cran.r-project.org/web/packages/quantmod/quantmod.pdf]]
