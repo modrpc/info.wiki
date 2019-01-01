@@ -1,16 +1,27 @@
-= 한인 정보 =
-* [[Korea Daily|http://www.koreadaily.com]]
 
-= 주택 구입 =
-* LA 근교: Irvine
-  State	House   Property Tax    Income Income tax
-  CA	$500,000        0.80    $4,000     13.30	
-  HI	$700,000        0.28    $1,960     11.00	
-  NY	$1,000,000      1.90    $19,000     8.82	
-  TX	$350,000        1.90    $6,650      0.00	
-  NJ	$400,000        2.20    $8,800      8.97	
+= 한국 =
+== 기본 정보 ==
+* [[출입국 외국인정책본부|http://www.immigration.go.kr/HP/TIMM/index.do?strOrgGbnCd=104000]]
+== 거소증 (시민권자만) ==
+* [[ 국내 거소 신고|http://overseas.mofa.go.kr/us-ko/brd/m_4478/view.do?seq=1110183&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=&page=1]]
 
-= 정보 =
+== 운전면허 ==
+* 외국면허 교환발급: [[http://dl.koroad.or.kr/PAGE_license/view.jsp?code=101404]]
+** 대신 미국 면허증을 맡겨놔야 함
+* 운전면허 갱신
+** [[http://dl.koroad.or.kr/PAGE_license/view.jsp?code=101407]]
+** 갱신기간: 2014/2/13 ~ 2014/5/12
+** 5년 이내 재응시	
+*** 신체검사, 학과 응시 (기능 및 도로주행은 면제)
+*** 준비물 : 신분증 (신분증 인정범위),
+*** 6개월 이내 촬영한 칼라사진 3매 (허용되는 사진규격) 대리접수 불가
+
+== 의료보험 ==
+
+
+
+
+== 역이민 정보 ==
 * 다음카페: [[http://cafe.daum.net/back2korea]]
 ** [[역이민 절차 |http://blog.koreadaily.com/view/myhome.html?fod_style=B&med_usrid=jamesusj&cid=396823&fod_no=6]]
 ** [[재외국민등록 | https://www.mofa.go.kr/www/pgm/m_3448/uss/overseas/overseas.do]]
@@ -83,20 +94,14 @@
 == 자동차 ==
 * [[교통사고처리|http://www.koreadaily.com/news/read.asp?art_id=1474649]]
 
+== 한인 커뮤니티 정보 ==
+* [[Korea Daily|http://www.koreadaily.com]]
 
-= 한국 =
-== 거소증 (시민권자만) ==
-* [[ 국내 거소 신고|http://overseas.mofa.go.kr/us-ko/brd/m_4478/view.do?seq=1110183&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=&page=1]]
-
-== 운전면허 ==
-* 외국면허 교환발급: [[http://dl.koroad.or.kr/PAGE_license/view.jsp?code=101404]]
-** 대신 미국 면허증을 맡겨놔야 함
-* 운전면허 갱신
-** [[http://dl.koroad.or.kr/PAGE_license/view.jsp?code=101407]]
-** 갱신기간: 2014/2/13 ~ 2014/5/12
-** 5년 이내 재응시	
-*** 신체검사, 학과 응시 (기능 및 도로주행은 면제)
-*** 준비물 : 신분증 (신분증 인정범위),
-*** 6개월 이내 촬영한 칼라사진 3매 (허용되는 사진규격) 대리접수 불가
-
-== 의료보험 ==
+== 주택 구입 ==
+* LA 근교: Irvine
+  State	House   Property Tax    Income Income tax
+  CA	$500,000        0.80    $4,000     13.30	
+  HI	$700,000        0.28    $1,960     11.00	
+  NY	$1,000,000      1.90    $19,000     8.82	
+  TX	$350,000        1.90    $6,650      0.00	
+  NJ	$400,000        2.20    $8,800      8.97	
