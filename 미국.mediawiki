@@ -1,7 +1,12 @@
 
 = 한국 =
-== 기본 정보 ==
+== 정부 기관 ==
 * [[출입국 외국인정책본부|http://www.immigration.go.kr/HP/TIMM/index.do?strOrgGbnCd=104000]]
+
+== 한국내 미국 정부 기관 ==
+* <u>[[서울 미대사관 | https://kr.usembassy.gov/embassy-consulate/seoul/]]</u>
+* [[Smart Traveler Enrollment Program (STEP)|https://step.state.gov/step/]]
+
 
 == 역이민 정보 ==
 * 다음카페: [[http://cafe.daum.net/back2korea]]
@@ -28,10 +33,6 @@
 *** 6개월 이내 촬영한 칼라사진 3매 (허용되는 사진규격) 대리접수 불가
 
 == 의료보험 ==
-
-= 미국 정부 기관 =
-* <u>[[서울 미대사관 | https://kr.usembassy.gov/embassy-consulate/seoul/]]</u>
-* [[Smart Traveler Enrollment Program (STEP)|https://step.state.gov/step/]]
 
 
 = 미국 =
