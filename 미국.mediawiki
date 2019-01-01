@@ -2,6 +2,17 @@
 = 한국 =
 == 기본 정보 ==
 * [[출입국 외국인정책본부|http://www.immigration.go.kr/HP/TIMM/index.do?strOrgGbnCd=104000]]
+
+== 역이민 정보 ==
+* 다음카페: [[http://cafe.daum.net/back2korea]]
+** [[역이민 절차 |http://blog.koreadaily.com/view/myhome.html?fod_style=B&med_usrid=jamesusj&cid=396823&fod_no=6]]
+** [[재외국민등록 | https://www.mofa.go.kr/www/pgm/m_3448/uss/overseas/overseas.do]]
+** '''[[재외동포 생활법령|http://easylaw.go.kr/CSP/CsmMain.laf?csmSeq=1136]]''' (<u>[[PDF | https://github.com/modrpc/money/blob/master/law/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC.pdf]]</u>)
+** [[재외동포 비자 (F-4) | http://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1136&ccfNo=3&cciNo=2&cnpClsNo=2&menuType=onhunqna]]
+** [[재외동포의 출입국과 법적지위에 관한 법령 | http://www.mofa.go.kr/www/brd/m_3454/view.do?seq=274435&srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&page=8]]
+* 서울 글로벌 센터: [[http://www.global.seoul.go.kr]]
+
+
 == 거소증 (시민권자만) ==
 * [[ 국내 거소 신고|http://overseas.mofa.go.kr/us-ko/brd/m_4478/view.do?seq=1110183&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=&page=1]]
 
@@ -17,18 +28,6 @@
 *** 6개월 이내 촬영한 칼라사진 3매 (허용되는 사진규격) 대리접수 불가
 
 == 의료보험 ==
-
-
-
-
-== 역이민 정보 ==
-* 다음카페: [[http://cafe.daum.net/back2korea]]
-** [[역이민 절차 |http://blog.koreadaily.com/view/myhome.html?fod_style=B&med_usrid=jamesusj&cid=396823&fod_no=6]]
-** [[재외국민등록 | https://www.mofa.go.kr/www/pgm/m_3448/uss/overseas/overseas.do]]
-** '''[[재외동포 생활법령|http://easylaw.go.kr/CSP/CsmMain.laf?csmSeq=1136]]''' (<u>[[PDF | https://github.com/modrpc/money/blob/master/law/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC.pdf]]</u>)
-** [[재외동포 비자 (F-4) | http://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1136&ccfNo=3&cciNo=2&cnpClsNo=2&menuType=onhunqna]]
-** [[재외동포의 출입국과 법적지위에 관한 법령 | http://www.mofa.go.kr/www/brd/m_3454/view.do?seq=274435&srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&page=8]]
-* 서울 글로벌 센터: [[http://www.global.seoul.go.kr]]
 
 = 미국 정부 기관 =
 * <u>[[서울 미대사관 | https://kr.usembassy.gov/embassy-consulate/seoul/]]</u>
