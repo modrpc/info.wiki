@@ -13,5 +13,5 @@
 * Google-search "logo"
 
 = 폰트 =
-* [[www.fonts.com]]
+* [[http://www.fonts.com]]
 
