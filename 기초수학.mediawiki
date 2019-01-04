@@ -2,7 +2,8 @@
 
 = 통계학 =
 * [[통계학|https://namu.wiki/w/%ED%86%B5%EA%B3%84%ED%95%99]]
-* [[위키:통계학 용어모음|https://ko.wikipedia.org/wiki/%EB%B6%84%EB%A5%98:%ED%86%B5%EA%B3%84%ED%95%99_%EC%9A%A9%EC%96%B4]]
+* [[위키: 통계학 용어모음|https://ko.wikipedia.org/wiki/%EB%B6%84%EB%A5%98:%ED%86%B5%EA%B3%84%ED%95%99_%EC%9A%A9%EC%96%B4]]
+* [[위키: 통계학 theorems|https://ko.wikipedia.org/wiki/%EB%B6%84%EB%A5%98:%ED%86%B5%EA%B3%84%ED%95%99_%EC%9A%A9%EC%96%B4]]
 
 == 평균 ==
 * [[산술/기하/조화평균|http://www.statground.org/index.php?mid=FreeArticles&document_srl=1037]]
