@@ -22,6 +22,8 @@
 * [[대수의 법칙|https://namu.wiki/w/%ED%81%B0%20%EC%88%98%EC%9D%98%20%EB%B2%95%EC%B9%99]] ([[위키|https://ko.wikipedia.org/wiki/%ED%81%B0_%EC%88%98%EC%9D%98_%EB%B2%95%EC%B9%99]])
 
 = 확률론 =
+* [[위키: 확률론 theorems|https://ko.wikipedia.org/wiki/%EB%B6%84%EB%A5%98:%ED%99%95%EB%A5%A0%EB%A1%A0_%EC%A0%95%EB%A6%AC]]
+
 == Discrete distributions ==
 * [[discrete uniform distribution|https://en.wikipedia.org/wiki/Discrete_uniform_distribution]]
 * [[hypergeometric distribution|https://en.wikipedia.org/wiki/Hypergeometric_distribution]]
