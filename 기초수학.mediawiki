@@ -37,6 +37,8 @@
 * [[normal distribution|https://en.wikipedia.org/wiki/Normal_distribution]]
 * [[chi-squared distribution|https://en.wikipedia.org/wiki/Chi-squared_distribution]]
 
+== Random walks ==
+* [[Random walk|https://en.wikipedia.org/wiki/Random_walk]]
 
 == Kelly Criterion ==
 * [[Kelly criterion|https://en.wikipedia.org/wiki/Kelly_criterion]]
