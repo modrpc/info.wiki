@@ -63,6 +63,10 @@
 == 은행 ==
 * BOA를 없애고, Citibank로 바꿀것(?)
 * Citibank credit card 좋은것으로 하나 발급
+* FDIC에서 은행 정보 (e.g. financial) 확인 방법
+** [[FDIC bank finder|https://research.fdic.gov/bankfind/]]
+*** e.g. Marcus bank: FDIC #: 33124
+
 
 == 투자 ==
 * '''W-8BEN''': [[Certificate of Foreign Status of Beneficial Owner for United States Tax Withholding and Reporting (Individuals) | https://www.irs.gov/pub/irs-pdf/fw8ben.pdf]]
