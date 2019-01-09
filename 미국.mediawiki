@@ -29,9 +29,15 @@
 ** Federal tax: long-term 의 경우는 joint-filing의 경우, income이 $77000 이하이면 0%
 ** tax calculator: [[https://smartasset.com/investing/capital-gains-tax-calculator#w5uHlFir50]]
 
+* '''주소지'''
+** global mail service
 
 * '''이사 준비'''
 ** [[역이민 준비|http://blog.koreadaily.com/view/myhome.html?fod_style=B&med_usrid=thewaytax&cid=402013&fod_no=8]]
+
+* '''장비 구입'''
+** thinkpad x280
+
 
 == 한국 setup ==
 * '''한국내 수입관리'''
@@ -46,6 +52,15 @@
 
 * '''증여 관리'''
 ** 금고: 골드바 [[http://magazine.hankyung.com/money/apps/news?popup=0&nid=02&c1=2001&nkey=2016062300133086542&mode=sub_view]]
+
+* '''초기 구입'''
+** 자동차: 산타페 4WD 가죽시트
+** 컴퓨터 장비: 모니터 30인치, 
+** 사무실 장비: 책상
+
+* '''중기 구입'''
+** 연구실 setup
+
 
 
 = 한국 =
