@@ -55,7 +55,7 @@
 
 * '''초기 구입'''
 ** 자동차: 산타페 4WD 가죽시트
-** 컴퓨터 장비: 모니터 30인치, 저렴한 laptop, 도킹 station, laptop lock, wired/wireless 네트웍 setup
+** 컴퓨터 장비: wired/wireless 네트웍 setup;  thinkpad x220; acer monitor 사용
 ** 사무실 장비: 책상, 의자, 책장, 응접세트
 ** 5층 장비: 금고, TV 기타
 
