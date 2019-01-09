@@ -36,8 +36,14 @@
 * [[https://matplotlib.org/index.html]]
 
 == NumPy ==
-* multi-dim array objects to store homogeneous or heterogeneous data
-* functions/methods to operate on such array objects
+* ''Numerical Python''의 약자
+* 기본 feature
+** '''ndarray''': multi-dim array objects to store homogeneous or heterogeneous data
+** functions/methods to operate on such array objects -- either for element-wise computation or operations between arrays
+** tools for reading/writing arrays to disk
+** linear algebra operations, fourier transform, random number generation
+** C API to enable Python extensions and native C/C++ code to access NumPy's data structures and computational facilities
+
 
 == SciPy ==
 * collection of sublibraries and functions for science or finance
