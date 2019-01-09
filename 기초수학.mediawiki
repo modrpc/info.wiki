@@ -17,6 +17,9 @@
 *** 편도 1km라 한다면, 갈때 드는 시간은 1/x; 돌아올때 드는 시간은 1/y
 *** 왕복 2 km에 1/x + 1/y의 시간이 드는 세미 되므로 평균 시속은 2/(1/x+1/y)
 
+== 공분산 ==
+* [[공분산과 상관계수|https://datascienceschool.net/view-notebook/4cab41c0d9cd4eafaff8a45f590592c5/]]
+
 == 중심극한정리 ==
 * [[Central Limit Theorem|https://ko.wikipedia.org/wiki/%EC%A4%91%EC%8B%AC_%EA%B7%B9%ED%95%9C_%EC%A0%95%EB%A6%AC]]
 * [[대수의 법칙|https://namu.wiki/w/%ED%81%B0%20%EC%88%98%EC%9D%98%20%EB%B2%95%EC%B9%99]] ([[위키|https://ko.wikipedia.org/wiki/%ED%81%B0_%EC%88%98%EC%9D%98_%EB%B2%95%EC%B9%99]])
