@@ -53,16 +53,17 @@
 * '''증여 관리'''
 ** 금고: 골드바 [[http://magazine.hankyung.com/money/apps/news?popup=0&nid=02&c1=2001&nkey=2016062300133086542&mode=sub_view]]
 
-* '''초기 구입'''
-** 자동차: 산타페 4WD 가죽시트
+* '''초기 setup''' (세금혜택을 위해 비용처리)
+** 자동차: 산타페 4WD 가죽시트  
 ** 컴퓨터 장비: wired/wireless 네트웍 setup;  thinkpad x220; acer monitor 사용
-** 사무실 장비: 책상, 의자, 책장, 응접세트
+** 사무실 장비: 책상, 의자, 책장, 응접세트  
 ** 5층 장비: 금고, TV 기타
 
-
-* '''중기 구입'''
-** 연구실 setup: thinkpad t480
-
+* '''중기 setup''' (세금혜택을 위해 비용처리)
+** 연구실 setup: 책장, 책상 짤것, 중간 table, 고성능 데스크탑; dual monitors (27 inch each)
+*** 현재 HP 데스크탑: server로 사용
+*** 고성능 데스크탑: 작업 장비
+*** UPS 파워 시스템
 
 
 = 한국 =
