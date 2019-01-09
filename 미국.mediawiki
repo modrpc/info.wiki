@@ -17,6 +17,7 @@
 
 * '''미국 전화'''
 ** 각각 하나씩 그대로 번호를 가지고 있을것
+** unlocked phone으로 바꿀것; 그리고 verizon에서 ting과 같은 저가 plan으로 바꿀것
 
 * '''CA Income Tax'''
 ** income tax 없는 곳으로 이사 또는 safe harbor rule
