@@ -2,7 +2,8 @@
 == 미국 setup ==
 * '''자산관리'''
 ** IRA: 25만불 (Fidelity)
-** 예금: 50만불  
+** 예금: 25만불 (BoA 또는 다른 은행)
+** 저금: 25만불 (Marcus)
 ** 투자: 100만불 (Schwab)
 
 * ''미국 은행계좌'''
@@ -36,6 +37,7 @@
 ** 통장으로: 2만불
 
 * '''증여 관리'''
+** 금고: 골드바 [[http://magazine.hankyung.com/money/apps/news?popup=0&nid=02&c1=2001&nkey=2016062300133086542&mode=sub_view]]
 
 
 = 한국 =
