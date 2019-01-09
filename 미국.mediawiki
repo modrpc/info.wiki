@@ -1,10 +1,10 @@
 = Transfer Prep =
-* '''자금'''
+* '''자산관리'''
 ** IRA: 25만불
 ** 예금: 50만불
 ** 투자: 100만불
 
-* '''CA Income TAX'''
+* '''CA Income Tax'''
 ** income tax 없는 곳으로 이사 또는 safe harbor rule
 ** [[california income tax rule|https://www.palmspringstaxandtrustlawyers.com/moving-overseas-california-residency-minefield-expats/]]
 ** <u>'''[[guideline for determining CA non-residency status|https://www.ftb.ca.gov/forms/2018/18_1031.pdf]]'''</u>
