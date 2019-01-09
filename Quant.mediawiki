@@ -52,6 +52,13 @@
 == PyTables ==
 * Popular wrapper for the HDF5 data storage library ([[http://www.hdfgroup.org/HDF5]])
 * implement optimized, disk-based I/O operations based on hierarchical database/file format
+* '''scipy.integrate''':  numerical integration routines and differential equation solvers
+* '''scipy.linalg''':  linear algebra routines and matrix decompositions extending beyond those provided in numpy.linalg
+* '''scipy.optimize''':  function optimizers (minimizers) and root finding algorithms
+* '''scipy.signal''': signal processing tools
+* '''scipy.sparse''': sparse matrices and sparse linear system solvers
+* '''scipy.special''': wrapper around SPECFUN, a Fortran library implementing many common mathematical functions, such as the gamma function
+* '''scipy.stats''':  standard continuous and discrete probability distributions (density functions, samplers, continuous distribution functions), various statistical tests, and more descriptive statistics
 
 = R for Data Science =
 == R packages ==
