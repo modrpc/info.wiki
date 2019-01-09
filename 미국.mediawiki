@@ -1,14 +1,14 @@
 = Transfer Prep =
-* 자금
+* '''자금'''
 ** IRA: 25만불
 ** 예금: 50만불
 ** 투자: 100만불
 
-* 주소지
-** income tax 없는 곳으로 이사
+* '''주소지'''
+** income tax 없는 곳으로 이사 또는 safe harbor rule
 ** [[california income tax rule|https://www.palmspringstaxandtrustlawyers.com/moving-overseas-california-residency-minefield-expats/]]
 ** [[workingus article|http://www.workingus.com/forums/topic/%EC%9D%80%ED%87%B4-%ED%9B%84-%EB%B3%B5%EC%88%98%EA%B5%AD%EC%A0%81%EC%9C%BC%EB%A1%9C-%ED%95%9C%EA%B5%AD-%EC%82%B4-%EB%95%8C-state-tax/]]
-
+* [[법률사무소 답변|http://www.songhyuntax.com/news/2016/9/28/--5]]
 
 
 = 한국 =
