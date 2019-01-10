@@ -94,9 +94,13 @@
 * consolidate 
 * 계수관리: 철저히 수치로 계산할것. 품목당 생산수/판매수/ 자격/ 만드는 시간
 
-== Profit sharing ==
-* Key member들은 partner로 승격
-* Partner들은 profit sharing
+== 사기진작 ==
+* '''Profit sharing'''
+** Key member들은 partner로 승격
+** Partner들은 profit sharing
+
+* 연수 (서울, 일본, 대만)
+** key member (2년에 1회);  regular member (3년에 1회)
 
 == 포장 등 기타 관련 기구 구입 ==
 * R. S. Hughes: [[https://www.rshughes.com/]]
