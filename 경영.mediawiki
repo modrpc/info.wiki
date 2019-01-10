@@ -7,15 +7,19 @@
 * <u>'''TODO: 인사관리 소프트웨어 setup'''</u>
 
 === 국민연금 ===
+* [[위키|https://namu.wiki/w/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88]]
 * 사업주 4.5%  근로자 4.5% 부담
 
 === 건강보험 ===
+* [[위키|https://namu.wiki/w/%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98]]
 * 사업주 3.26%  근로자 3.26%
 
 === 고용보험 ===
+* [[위키|https://namu.wiki/w/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98]]
 * 사업주 0.9%  근로자 0.65% 
 
 === 산재보험 ===
+* [[위키|https://namu.wiki/w/%EC%82%B0%EC%9E%AC%EB%B3%B4%ED%97%98]]
 * 사업주 0.7%  근로자 0% 
 
 
