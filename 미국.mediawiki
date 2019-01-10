@@ -124,6 +124,8 @@
 
 
 = 미국 =
+* '''<u>[[Expatriates.stackexchange|https://expatriates.stackexchange.com]]</u>'''
+
 == 미국내 주소 ==
 * State Income Tax: [[https://en.wikipedia.org/wiki/State_income_tax]]
 * State Property tax: [[https://taxfoundation.org/how-high-are-property-taxes-your-state/]]
