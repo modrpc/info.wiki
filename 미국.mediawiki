@@ -16,8 +16,9 @@
 ** 또 하나 더 남길것 (chase amazon?)
 
 * '''미국 전화'''
-** 각각 하나씩 그대로 번호를 가지고 있을것
+** 각각 하나씩 그대로 번호를 가지고 있을것(?)
 ** unlocked phone으로 바꿀것; 그리고 verizon에서 ting과 같은 저가 plan으로 바꿀것
+** [[또는 google voice로 port the number|https://expatriates.stackexchange.com/questions/5752/keeping-a-us-phone-number]]
 
 * '''CA Income Tax'''
 ** income tax 없는 곳으로 이사 또는 safe harbor rule
