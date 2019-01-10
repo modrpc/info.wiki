@@ -64,7 +64,8 @@
 * '''증여 관리'''
 ** 금고: 골드바 [[http://magazine.hankyung.com/money/apps/news?popup=0&nid=02&c1=2001&nkey=2016062300133086542&mode=sub_view]]
 ** [[미국 송금|https://www.milemoa.com/bbs/board/4330188]]
-** 2억정도는 차용증을 쓰고 이자를 지급하면 증여세 피할수 있음
+** 2억정도는 차용증을 쓰고 이자를 지급하면 증여세 피할수 있음(?)
+** [[부담부 증여|http://news.bizwatch.co.kr/article/tax/2018/07/02/0007]]
 
 * '''초기 setup''' (세금혜택을 위해 비용처리)
 ** 자동차: 산타페 4WD 가죽시트  
