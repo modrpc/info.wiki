@@ -39,8 +39,9 @@
 * '''이사 준비'''
 ** [[역이민 준비|http://blog.koreadaily.com/view/myhome.html?fod_style=B&med_usrid=thewaytax&cid=402013&fod_no=8]]
 
-* '''장비 구입'''
+* '''장비/용품 구입'''
 ** thinkpad x280
+** amazonbasics ruled notebooks
 
 
 == 한국 setup ==
