@@ -91,6 +91,18 @@
 * [[생산관리|https://namu.wiki/w/생산관리]]
 * 재화와 서비스의 (1) 생산기획(Planning) - (2) 원자재공급(Logistics, Sourcing) - (3) 생산(Making) - (4) 운송(Distribution, Delivery) - (5) 운송된 상품의 반송 및 환불(Return)의 프로세스를 효율적으로 만드는 것을 목표로 한다
 
+== 공급사슬관리 ==
+* SCM (Supply Chain Management)
 
-= 서비스 관리 =
+== 물류관리 ==
+* Logistics Management
+
+
+== 생산운영관리 ==
+== 서비스운영관리 ==
 * [[서비스운영관리|https://namu.wiki/w/%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9A%B4%EC%98%81%EA%B4%80%EB%A6%AC]]
+
+== 품질관리 ==
+== 생산전략 ==
+
+
