@@ -33,6 +33,9 @@
 ** Federal tax: long-term 의 경우는 joint-filing의 경우, income이 $77000 이하이면 0%
 ** tax calculator: [[https://smartasset.com/investing/capital-gains-tax-calculator#w5uHlFir50]]
 
+* '''FICA: Social Security Tax'''
+
+
 * '''주소지'''
 ** global mail service
 
