@@ -83,7 +83,8 @@
 = 마케팅 =
 
 = 경영전략 =
-* [[위키|https://namu.wiki/w/%EA%B2%BD%EC%98%81%EC%A0%84%EB%9E%B5]]
+* [[경영전략 위키|https://namu.wiki/w/%EA%B2%BD%EC%98%81%EC%A0%84%EB%9E%B5]]
+* '''[[벤치마킹]]'''
 
 = 생산 서비스 관리 =
 * [[생산관리|https://namu.wiki/w/생산관리]]
