@@ -36,9 +36,6 @@
 * Reverse Engineering: 푸드 스캐너, 음식 성분 분석기
 ** SCIO: [https://www.consumerphysics.com/myscio/order]
 
-= 로고 디자인 =
-* free logo design site에서 아이디어 얻을것
-
 = 인테리어/외장 =
 * 바닥은 나무 마루로 바꿀것
 * 빵 만드는 공장 공개/유리로 (Boudin 과 같은 식으로)
@@ -71,6 +68,9 @@
 == Logo ==
 * 좀 더 고급스러운 로고로 바꿀것
 * [[ULINE sipping/packaging supplies|https://www.uline.com/cls_shipping/]]
+* free logo design site에서 아이디어 얻을것
+* fonts
+* 무료한글폰트: [[https://brunch.co.kr/@jade/203]]
 
 == 포장 기법 ==
 * 빵을 개별 포장 해준다.
