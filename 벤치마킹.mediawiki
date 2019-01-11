@@ -11,7 +11,7 @@
 ** 카페 아다지오 커피: [[http://news.mk.co.kr/newsRead.php?no=109163&year=2015]]
 * 수문당: [[https://band.us/band/66373079/post/2715]]
 * 대전 성심당: [[성심당 경영전략|https://www.huffingtonpost.kr/2016/01/21/story_n_9037054.html]], [[튀김소보로|http://noproblemyourlife.tistory.com/entry/%EC%84%B1%EC%8B%AC%EB%8B%B9-%ED%8A%80%EA%B9%80%EC%86%8C%EB%B3%B4%EB%A1%9C%EB%A1%9C-%EC%9C%A0%EB%AA%85%ED%95%9C-%EC%A0%84%EA%B5%AD3%EB%8C%80%EB%B9%B5%EC%A7%91-%EC%A4%91-%ED%95%98%EB%82%98-%EB%8C%80%EC%A0%84-%EC%98%A4%EB%9E%98%EB%90%9C-%EB%B9%B5%EC%A7%91-%ED%8A%B9%EB%B3%84%ED%95%9C-%EB%A8%B9%EA%B1%B0%EB%A6%AC]]
-* <u>'''[[전국빵지도 1편|https://www.siksinhot.com/theme/magazine/1964]] [[전국빵지도 2편|https://www.siksinhot.com/theme/magazine/1958]]'''</u>
+* <u>'''[[전국빵지도 1편|https://www.siksinhot.com/theme/magazine/1964]]'''</u> <u>'''[[전국빵지도 2편|https://www.siksinhot.com/theme/magazine/1958]]'''</u>
 [[https://github.com/modrpc/finance/blob/master/data/bakery-map.jpg]]
 
 
