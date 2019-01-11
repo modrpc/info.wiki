@@ -1,7 +1,10 @@
 = 미적분 =
+* '''[[3blue1brown calculus|https://www.youtube.com/watch?v=WUvTyaaNkzM]]'''
 
 = 선형대수학 =
-* '''Gibert Strang MIT lectures''': [[https://www.youtube.com/watch?v=ZK3O402wf1c&list=PL49CF3715CB9EF31D]]
+* '''[[Gibert Strang MIT lectures|https://www.youtube.com/watch?v=ZK3O402wf1c&list=PL49CF3715CB9EF31D]]'''
+* '''3blue1brown linear algebra|https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab]]'''
+
 * 두개의 기본 질문 (2차원을 가정했을때)
 ** AX = B  (where A = (1, -2)^t,  X = (x, y)^t, B = (0, 1)^t) 를 만족하는 x가 존재하는가?
 ** 모든 X의 값의 range (all x, y values)에 대해 Ax는 2차원 전체를 fill-in 할수 있는가?
