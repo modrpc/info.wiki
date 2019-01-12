@@ -31,6 +31,8 @@
 ** 협회가입, todo list
 
 
+= 경영 전략 =
+* max 대비 7-80%정도의 quality를 40-50%의 price로 제공
 
 = 기술 =
 * Reverse Engineering: 푸드 스캐너, 음식 성분 분석기
