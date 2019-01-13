@@ -1,1 +1,3 @@
 = 초기 단계 및 중요 결정사항 =
+== 제과점의 타입은 무엇인가 ==
+* Bakery & Cafe, Cake & Cafe, Full Line + Berverage, etc. (see book)
