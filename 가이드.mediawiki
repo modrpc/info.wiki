@@ -1,3 +1,9 @@
+= 기초지식 =
+== 가게 종류 ==
+
+== 빵 ==
+* [[빵종류 위키|https://namu.wiki/w/%EB%B9%B5/%EC%A2%85%EB%A5%98]]
+
 = 초기 단계 및 중요 결정사항 =
 == 제과점의 타입은 무엇인가 ==
 * Bakery & Cafe, Cake & Cafe, Full Line + Berverage, etc. (see book)
