@@ -69,6 +69,8 @@
 
 == Logo ==
 * 좀 더 고급스러운 로고로 바꿀것
+** Blue bottle coffee나 하얀 배경에 로고 하나만; 일본 푸딩 포장지 참고
+** "since 1949": 오래된 역사 부각
 * [[ULINE sipping/packaging supplies|https://www.uline.com/cls_shipping/]]
 * free logo design site에서 아이디어 얻을것
 * fonts
