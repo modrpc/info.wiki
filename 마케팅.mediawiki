@@ -1,7 +1,11 @@
-= 소상공인 정보 =
+= 정보 =
+== 소상공인 정보 ==
 * [[소상공인 실태보고서|https://www.google.com/search?q=%EC%A0%84%EA%B5%AD+%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8+%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC+%EB%B3%B4%EA%B3%A0%EC%84%9C&rlz=1C1CHBD_en&oq=%EC%A0%84%EA%B5%AD+%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8+%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC+%EB%B3%B4%EA%B3%A0%EC%84%9C&aqs=chrome..69i57.10164j0j7&sourceid=chrome&ie=UTF-8]]
 
-= Sites =
+== 음식사진 잘 찍기 ==
+* [[article|https://unzengan.com/184]]
+
+== 웹사이트 ==
 * [[나무위키 | https://namu.wiki/w/%EB%A7%88%EC%BC%80%ED%8C%85]], [[위키 | https://ko.wikipedia.org/wiki/%EB%A7%88%EC%BC%80%ED%8C%85]]
 * [[https://www.datalab.naver.com]]: 창업자라면 파악해야할 최신 트렌드를 알 수 있는 사이트
 * [[https://www.tailorbrands.com]]: 로고 디자인 간단하게 만들 수 있어요!
@@ -14,7 +18,7 @@
 * [[https://cafe.naver.com/1ceostudying]]: 창업 및 1인기업에 대한 정보들을 공부할 수 있는 사이트
 * [[https://www.similarweb.com]]: 개인 사이트나 앱의 트레픽을 분석 할 수 있는 사이트
 
-= Shop =
+= 가게 =
 == Customer Tracking ==
 * 방문 통계
 * [[http://www.behavioranalyticsretail.com/7-technologies-to-track-people/]]
