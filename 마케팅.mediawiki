@@ -1,3 +1,6 @@
+= 소상공인 정보 =
+* [[소상공인 실태보고서|https://www.google.com/search?q=%EC%A0%84%EA%B5%AD+%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8+%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC+%EB%B3%B4%EA%B3%A0%EC%84%9C&rlz=1C1CHBD_en&oq=%EC%A0%84%EA%B5%AD+%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8+%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC+%EB%B3%B4%EA%B3%A0%EC%84%9C&aqs=chrome..69i57.10164j0j7&sourceid=chrome&ie=UTF-8]]
+
 = Sites =
 * [[나무위키 | https://namu.wiki/w/%EB%A7%88%EC%BC%80%ED%8C%85]], [[위키 | https://ko.wikipedia.org/wiki/%EB%A7%88%EC%BC%80%ED%8C%85]]
 * [[https://www.datalab.naver.com]]: 창업자라면 파악해야할 최신 트렌드를 알 수 있는 사이트
