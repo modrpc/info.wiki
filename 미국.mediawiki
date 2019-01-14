@@ -81,6 +81,7 @@
 *** 현재 HP 데스크탑: server로 사용
 *** 고성능 데스크탑: 작업 장비
 *** UPS 파워 시스템
+** 일본영화 "Like Someone in Love"에 나오는 인테리어
 
 * '''장기 setup''' (비용처리)
 ** gym: treadmill, 간단한 weight
