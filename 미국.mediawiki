@@ -1,11 +1,16 @@
 = Transfer Prep =
 == 미국 setup ==
 * '''자산관리'''
-** IRA: 25만불 (Fidelity)
-** 예금: 25만불 (BoA 또는 다른 은행)
-** 저금: 25만불 (Marcus)
-** 투자: 100만불 (Schwab)
-** Social security: ??
+** me:
+*** IRA: 25만불 (Fidelity)
+*** Marcus: 2만불
+*** Schwab: 2만불
+*** Social security: ??
+** hshim:
+*** checking account: 25만불 (citibank)
+*** savings account: 25만불 (amex bank)
+*** 투자: 100만불 (Vanguard)
+*** Social security: ??
 
 == 영주권 포기 vs 시민권 장단 ==
 * 시민권: 국적포기세, 부부간 증여/상속세, IRA/social-security, 혹 중간에 돌아갈 경우
