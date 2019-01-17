@@ -2,7 +2,8 @@
 == 미국 setup ==
 * '''자산관리'''
 ** me:
-*** IRA: 25만불 (Fidelity)
+*** IRA: 25만불 (Fidelity): BoA/marcus account에 연결해 놓을것
+*** BoA: 2만불
 *** Marcus: 2만불
 *** Schwab: 2만불
 *** Social security: ??
