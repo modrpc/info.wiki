@@ -164,7 +164,13 @@
 
 
 = 미국 =
+== Expat 일반정보 ==
 * '''<u>[[Expatriates.stackexchange|https://expatriates.stackexchange.com]]</u>'''
+
+== 영사민원 ==
+* [[재외국민이 알아야할 영사민원 안내|http://overseas.mofa.go.kr/us-chicago-ko/brd/m_4755/view.do?seq=1337336&srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&page=1]]
+
+
 
 == 미국내 주소 ==
 * State Income Tax: [[https://en.wikipedia.org/wiki/State_income_tax]]
