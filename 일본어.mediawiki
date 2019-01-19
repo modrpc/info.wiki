@@ -6,6 +6,10 @@
 * [[한경 시사일본어학원|http://snacker.hankyung.com/author/jj-creator]]
 * NHK 월드 일본어 첫걸음: [[https://www.nhk.or.jp/lesson/korean/]]
 
+= 학습 =
+== 카타카나 ==
+* [[카타카나 퀴즈|https://www.sporcle.com/games/CommodoreAmazing/Katakana]]
+
 = 단어장 =
 == 하루 ==
 * 아침: 朝 (あさ)
