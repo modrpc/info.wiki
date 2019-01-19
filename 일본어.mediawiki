@@ -9,6 +9,8 @@
 = 학습 =
 == 카타카나 ==
 * [[카타카나 퀴즈|https://www.sporcle.com/games/CommodoreAmazing/Katakana]]
+== 한자 ==
+* [[한자 detection|https://kanji.sljfaq.org/]]
 
 = 단어장 =
 == 하루 ==
