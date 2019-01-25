@@ -1,0 +1,66 @@
+= 퀀트 사이트 =
+* [[genport|http://genport.newsystock.com]]: 시뮬레이션
+
+== 퀀트 데이타: 한국 ==
+* [[네이버 퀀트킹|https://cafe.naver.com/quantking]]: 퀀트 재무데이타 제공
+* Jaden-agent blog:
+** [[DART에서 재무제표 읽어오기|https://blog.naver.com/jaden-agent/221182213710]]
+** [[DART에서 배당 관련 공시 읽어오기|https://blog.naver.com/jaden-agent/221165184133]]
+** [[금감원 전자공시(DART) 크롤링|https://woosa7.github.io/fss_dart/]]
+
+== 퀀트 데이타: 해외 ==
+* '''[[On-line data|https://quant.stackexchange.com/questions/141/what-data-sources-are-available-online]]'''
+** [[http://www.quandl.com]]
+** [[https://intrinio.com/]]
+** [[https://www.alphavantage.co/]]: API key: 7PD21081NWJZS8A5
+* Kenneth French Data Library
+* AQRd Data library
+* portfolio visualizer: 자산배분, 듀얼 모멘텀 등 전력의 백테스트
+
+
+= Python for Data Analysis =
+== DX Analytics ==
+* Python Quant Library: [[https://dx-analytics.com/]]
+
+== NumPy ==
+* ''Numerical Python''의 약자
+* 기본 feature
+** '''ndarray''': multi-dim array objects to store homogeneous or heterogeneous data
+** functions/methods to operate on such array objects -- either for element-wise computation or operations between arrays
+** tools for reading/writing arrays to disk
+** linear algebra operations, fourier transform, random number generation
+** C API to enable Python extensions and native C/C++ code to access NumPy's data structures and computational facilities
+
+
+== Pandas ==
+* Pandas (Python Data Access Library): [[https://pandas.pydata.org]]
+** builds on top of '''NumPy''' and provides richer classes for analysis of time series and tabular data
+* '''DataFrame''': [[https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html]]
+* '''Pandas datareader''': [[https://pandas-datareader.readthedocs.io/en/latest]]
+** data sources: [[http://pandas-datareader.readthedocs.io/en/latest/remote_data.html]]
+** 네이버 금융에서 data 가져오기 [[http://excelsior-cjh.tistory.com/109]]
+** [[DART에서 재무제표 읽어오기|https://m.blog.naver.com/PostView.nhn?blogId=jaden-agent&logNo=221182213710]]
+** 한국 주식분석 (Creon): [[http://excelsior-cjh.tistory.com/category/Python/주식%20분석]]
+
+== Matplotlib ==
+* [[https://matplotlib.org/index.html]]
+
+== SciPy ==
+* collection of sublibraries and functions for science or finance
+* e.g. functions for cubic splies interpolations, numerical integration, etc.
+
+== PyTables ==
+* Popular wrapper for the HDF5 data storage library ([[http://www.hdfgroup.org/HDF5]])
+* implement optimized, disk-based I/O operations based on hierarchical database/file format
+* '''scipy.integrate''':  numerical integration routines and differential equation solvers
+* '''scipy.linalg''':  linear algebra routines and matrix decompositions extending beyond those provided in numpy.linalg
+* '''scipy.optimize''':  function optimizers (minimizers) and root finding algorithms
+* '''scipy.signal''': signal processing tools
+* '''scipy.sparse''': sparse matrices and sparse linear system solvers
+* '''scipy.special''': wrapper around SPECFUN, a Fortran library implementing many common mathematical functions, such as the gamma function
+* '''scipy.stats''':  standard continuous and discrete probability distributions (density functions, samplers, continuous distribution functions), various statistical tests, and more descriptive statistics
+
+= R for Data Science =
+== R packages ==
+* [[Emacs ESS mode|http://ess.r-project.org/Manual/ess.html]]
+* [[quantmod|https://cran.r-project.org/web/packages/quantmod/quantmod.pdf]]

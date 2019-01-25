@@ -1,0 +1,251 @@
+= Transfer Prep =
+== 미국 setup ==
+* '''자산관리'''
+** me:
+*** IRA: 25만불 (Fidelity): BoA/marcus account에 연결해 놓을것
+*** BoA: 2만불
+*** Marcus: 2만불
+*** Schwab: 2만불
+*** Social security: ??
+** hshim:
+*** checking account: 25만불 (citibank)
+*** savings account: 25만불 (amex bank)
+*** 투자: 100만불 (Vanguard)
+*** Social security: ??
+
+== 영주권 포기 vs 시민권 장단 ==
+* 시민권: 국적포기세, 부부간 증여/상속세, IRA/social-security, 혹 중간에 돌아갈 경우 (don't burn bridge)
+** 미국재산에 대한 한국세금: capital gain
+** 한국재산에 대한 미국세금:
+* 영주권 포기: 한국사업 용이, 미국 세금 안내도 됨 (안그러면 둘중에 큰쪽에 맞춰 내야함)
+** exit tax: [[https://www.irs.gov/individuals/international-taxpayers/expatriation-tax#_Expatriation_after_June_17,%202008]]
+** exit tax 2: [[http://www.mytaxhouse.com/?p=1395]]
+** [[F8854 Initial and Annual Expatriation Statement|https://www.irs.gov/pub/irs-pdf/f8854.pdf]]  ([[instruction|https://www.irs.gov/pub/irs-pdf/i8854.pdf]])
+
+* '''미국 은행계좌'''
+** [[우리, 외환은행 계좌|http://www.workingus.com/forums/topic/%EC%9D%B4%EC%A0%A0-%EB%AF%B8%EA%B5%AD%EC%97%90%EC%84%9C%EB%8F%84-%ED%95%9C%EA%B5%AD%ED%86%B5%EC%9E%A5-%EA%B3%84%EC%A2%8C-%EA%B0%9C%EC%84%A4%EA%B0%80%EB%8A%A5-%EB%AF%B8%EC%A3%BC-%EC%9A%B0%EB%A6%AC/]]
+
+* '''미국 신용카드'''
+** Skypass VISA 남길것
+** 또 하나 더 남길것 (chase amazon?)
+
+* '''sell house'''
+** [[tax calculation|https://www.nolo.com/legal-encyclopedia/when-home-sellers-can-reduce-capital-gains-tax-using-expenses-sale.html]]
+
+* '''미국 전화'''
+** 각각 하나씩 그대로 번호를 가지고 있을것(?)
+** unlocked phone으로 바꿀것; 그리고 verizon에서 ting과 같은 저가 plan으로 바꿀것
+** [[또는 google voice로 port the number|https://expatriates.stackexchange.com/questions/5752/keeping-a-us-phone-number]]
+
+* '''CA Income Tax'''
+** income tax 없는 곳으로 이사 또는 safe harbor rule
+** [[california income tax rule|https://www.palmspringstaxandtrustlawyers.com/moving-overseas-california-residency-minefield-expats/]]
+** <u>'''[[guideline for determining CA non-residency status|https://www.ftb.ca.gov/forms/2018/18_1031.pdf]]'''</u>
+** <u>[[CA guideline|https://www.ftb.ca.gov/individuals/fileRtn/Nonresidents-Part-Year-Residents.shtml]]</u>
+** [[workingus article|http://www.workingus.com/forums/topic/%EC%9D%80%ED%87%B4-%ED%9B%84-%EB%B3%B5%EC%88%98%EA%B5%AD%EC%A0%81%EC%9C%BC%EB%A1%9C-%ED%95%9C%EA%B5%AD-%EC%82%B4-%EB%95%8C-state-tax/]]
+** [[법률사무소 답변|http://www.songhyuntax.com/news/2016/9/28/--5]]
+** [[article #2|https://www.taxesforexpats.com/articles/expat-tax-rules/the-state-of-california-can-expats-ever-leave-tax-wise.html]], [[article #3|https://www.greenbacktaxservices.com/blog/expat-tax-ca-state-taxes/]]
+
+* '''Federal/CA Captital Gain Tax'''
+** Federal tax: long-term 의 경우는 joint-filing의 경우, income이 $77000 이하이면 0%
+** tax calculator: [[https://smartasset.com/investing/capital-gains-tax-calculator#w5uHlFir50]]
+
+* '''FICA: Social Security Tax'''
+
+
+* '''주소지'''
+** global mail service
+
+* '''이사 준비'''
+** [[역이민 준비|http://blog.koreadaily.com/view/myhome.html?fod_style=B&med_usrid=thewaytax&cid=402013&fod_no=8]]
+
+* '''장비/용품 구입'''
+** thinkpad x280
+** amazonbasics ruled notebooks
+
+
+== 한국 setup ==
+* '''한국내 수입관리'''
+** 미국 면세 한도내에서 한국통장으로 (60K): 계속 적립 또는 증권계좌 연동 투자
+** 심혜원 현금으로 (50K)
+** 어머니 (100K): 적립
+** 아버지 (100K): 제원/승훈 송금 + 신용카드 개설 (family member로)
+
+* '''한국 은행/신용카드'''
+
+* '''제원/승훈 송금'''
+** 1년에 1번 미국방문: 2만불
+** 제원 승훈 방문시: 2만불
+** 통장으로: 2만불
+
+* '''핸드폰'''
+** [[개인사업자 절세팁 4편. 전화요금, 휴대폰요금 세금계산서 발급|https://cashnote.kr/tax-saving-4-communication-fee/]]
+
+* '''증여 관리'''
+** 금고: 골드바 [[http://magazine.hankyung.com/money/apps/news?popup=0&nid=02&c1=2001&nkey=2016062300133086542&mode=sub_view]]
+** [[미국 송금|https://www.milemoa.com/bbs/board/4330188]]
+** 2억정도는 차용증을 쓰고 이자를 지급하면 증여세 피할수 있음(?)
+** [[부담부 증여|http://news.bizwatch.co.kr/article/tax/2018/07/02/0007]]
+
+* '''사업자 등록'''
+** 어머니 사업주 또는 '''법인??'''
+
+* '''초기 setup''' (세금혜택을 위해 비용처리)
+** 자동차: 산타페 4WD 가죽시트  
+** 컴퓨터 장비: wired/wireless 네트웍 setup;  아주 저렴한 laptop (e.g. DELL; 현재 docking station과 호환); acer monitor 사용; 레이저 프린터
+** 사무실 장비: 책상, 의자, 책장, 응접세트  
+** 5층 장비: 금고, TV 기타
+
+* '''중기 setup''' (세금혜택을 위해 비용처리)
+** 연구실 setup: 책장, 책상 짤것, 중간 table, thinkpad t480s; 고성능 데스크탑; dual monitors (27 inch each)
+*** 현재 HP 데스크탑: server로 사용
+*** 고성능 데스크탑: 작업 장비
+*** UPS 파워 시스템
+** 일본영화 "Like Someone in Love"에 나오는 인테리어
+
+* '''장기 setup''' (비용처리)
+** gym: treadmill, 간단한 weight
+** 오락실: 당구대, 기타 
+
+* '''연수/training setup'''
+** 서울 학원/숙소 물색
+** 일본 단기 연수
+
+
+
+= 한국 =
+== 정부 기관 ==
+* [[출입국 외국인정책본부|http://www.immigration.go.kr/HP/TIMM/index.do?strOrgGbnCd=104000]]
+
+== 한국내 미국 정부 기관 ==
+* <u>[[서울 미대사관 | https://kr.usembassy.gov/embassy-consulate/seoul/]]</u>
+* [[Smart Traveler Enrollment Program (STEP)|https://step.state.gov/step/]]
+
+
+== 역이민 정보 ==
+* 다음카페: [[http://cafe.daum.net/back2korea]]
+** [[역이민 절차 |http://blog.koreadaily.com/view/myhome.html?fod_style=B&med_usrid=jamesusj&cid=396823&fod_no=6]]
+** [[재외국민등록 | https://www.mofa.go.kr/www/pgm/m_3448/uss/overseas/overseas.do]]
+** '''[[재외동포 생활법령|http://easylaw.go.kr/CSP/CsmMain.laf?csmSeq=1136]]''' (<u>[[PDF | https://github.com/modrpc/money/blob/master/law/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC.pdf]]</u>)
+** [[재외동포 비자 (F-4) | http://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=1136&ccfNo=3&cciNo=2&cnpClsNo=2&menuType=onhunqna]]: 필요서류
+*** 가족관계기록사항에 관한 증명서 또는 제적등본 그 밖에 본인이 대한민국의 국민이었던 사실을 증명하는 서류
+*** 외국국적을 취득한 원인 및 그 연월일을 증명하는 서류
+*** 연간납세증명서, 소득증명서류 등 체류기간 중 다음에 해당하는 취업활동에 종사하지 않을 것임을 소명하는 서류(법무부장관이 고시하는 불법체류가 많이 발생하는 국가의 외국국적동포에 한함)
+**** 단순노무행위를 하는 경우
+**** 선량한 풍속 그 밖에 사회질서에 반하는 행위를 하는 경우
+**** 그 밖에 공공의 이익이나 국내 취업질서 등의 유지를 위해 그 취업을 제한할 필요가 있다고 인정되는 경우
+*** 그 밖에 법무부장관이 필요하다고 인정하는 서류
+
+** [[재외동포의 출입국과 법적지위에 관한 법령 | http://www.mofa.go.kr/www/brd/m_3454/view.do?seq=274435&srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&page=8]]
+* 서울 글로벌 센터: [[http://www.global.seoul.go.kr]]
+
+== 세금 ==
+* [[미시민권자 한국 세금신고|http://www.youngyootax.com/bbs/board.php?bo_table=s6&wr_id=222]]
+** <u>'''[[nomad capitalist|https://nomadcapitalist.com]]'''</u>
+
+== 거소증 (시민권자만) ==
+* [[ 국내 거소 신고|http://overseas.mofa.go.kr/us-ko/brd/m_4478/view.do?seq=1110183&srchFr=&srchTo=&srchWord=&srchTp=&multi_itm_seq=0&itm_seq_1=0&itm_seq_2=0&company_cd=&company_nm=&page=1]]
+
+== 운전면허 ==
+* 외국면허 교환발급: [[http://dl.koroad.or.kr/PAGE_license/view.jsp?code=101404]]
+** 대신 미국 면허증을 맡겨놔야 함
+* 운전면허 갱신
+** [[http://dl.koroad.or.kr/PAGE_license/view.jsp?code=101407]]
+** 갱신기간: 2014/2/13 ~ 2014/5/12
+** 5년 이내 재응시	
+*** 신체검사, 학과 응시 (기능 및 도로주행은 면제)
+*** 준비물 : 신분증 (신분증 인정범위),
+*** 6개월 이내 촬영한 칼라사진 3매 (허용되는 사진규격) 대리접수 불가
+
+== 의료보험 ==
+
+== 미시민권자 한국 부동산 취득 ==
+* [[http://overseas.mofa.go.kr/us-losangeles-ko/brd/m_12045/view.do?seq=707070&srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&page=3]]
+
+
+= 미국 =
+== Expat 일반정보 ==
+* '''<u>[[Expatriates.stackexchange|https://expatriates.stackexchange.com]]</u>'''
+
+== 영사민원 ==
+* [[재외국민이 알아야할 영사민원 안내|http://overseas.mofa.go.kr/us-chicago-ko/brd/m_4755/view.do?seq=1337336&srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&page=1]]
+
+
+
+== 미국내 주소 ==
+* State Income Tax: [[https://en.wikipedia.org/wiki/State_income_tax]]
+* State Property tax: [[https://taxfoundation.org/how-high-are-property-taxes-your-state/]]
+** [[https://wallethub.com/edu/states-with-the-highest-and-lowest-property-taxes/11585/]]
+* 중앙일보 그곳에 살고싶다: [[http://www.koreadaily.com/news/list.asp?rel_id=6445#]]
+
+* <u>[[global mail service|https://www.usglobalmail.com/mail-online-services/personal/]]</u>
+
+== Bills ==
+* HOA, Verizon, Mortgage 
+* Property Tax 
+
+== 신용카드 ==
+* Chase Sapphire Card 남겨놓을것: KoreaAir mileage
+* Amex, Amazon, Brooks brothers card, 그외 카드들 다 없앨것
+
+== 은행 ==
+* BOA를 없애고, Citibank로 바꿀것(?)
+* Citibank credit card 좋은것으로 하나 발급
+* FDIC에서 은행 정보 (e.g. financial) 확인 방법
+** [[FDIC bank finder|https://research.fdic.gov/bankfind/]]
+*** e.g. Marcus bank: FDIC #: 33124
+
+
+== 투자 ==
+* '''W-8BEN''': [[Certificate of Foreign Status of Beneficial Owner for United States Tax Withholding and Reporting (Individuals) | https://www.irs.gov/pub/irs-pdf/fw8ben.pdf]]
+* 비미국인 주식 capital gain tax: [[https://www.investopedia.com/ask/answers/06/nonusresidenttax.asp]]
+** [[Schwab US tax article|http://international.schwab.com/public/international/pricing_services/us_tax]]
+
+== 미국 세금 ==
+* Property Tax
+* [[Are you required to file a tax return?|https://www.thebalance.com/are-you-required-to-file-a-tax-return-3192868]]
+* <u>'''[[taxesforexpats.com|https://www.taxesforexpats.com]]'''</u>
+
+=== 시민권자 한국 거주 세무가이드 ===
+* <u>'''[[IRS guide for International Taxpayers | https://www.irs.gov/individuals/international-taxpayers]]'''</u>
+** '''[[Foreign Tax Credit for Individuals (Publication 514) |https://www.irs.gov/publications/p514]]''' ([[PDF|https://www.irs.gov/pub/irs-pdf/p514.pdf]])
+** [[IRS Publications|https://www.irs.gov/publications]]
+** '''[[CA Tax|https://www.ftb.ca.gov/]]'''
+* 매경: 한국에 거주하는 미국시민권자와 영주권자를 위한 세무가이드 ([[#1 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2017&no=830437]], [[#2 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2017&no=847063]], [[#3 | http://uberin.mk.co.kr/read.php?sc=51500129&year=2018&no=27816]], [[#4 |http://uberin.mk.co.kr/read.php?sc=51500129&year=2018&no=42954]])
+** [[한국거주 시민권자의 세금보고 | http://sundayjournalusa.com/2015/03/15/%ED%95%9C%EA%B5%AD%EC%97%90-%EA%B1%B0%EC%A3%BC%ED%95%98%EB%8A%94-%EB%AF%B8%EA%B5%AD%EC%8B%9C%EB%AF%BC%EA%B6%8C%EC%9E%90-%EC%98%81%EC%A3%BC%EA%B6%8C%EC%9E%90%EC%9D%98-%EC%84%B8%EA%B8%88-%EB%B3%B4/]]
+** [[한국세금 vs 미국세금|http://blog.naver.com/PostView.nhn?blogId=dodonest&logNo=220640049809]]
+** [[시민권자의 한국근무시|http://ask.koreadaily.com/ask/ask_read.asp?qca_code=&cot_userid=&page=&qna_idx=22593&status=&branch=&searchOpt=&searchTxt=]]
+* '''FATCA''': [[https://news.sbs.co.kr/news/endPage.do?news_id=N1002977216]]
+* US Tax Service 업체: 
+** [[ustaxes|https://www.ustaxes.co.kr/index.php/personal/]]
+** [[taxesforexpats|https://www.taxesforexpats.com/korea/us-tax-preparation-in-south-korea.html]]
+
+== 상속세/증여세 ==
+* [[e상속연구센터 | http://esangsok.com]]
+** [[시민권자 한국재산 증여세 정보 | http://blog.naver.com/PostView.nhn?blogId=tssangsok&logNo=220996862797&parentCategoryNo=&categoryNo=&viewDate=&isShowPopularPosts=false&from=postView]]
+
+
+== Social Security ==
+* [[https://www.ssa.gov/]]
+
+
+== 401(k), IRA ==
+* Fidelity, empower-retirement, jpmorganfunds를 Vanguard 한곳으로 roll over
+* $1M 투자
+** IT, 500 Index Fund, REIT ETF, US Treasury Fund, Long Term Bond Index Fund 에 분산
+* [[해외금융계좌 신고제도|http://www.nts.go.kr/tax/tax_13.asp?cinfo_key=MINF6820110317170006]]
+
+== 자동차 ==
+* [[교통사고처리|http://www.koreadaily.com/news/read.asp?art_id=1474649]]
+
+== 한인 커뮤니티 정보 ==
+* [[Korea Daily|http://www.koreadaily.com]]
+
+== 주택 구입 ==
+* LA 근교: Irvine
+  State	  House   Property Tax    Income     Income tax
+  CA	  $500,000        0.80    $4,000     13.30	
+  HI	  $700,000        0.28    $1,960     11.00	
+  NY	  $1,000,000      1.90    $19,000     8.82	
+  TX	  $350,000        1.90    $6,650      0.00	
+  NJ	  $400,000        2.20    $8,800      8.97	
