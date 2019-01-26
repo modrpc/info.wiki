@@ -1,3 +1,12 @@
+
+# Pages
+* [Requirements](http://github.com/modrpc/info/wiki/Requirements)
+* [ModGo-Specification](http://github.com/modrpc/info/wiki/ModGo-Specification)
+* [Implentation](http://github.com/modrpc/info/wiki/Implementation)
+* [ModGo-Installation](http://github.com/modrpc/info/wiki/ModGo-Installation)
+* [ModGo-Library](http://github.com/modrpc/info/wiki/ModGo-Library)
+* [MGO-Toolset](http://github.com/modrpc/info/wiki/MGO-Toolset)
+
 # Overview
 ModGo (Modular Go) is an extension to the Go programming language. It is designed to facilitate programming of nodesin a mobile and distributed environment. Programmers can develop a ModGo module, which is a valid Go program consisting of resource and process definitions, with ModGo annotations. A ModGo module definition is translated to an instrumented Go package. Such Go packages can be uploaded to a code repository such as <code>github.com</code>. Later, users can deploy ModGo modules (technically, Go packages) into a *ModGo node*.
 A ModGo node is a container of ModGo modules (and their resources and processes). It is simply an executable which hosts the ModGo runtime, where runtime is responsible for handling all requests to its resources and processes.
@@ -154,12 +163,3 @@ A **node** is a entity which runs ModGo runtime. Typically, one can think that a
 (at different addresses) is also possible. Each node has a unique node ID for its identification.  
 Basically, a node is a container of module instantiations, where each module provides services to other nodes 
 and reacts to events in other nodes.
-
-# Pages
-* [Requirements](http://github.com/modrpc/info/wiki/Requirements)
-* [ModGo-Specification](http://github.com/modrpc/info/wiki/ModGo-Specification)
-* [Implentation](http://github.com/modrpc/info/wiki/Implementation)
-* [ModGo-Installation](http://github.com/modrpc/info/wiki/ModGo-Installation)
-* [ModGo-Library](http://github.com/modrpc/info/wiki/ModGo-Library)
-* [MGO-Toolset](http://github.com/modrpc/info/wiki/MGO-Toolset)
-
