@@ -18,7 +18,7 @@
 '''[[Parallel Systems]]''', '''[[Performance]]'''
 |-
 | style="text-align:right;" | <u>'''[[Workflow Systems]]'''</u>
-| [[Choreography|https://en.wikipedia.org/wiki/Service_choreography]], [[goFlow|https://github.com/mindhash/goFlow]], [[Machinery|https://github.com/RichardKnop/machinery]], [[Goauto|https://github.com/dshills/goauto]], '''<u>[[ModPy]]</u>'''
+| [[Choreography|https://en.wikipedia.org/wiki/Service_choreography]], [[goFlow|https://github.com/mindhash/goFlow]], [[Machinery|https://github.com/RichardKnop/machinery]], [[Goauto|https://github.com/dshills/goauto]], '''<u>[[ModPy]]</u>''', '''<u>[[ModGo]]</u>''', '''<u>[[MV]]</u>'''
 |-
 !colspan="2" | Hardware Systems
 |-
