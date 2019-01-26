@@ -3,7 +3,7 @@
 !colspan="2"|Systems General
 |-
 |  
-| '''[[Principles]]''', '''[[Numbers]]''',  <u>[[Tools]]</u>, '''[[Ideas]]''',   '''[[:m:|https://github.com/modrpc/finance/wiki]]''', [[:package:|https://github.com/modrpc/modpy]]  
+| '''[[Principles]]''', '''[[Numbers]]''',  <u>[[Tools]]</u>, '''[[Ideas]]''',   '''[[:m:|https://github.com/modrpc/info/wiki/Finance]]''', [[:package:|https://github.com/modrpc/modpy]]  
 |-
 !colspan="2" | Software Systems
 |- 
