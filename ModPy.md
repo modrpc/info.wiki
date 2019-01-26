@@ -50,13 +50,13 @@ Next, run the ModPy shell and call the <code>add</code> function.
 
 
 # Documentation
-ModPy is a library which implements the [ModRPC protocol](https://github.com/modrpc/memo/wiki/ModRPC-Protocol) which is a simple protocol for remote resource access.  ModPy is a binding of ModRPC to the Python language. Another project for Golang binding is in progress and I have a future plan to develop C or C++ bindings (haven't decided between the two yet). 
+ModPy is a library which implements the [ModRPC protocol](https://github.com/modrpc/info/wiki/ModRPC-Protocol) which is a simple protocol for remote resource access.  ModPy is a binding of ModRPC to the Python language. Another project for Golang binding is in progress and I have a future plan to develop C or C++ bindings (haven't decided between the two yet). 
 
-* [Basic Concepts](https://github.com/modrpc/memo/wiki/Basic-Concepts)
-* [ModPy API](https://github.com/modrpc/memo/wiki/ModPy-API)
-* [ModPy Benefits](https://github.com/modrpc/memo/wiki/Benefits)
-* Examples: [HelloWorld](https://github.com/modrpc/memo/wiki/Example:-Hello-World), [MapReduce](https://github.com/modrpc/memo/wiki/Example:-MapReduce), [Raft](https://github.com/modrpc/memo/wiki/Example:-Raft)
+* [Basic Concepts](https://github.com/modrpc/info/wiki/Basic-Concepts)
+* [ModPy API](https://github.com/modrpc/info/wiki/ModPy-API)
+* [ModPy Benefits](https://github.com/modrpc/info/wiki/Benefits)
+* Examples: [HelloWorld](https://github.com/modrpc/info/wiki/Example:-Hello-World), [MapReduce](https://github.com/modrpc/info/wiki/Example:-MapReduce), [Raft](https://github.com/modrpc/info/wiki/Example:-Raft)
  dunk
-* [ModRPC protocol](https://github.com/modrpc/memo/wiki/ModRPC-Protocol)
-* [Extending ModPy](https://github.com/modrpc/memo/wiki/Extending-ModPy)
-* [Troubleshooting](https://github.com/modrpc/memo/wiki/Troubleshooting-ModPy)
+* [ModRPC protocol](https://github.com/modrpc/info/wiki/ModRPC-Protocol)
+* [Extending ModPy](https://github.com/modrpc/info/wiki/Extending-ModPy)
+* [Troubleshooting](https://github.com/modrpc/info/wiki/Troubleshooting-ModPy)
