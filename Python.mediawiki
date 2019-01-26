@@ -1,0 +1,113 @@
+= Overview =
+* Python 3.6 documentation: [https://docs.python.org/3/]
+* Python 2.7 documentatoin: [https://docs.python.org/2/]
+* Language guide
+** descriptor HOWTO: [https://docs.python.org/2/howto/descriptor.html]
+== Essential Tools, Packages ==
+=== Anaconda ===
+=== IPython and Jupyter ===
+=== matplotlib ===
+=== NumPy ===
+=== pandas ===
+* aka Python Data Analysis Library
+=== SciPy ===
+=== scikit-learn ===
+=== statsmodels ===
+
+== Python Internals ==
+=== Python Documentation ===
+* [http://docs.python.org/devguide/  Python Developer's Guide]
+** [https://docs.python.org/devguide/compiler.html Design of CPython's Compiler]
+* [http://docs.python.org/2.7/extending/index.html Extending and Embedding the Python Interpreter ]
+* [http://docs.python.org/2.7/c-api/index.html Python/C API Reference Manual ]
+
+=== Blog Post Series ===
+* [http://eli.thegreenplace.net/tag/python-internals Eli Bendersky's Python Internals series ]
+** [http://eli.thegreenplace.net/2010/06/30/python-internals-adding-a-new-statement-to-python/ Adding a New Statement to Python ]
+* [http://tech.blog.aknin.name/category/my-projects/pythons-innards/ Yaniv Aknin's Python Innards series ]
+* [http://akaptur.github.io/blog/categories/python-internals/ Allison Kaptur's Python Internals Series ]
+* [http://mathamy.com/tag/python-internals.html Allisn Kaptur's Python Internals Series2]
+
+=== Other Various Blog Posts and Papers ===
+* [http://tomlee.co/wp-content/uploads/2012/11/108_python-language-internals.pdf Python Compiler Internals], by Thomas Lee
+* [http://arxiv.org/pdf/1306.6047v2.pdf How Fast Can We Make Interpreted Python ], by Russel Power and Alex Rubinsteyn
+* [http://www.cafepy.com/article/python_attributes_and_methods/python_attributes_and_methods.html Python Attributes and Methods ]
+* [http://blog.hakril.net/articles/0-understanding-python-by-breaking-it.html Understanding Python by breaking it ]
+
+
+== Requirements file ==
+* <code>pip install -r requirements.txt</code>
+* [https://pip.pypa.io/en/stable/reference/pip_install/#requirements-file-format]
+
+= Language Basics =
+== Generators and yield ==
+```python
+def countdown(n):
+  try:
+    while n > 0:
+      yield n
+      n -= 1
+    return
+  except GeneratorExit: #when user calls close()
+    return
+>>> c = countdown(10)
+```
+* '''generator''': a function that produces a sequence of values for use in iteration
+** <code>countdown(10)</code> below returns a '''generator object'''
+** <code>c.next()</code> will execute statements until it reaches a <code>yield</code> statement
+** <code>c.close()</code> will shutdown the generator, which is no longer used
+
+== Coroutines and yield expressions ==
+```python
+def receiver():
+  while True:
+    n = (yield)
+    print("Got %s", % n)
+```
+* '''coroutine''': a function which uses '''yield''' for ''its value''
+** more like a consumer (opposite of generator) but the execution behavior is quite similar to generator
+
+
+== Concurrency ==
+=== asyncio ===
+* PEP380 '''yield from''': [https://www.python.org/dev/peps/pep-0380/]
+** details: including scheduler: [http://www.cosc.canterbury.ac.nz/greg.ewing/python/yield-from/yield_from.html]
+** [[python-yield-scheduler]]
+* '''A web crawler with asyncio coroutines''': [http://www.aosabook.org/en/500L/a-web-crawler-with-asyncio-coroutines.html]
+
+* David Beazley's key note PyCon'15: [https://www.youtube.com/watch?v=lYe8W04ERnY]
+* async-await in 3.5: [https://snarky.ca/how-the-heck-does-async-await-work-in-python-3-5]
+* asyncio from inside out: [http://www.buzzcapture.com/en/2014/05/python-asyncio-inside/]
+** [https://www.blog.pythonlibrary.org/2016/07/26/python-3-an-intro-to-asyncio/]
+** [http://stackabuse.com/python-async-await-tutorial]
+* [http://stackoverflow.com/questions/19130986/python-equivalent-of-golangs-select-on-channels  Python equvalient of goroutine]
+* '''Combining console input with event loop''': [http://stackoverflow.com/questions/29081929/prompt-for-user-input-using-python-asyncio-create-server-instance/]
+* '''goless: Go-Style Python''': [http://goless.readthedocs.io/en/latest/#]
+
+=== coroutines ===
+* decorated with <code>@asyncio.coroutine</code>
+* two types of coroutines:
+** callee: the function definition itself (<code>iscoroutinefunction()</code>)
+** call instance: the object objtained by calling a coroutine function  (<code>iscoroutine()</code>)
+* inside coroutine body, it can do:
+**  <code>result = yield from future</code>:  suspends this coroutine until the future is done
+**  <code>result = yield from coroutine</code>: wait for another coroutine to produce a result (or raise exception); it must be call to another "coroutine"
+** <code>return expression</code>
+** <code>raise exception</code>
+** '''yield from''' == '''await'''
+
+= More Libraries =
+== Persistence ==
+* shelve: [https://docs.python.org/3/library/shelve.html]
+
+== Serialization ==
+* pickle: [https://docs.python.org/3/library/pickle.html] -- python-proprietary binary format
+* '''json encoder/decoder''': [https://docs.python.org/3/library/json.html] -- text format
+* marshal: [https://docs.python.org/3/library/marshal.html]
+** not a general persistence/serialization format -- only for pyc (bytecode); use pickle/shelve instead; 
+
+= Misc Tips =
+== Show bytecode  ==
+```python
+>>> dis.dis(py34_coro)
+```

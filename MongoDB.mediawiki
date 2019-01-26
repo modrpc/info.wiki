@@ -1,0 +1,3 @@
+= Overview =
+* [[Install on Ubuntu 16.04 LTS | https://www.howtoforge.com/tutorial/install-mongodb-on-ubuntu-16.04/]]
+* MongoDB vs MySQL: [[https://www.mongodb.com/compare/mongodb-mysql]]

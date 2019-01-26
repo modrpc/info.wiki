@@ -1,0 +1,62 @@
+= Overview =
+== Books ==
+* [[Gove Parallel Programming Book | https://www.dropbox.com/home/Parallel%20Systems?preview=PARALLEL-gove-multicore-appl-prog.pdf]]
+
+== OpenMP ==
+* [[libgomp: The GNU OpenMP Implementation | http://gcc.gnu.org/onlinedocs/gcc-4.9.0/libgomp.pdf]]
+
+== Pthreads ==
+* [[NPTL design | https://www.dropbox.com/home/Parallel%20Systems/parallel-programming-threads?preview=nptl-design.pdf]]
+* [[Birrell notes on thread programming | https://www.dropbox.com/home/Parallel%20Systems/parallel-programming-threads?preview=birrel-threads.pdf]]
+* [[Split stacks in GCC | https://gcc.gnu.org/wiki/SplitStacks]]
+
+= Parallel Scheduling  =
+== Work Stealing ==
+* wikipedia: [https://en.wikipedia.org/wiki/Work_stealing]
+* scheduling strategy for:
+** dynamically threaded computation, one that can ''spawn'' new threads of execution
+** statically multithreaded computer
+** fixed number of processors (or cores)
+* each processor has a queue of work items to perform -- on spawning of a thread ''in one of its work item'', it puts to its queue
+* when a processor has finished working and has a empty queue, it steals work item from other processor
+* typically, '''a thread itself''' has the scheduler inside 
+
+== Work Sharing ==
+* alternative to work stealing
+* when a thread (work item) is spawned, it is scheduled to the (final) processor on its creation time
+* Unlike work stealing, process migration (i.e. workload balancing) may be needed 
+
+
+= Parallel Patterns =
+== Fork-join model ==
+* wikipedia: [https://en.wikipedia.org/wiki/Fork-join_model]
+** '''fork''': thread creation
+** '''join''': this is about how '''control''' merges at one point (rather than data merging)
+* MapReduce is based on fork-join pattern
+* D. Lea. [http://gee.cs.oswego.edu/dl/papers/fj.pdf Java Fork/Join Framework]
+
+= Parallel Programming Tips =
+== Memory Barriers ==
+* wikipedia: [https://en.wikipedia.org/wiki/Memory_barrier]
+
+= Gove: Parallel Programming Book =
+== Overview ==
+* Why multi-core?
+** rather than using silicon area to increase single-threaded performance (speculation, branch prediction, etc.), use it to add additional core with a potential to do twice the amount of work
+
+* A computer consists of '''processors (= chip = socket)'''
+* A processor can contain multiple '''cores'''
+** A core is control + datapath
+* A core can contain multiple '''virtual CPUs (= HW thread = logical CPU = strand = hyperthread)'''
+** virtual CPUs are not physically countable but, to OS, they are entities where work can be scheduled
+** e.g. Intel hyperthreadding = 2 HW threads per core
+
+== Processors ==
+=== Pipelining ===
+* Allows multiple instructions in flight at the same time
+* One instruction finished in one cycle
+* Allows faster clock (shorter critical path by inserting pipeline registration)
+
+== Superscalar execution ==
+* Execute multiple instructions per cycle
+* e.g. two pipelines, each of which can execute one instruction every cycle

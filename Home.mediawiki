@@ -1,33 +1,38 @@
+= Systems =
 {| class="wikitable"
-!colspan="2" | 사업
+!colspan="2"|Systems General
 |-
-| style="text-align:right;" | 회계
-| [[사업기초]],  '''[[세금]]''', '''[[회계]]''' ([[나무위키 | https://namu.wiki/w/%ED%9A%8C%EA%B3%84%ED%95%99]], [[위키 | https://ko.wikipedia.org/wiki/%ED%9A%8C%EA%B3%84]], [[창업회계학교 | https://brunch.co.kr/magazine/account]], [[전산세무회계|https://namu.wiki/w/%EC%A0%84%EC%82%B0%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84]]), '''[[ :factory: |https://github.com/modrpc/memo/wiki]]'''
+|  
+| '''[[Principles]]''', '''[[Numbers]]''',  <u>[[Tools]]</u>, '''[[Ideas]]''',   '''[[:m:|https://github.com/modrpc/finance/wiki]]''', [[:package:|https://github.com/modrpc/modpy]]  
 |-
-| style="text-align:right;" | 경영
-| [[사업계획]], '''[[경영]]''', [[가이드]], [[마케팅]], [[벤치마킹]]
-|-
-!colspan="2" | 투자
+!colspan="2" | Software Systems
 |- 
-| style="text-align:right;" | 기초
-| [[기초수학]], [[경제기초]], '''[[재무기초]]''', [[투자기초]]
+| style="text-align:right" | <u>'''[[Operating Systems]]'''</u>
+| [[Linux Kernel]], [[Virtualization]], '''[[6.828 | http://pdos.csail.mit.edu/6.828/ ]]''' ([[OS-note | notes]], [[linker-loader]], [[xv6-note | https://github.com/modrpc/doc/blob/master/memo/system-xv6/system-xv6.pdf]])
 |-
-| style="text-align:right;" | 투자 
-| '''[[주식]]''' ([[옵션]], [[스왑]], [[선물]], '''[[Quant]]'''), [[채권]], [[부동산]]
+| style="text-align:right;" | <u>'''[[Distributed Systems]]'''</u>
+| '''[[6.824 | https://pdos.csail.mit.edu/6.824]]''' ([[Distributed Systems Note | notes]]), '''[[Network Systems]]''', [[Security]], <u>'''''[[Platforms]]'''''</u>, <u>[[Blockchain]]</u>
 |-
-!colspan="2" | 기타
+| style="text-align:right;" | <u>'''[[Concurrent Systems]]'''</u>
+| '''[[Scheduling]]''', '''[[Coroutines]]''' ([[QuickThreads-Internals|qt]]),
+'''[[Parallel Systems]]''', '''[[Performance]]'''
 |-
-| style="text-align:right;" | 생활
-| '''[[미국]]''', [[건강]], [[음악]], [[일본어]], [[여행]], [[항해]] 
+| style="text-align:right;" | <u>'''[[Workflow Systems]]'''</u>
+| [[Choreography|https://en.wikipedia.org/wiki/Service_choreography]], [[goFlow|https://github.com/mindhash/goFlow]], [[Machinery|https://github.com/RichardKnop/machinery]], [[Goauto|https://github.com/dshills/goauto]], '''<u>[[ModPy]]</u>'''
 |-
-| style="text-align:right;" | 법
-| 공법 ([[헌법]], [[행정법]], [[형법]]), 
-공법:절차법 ([[형사소송법]], [[행정소송법]], [[민사소송법]]), 
-사법 ('''[[민법]]''', '''[[상법]]'''), 
-사회법 ([[노동법]], [[경제법]], [[사회보장법]]) 
-|- 
-| style="text-align:right;" | 기타
-| [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), '''[[서식]]''',
-[[학술정보서비스| http://www.riss.kr]]
+!colspan="2" | Hardware Systems
+|-
+| <u>'''[[Embedded Systems]]'''</u>
+| [[Xtensa]], [[ARM]], [[Embedded Linux]], <u>'''''[[IoT|IoT Platforms]]'''''</u>, (<u>[[Esp8266]]</u>, <u>[[Mojo]]</u>)
+|-
+| <u>'''[[SOC Design]]'''</u>
+| <u>'''[[Digital Systems]]'''</u>, '''[[SystemC]]''', [[TLM]], [[UVM]], [[SystemVerilog]], [[PXP]]
+|-
+!colspan="2" | Programming Systems
+|-
+| '''Languages'''
+| '''[[Go]]''', '''[[Python]]''' ([[Jupyter]]), [[Lua]], [[Erlang/OTP/Elixir]], [[Scala/Akka]], [http://docs.oracle.com/javase/8/docs/ Java], [[JavaScript/Node.js]],  [[SMLNJ/CPS]], [[Swift]]
+|-
+| '''Compilers'''
+| '''[[LLVM]]''', '''[[CUDA]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]'''
 |}
-

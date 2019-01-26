@@ -1,0 +1,16 @@
+= Overview =
+* Google developer page: [https://developers.google.com/protocol-buffers]
+* wiki: [https://en.wikipedia.org/wiki/Protocol_Buffers]
+* guide: [https://developers.google.com/protocol-buffers/docs/proto3]
+** <u>[[Protocol Buffer Basics: Go| https://developers.google.com/protocol-buffers/docs/gotutorial]]</u>
+
+= Using Protobuf with Go =
+* web: [https://github.com/golang/protobuf]
+* Installation:
+** install C++ implementation: ./configure ...
+** install go pkg: <code>go get -u github.com/golang/protobuf/{proto,protoc-gen-go}</code>
+* '''Software has two parts'''
+** <u>protocol compiler plugin</u>: generates Go source files which can access and manage protocol buffers
+** <u>run-time library</u>: implements run-time support for encoding/decoding and accessing protocol buffers
+* gRPC: Go RPC which uses protocol buffer 
+** by default, uses GOB, also, version which uses JSON

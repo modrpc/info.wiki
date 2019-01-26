@@ -1,0 +1,37 @@
+= Overview =
+ModRPC is a simple, minimal protocol designed for remote resource access across a local network. 
+
+= ModRPC Nodes =
+A ModRPC node is any computer program that understands ModRPC protocol -- i.e. any program which can send/receive, encode/decode ModRPC messages.
+
+= ModRPC Resources  =
+== ModRPC URL  ==
+A ModRPC URL (Universal Resource Locator) has the following form:
+
+{| class="wikitable"
+|+Food complements
+|-
+|Orange
+|Apple
+|-
+|Bread
+|Pie
+|-
+|Butter
+|Ice cream 
+|}
+
+* <code><resourcename></code>: denotes a local resource which is located in the same node.
+* <code><nodename>/<resourcename></code>: denotes a resource which is located in the node named <code><nodename></code>
+When <code><nodename></code> is ".", it denotes a local resource.
+* <code><ipaddress>:<port>/<resourcename></code>: denotes a resource which is located in a node with given 
+* <code><protocol>:<ipaddress>:<port>/<resourcename></code>
+```
+   plato/myservo
+   192.168.8.109:5678/design
+   udp:255.255.0.255:6789/sayhello
+```
+
+= Message Format =
+== Headers ==
+== Body ==

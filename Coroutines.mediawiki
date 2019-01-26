@@ -1,0 +1,107 @@
+= Coroutines =
+* Coroutines: [https://en.wikipedia.org/wiki/Coroutine]
+* Fibers: [https://en.wikipedia.org/wiki/Fiber_(computer_science)]
+
+
+= Python =
+== asyncio ==
+* asyncio: [https://docs.python.org/3/library/asyncio.html]
+* coroutines: [https://docs.python.org/3/library/asyncio-task.html]
+** '''[[original coroutine proposal]]'''
+* slides
+** asyncio internals: [[https://www.slideshare.net/saghul/asyncio-internals]]
+* tutorials
+** asyncio for the working programmers: [[https://hackernoon.com/asyncio-for-the-working-python-developer-5c468e6e2e8e]]
+
+== gevent ==
+* tutorials
+** gevent for the workking programmers: [[http://sdiehl.github.io/gevent-tutorial/]]
+
+
+= MicroPython =
+== uasyncio ==
+* uasyncio: [[https://github.com/peterhinch/micropython-async]]
+** forum: [[https://forum.micropython.org/viewtopic.php?f=15&t=85]]
+** '''tutorial (great!)''': <u>[[https://github.com/peterhinch/micropython-async/blob/master/TUTORIAL.md]]</u>
+
+= QuickThreads =
+* qt: use version inside SystemC package
+* [file:///C:/Users/cjeong/Documents/Dropbox/Parallel%20Systems/Threads/CONCUR-keppel-quickthreads.pdf David Keppel's TR]
+* SystemC: quickthreads vs setcontext
+** [https://www.design-reuse.com/articles/9402/understanding-and-extending-systemc-userthread-package-to-ia64-platform.html   Extending SystemC threads to IA64]
+
+== QuickThreads Internals ==
+* '''[[QuickThreads Internals]]'''
+
+
+
+= LLVM Coroutine =
+* Coroutines in LLVM: [http://llvm.org/docs/Coroutines.html]
+
+= Libtask =
+* Coroutine library for C/Unix: [https://swtch.com/libtask] -- not sure if this is a good library
+
+= Node.js =
+* [[https://nodejs.org/api/events.html]]
+
+
+= SystemC =
+== sc_cor_pkg abstract class ==
+```c++
+class sc_cor_pkg {
+  public:
+   ...        
+   virtual sc_cor* create(size_t stack_size,sc_cor_fn* fn, void* arg );
+   virtual void yield( sc_cor* next_cor ); // yield to function assoc. with next_cor
+   virtual void abort( sc_cor* next_cor ); // quit and transfer control to next_cor
+   ...
+};
+```
+== sc_cor abstract class ==
+* <code>wait</code>: suspend a thread -- internally calls <code>sc_cor_pkg::yield</code>
+
+= UNIX SYSV: setcontext =
+* user-level context switching facility
+* setcontext wiki: [https://en.wikipedia.org/wiki/Setcontext]
+* Copmplete Context Control: [http://www.delorie.com/gnu/docs/glibc/libc_465.html]
+* Non-Local Exits (GNU C Library): [http://www.delorie.com/gnu/docs/glibc/libc_461.html]
+* boost.Context: [http://www.boost.org/doc/libs/1_55_0/libs/context/doc/html/index.html]
+== data structure ==
+```c
+typedef struct ucontext {
+  // context which will be resumed when current context terminates.
+  // in case the current context was created using makecontext 
+  struct ucontext *uc_link;      
+  sigset_t         uc_sigmask;  // in <signal.h>
+  stack_t          uc_stack;    // in <signal.h>
+  // machine-specific representation of saved context, including calling
+  // thread's machine registers
+  mcontext_t       uc_mcontext; 
+  ...
+} ucontext_t;
+
+```
+== getcontext(ucontext_t *ucp) ==
+* save current context into "ucp"
+
+== setcontext(ucontext_t *ucp) ==
+* restores the user context pointed at by ucp
+* successful call does not return (just jump!)
+* ucp should have been obtained by 
+** getcontext() or 
+** makecontext() or 
+** passed as third argument to a signal handler
+
+== makecontext(ucontext_t *ucp, void (*func)(), int argc, ...) ==
+* initial setup:
+** getcontext(ucp): saves current context into ucp
+** allocate a stack space in ucp->uc_stack
+** define successor context and assign it to ucp->uc_link
+** makecontext(ucp, foo, args): 
+* later:
+* setcontext(ucp) is called or swapcontext() is called
+* foo(args) is called
+* when foo(args) returns, successor context (uc_link) is activated
+
+
+= UNIX: SETJMP =

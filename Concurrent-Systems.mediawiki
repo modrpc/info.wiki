@@ -1,0 +1,114 @@
+= Concurrency: Overview =
+* Pike's lectures: [http://herpolhode.com/rob/lec1.pdf #1] [http://herpolhode.com/rob/lec3.pdf #3] [http://herpolhode.com/rob/lec5.pdf #5]
+= Theories and Models =
+== Data Process Networks ==
+* Anything ''dataflow'' is about asynchronous, autonomous, distributed systems -- unlike von-Neumann machine with cenral control (program counter), it needs distributed control where '''arrival of data''' represents ''control''
+* Wikipedia: [https://en.wikipedia.org/wiki/Flow-based_programming Flow-based programming]
+* S. Edwards. '''[https://www.dropbox.com/home/concurrency/formalisms/kahn?preview=sedwards-dataflow-slides.pdf Slides on  Dataflow Languages]'''
+* E. Lee. '''[https://www.dropbox.com/home/concurrency/formalisms/data-process-networks?preview=leee-ieeeproc95-data-process-network.pdf Data Process Networks].''' IEEEPROC'95
+* UTexas: [http://users.ece.utexas.edu/~bevans/courses/ee382c/lectures/11_pn/scheduling1.html Nice intro to Process Networks]
+
+=== Kahn Process Network ===
+* G. Kahn. [https://cloud.acrobat.com/file/08d3e1d5-e557-47e8-a9fc-7819c6a3d8ba The Semantics of A Simple Language for Parallel Programming]. IFIP'74   
+* Wikipedia: https://en.wikipedia.org/wiki/Kahn_process_networks  ('''very nice''')
+* concurrent processes communicate through '''one-way FIFO channels with unbounded capacity''' ('''[[Kahn Network Summary | Details]]''')
+** '''nonblocking send''': need buffering 
+** '''blocking read''': peeking FIFO not allowed  
+** channel is only shared between two processes: one consumer, one producer -- no multiple consumers/producers
+** a process '''cannot wait on multiple channels at once'''
+* Semantics:
+** process defines a mapping from input sequences to output sequences (c.f. strings to strings)
+** Scheduling algorithm does not affect behavior -- ''deterministic''
+
+* Simulation (or Scheduling):
+** Let n processes be given.
+
+
+=== Synchronous Dataflow (SDF) ===
+* S. Tripakis. [https://www.dropbox.com/home/concurrency/formalisms/kahn?preview=sdf-kahn-slides.pdf Slides on SDF/Kahn]
+
+
+== Kurshan's Coordinating Processes ==
+* P. Kurshan. [https://www.dropbox.com/home/Concurrency/Papers?preview=CONCUR-kurshan-lncs-reducibility-in-coordination.pdf Reducibility in Coordination]. IFIP'87
+== Actor Model of Computation ==
+* Communication:
+** transmit messages to named destination actors (no channels)
+* Dijkstra. [https://www.dropbox.com/home/Concurrency/Papers?preview=CONCUR-dijkstra-cacm75-guarded-commands-nondeterminacy.pdf Guarded Commands, Nondeterminacy and Formal Derivation of Programs]. ([http://booksite.elsevier.com/9780123745149/appendices/data/chapters/6b_nondt.pdf Why nondeterminacy? -- Scott Section 6.7])
+
+== Process Calculi ==
+=== CSP ===
+* C. A. R. Hoare. [https://cloud.acrobat.com/file/6b37c118-5b86-4346-b772-892f5582906e Communicating Sequential Processes]. CACM'78
+* Communication:
+** explicit '''unbuffered''' channels for message passing
+** '''blocking''' send/blocking recv ==> requires '''rendezvous'''
+* Guarded command (Dijkstra-style w/ nondeterminacy)
+
+=== Pi-calculus (and CCS) ===
+
+== Modeling Streams ==
+* Reactive systems are open systems and need to respond to a ''continual stream of stimuli'' from an environment which which they cannot synchronize.
+* Some argue that '''streams and functions on streams''' are a natural way to model reactive systems.
+* Two ways to model streams:
+** '''Recursive cons-model''' ([https://www.dropbox.com/home/Programming%20Languages?preview=PL-landin-algol-lambda-calculus.pdf Landin]): defines streams recursively e.g. using cons-like list constructors -- treats them functionally using '''lazy semantics'''
+*** Can be thought of as (Python) generator -- coroutine that may be considered to be a ''particular method of representing a list in which the creation of each list element is delays until it is actually needed.''
+*** Scheme models streams as two-element cell -- car contains the value of the head of the stream and cdr contains the procedure that computes the rest of the stream
+*** I-structures used in dataflow languages
+** '''Channels''': not functional because it is modified by appending new elements to it
+
+
+= Practices =
+== Caltech Martin's Method ==
+* Burns and Martin. [https://www.dropbox.com/home/digital%20systems/topics/Async/martin-method?preview=burns-arvlsi88-syntax-directed.pdf Syntax-directed Translation of Concurrent Programs into Self-Timed Circuits]. ARVLSI'88
+
+== SystemC ==
+
+== SCEMI ==
+
+== SystemVerilog ==
+
+= Concurrency constructs =
+== PL/I ==
+* entries, events, tasks, fork, join, wait, delay
+
+==  Concurrent Pascal ==
+* ''class'': has private var and procedures; class instance can be used by only one process
+* ''monitor'': has private vars and procedures; monitor instance can be shared by processes
+* ''process'': always-process
+* [https://en.wikipedia.org/wiki/Concurrent_Pascal Wikipage]: contains bounded buffer example
+
+== CSP ==
+* ''parbegin'':  fork-join
+* input/output: process-to-process (not process-channel-process, which is more flexible)
+** no automatic buffering: '''blocking''' input/output
+
+= Concurrent/Asynchronous Programming =
+== Future vs Promises ==
+* wikipedia: [https://en.wikipedia.org/wiki/Futures_and_promises]
+** Scala futures and promises: [http://docs.scala-lang.org/overviews/core/futures.html]
+* '''futures''': read-only placeholder view of a variable
+** implicit future (need language support):  Actor's <code>3 + future factorial(100000)</code>
+** explicit future (in library): requires explicit "get" results of future (e.g. [[<code>java.util.concurrent.Future</code> | https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/Future.html]])
+*** 1) check if computation is complete
+*** 2) to wait for its completion, and 
+*** 3) to retrieve the result of the async computatoin  
+* '''promises''': writable, single assignment container which sets the value of the '''future'''
+== Direct vs Continuation-passing style ==
+* '''[[direct style | https://en.wikipedia.org/wiki/Direct_style]]'''
+```dart
+  var running = true;    // Set false to stop.
+  while (running) {
+    var time = await window.animationFrame;
+    context.clearRect(0, 0, 500, 500);
+    context.fillRect(time % 450, 20, 50, 50);
+  }
+```
+* '''[[continuation-passing style | https://en.wikipedia.org/wiki/Continuation-passing_style]]'''
+```dart
+  var running = true;    // Set false to stop.
+  tick(time) {
+    context.clearRect(0, 0, 500, 500);
+    context.fillRect(time % 450, 20, 50, 50);
+    if (running) window.animationFrame.then(tick);
+  }
+  window.animationFrame.then(tick);
+```

@@ -1,0 +1,41 @@
+= Overview =
+* Tutorials: [[https://embeddedmicro.com/tutorials]]
+* Microblaze on Mojo: [[https://embeddedmicro.com/forum/viewtopic.php?t=704]]
+** Instruction: [[https://embeddedmicro.com/tutorials/mojo/embedded-processors]]
+** [[Microblaze on Xilinx|https://github.com/modrpc/memo/blob/master/info/docs/microblaze-tutorial.pdf]]
+* '''EmbeddedMicro GITHUB''': [[https://github.com/embmicro?tab=repositories]]
+
+* Spartan-6 LX9 Microboard Embedded Tutorial
+** #1: [[Creating AXI-based embedded system|https://github.com/modrpc/memo/blob/master/info/docs/spartan6lx9-tutorial-01-axi-based-embedded.pdf]]
+*** <u>contains pointers to useful info</u>
+** #4: [[System Integration with ISE|https://github.com/modrpc/memo/blob/master/info/docs/spartan6lx9-tutorial-04-system-integr.pdf]]
+
+== Xilinx Tools ==
+* <u>'''XST User's Guide'''</u>: [[https://www.xilinx.com/support/documentation/sw_manuals/xilinx10/books/docs/xst/xst.pdf]]
+* [[FPGA Configuration|http://www.xilinx.com/support/documentation/sw_manuals/xilinx13_4/platform_studio/ps_c_dld_fpga_configuration_overview.htm]]
+
+== Xilinx Spartan 6 LX9 (XC6SLX9) ==
+* '''[[Spartan-6 LX9 User's Guide|https://github.com/modrpc/memo/blob/master/info/docs/spartan6lx9-user-guide.pdf]]'''
+* Spec:
+** Logic cells: 9152
+** Memory: 576 Kb
+** DSP slices: 16
+** 3.2Gbps Tranceivers: none
+** Maximum I/O: 200
+
+= Digital Components =
+== FIFO ==
+* [[Berkeley: FIFO Interface (a.k.a. Ready/Valid interface) | https://github.com/modrpc/memo/blob/master/info/docs/fifo-interface.pdf]]
+* [[FIFO with block RAM | https://github.com/modrpc/memo/blob/master/info/docs/fifo-with-mem.pdf]]
+* Examples:
+** [[http://simplefpga.blogspot.com/2012/12/fifofirst-in-first-out-buffer-in-verilog.html]]
+** [[https://vlsicoding.blogspot.com/2013/11/verilog-code-for-synchronous-fifo.html]]
+
+= Interfacing FPGA =
+* [[CocoTB|http://cocotb.readthedocs.io]]: Coroutine + FPGA
+* [[EETimes: Interfacing FPGA with MCUs  | https://www.eetimes.com/document.asp?doc_id=1274649&print=yes]] 
+* [[Embedded PC talking with FPGA | http://billauer.co.il/blog/2011/07/pc-104-embedded-pc-fpga-usb-ethernet/]]
+
+= Serial Programming =
+* HOWTO: [[http://tldp.org/HOWTO/Serial-Programming-HOWTO]]
+* StackOverflow: [[https://stackoverflow.com/questions/6947413/how-to-open-read-and-write-from-serial-port-in-c]]

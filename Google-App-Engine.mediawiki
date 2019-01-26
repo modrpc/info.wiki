@@ -1,0 +1,8 @@
+= Websites =
+*  Google Cloud Platform: [https://cloud.google.com/]
+* Docs: [https://cloud.google.com/appengine/docs]
+** [[App engine standard environment | https://cloud.google.com/appengine/docs/about-the-standard-environment]]
+** '''[[Microservices application architecture | https://cloud.google.com/appengine/docs/go/microservices-on-app-engine]]'''
+** [[Handling requests | https://cloud.google.com/appengine/docs/go/how-requests-are-handled]]
+** [[Routing requests | https://cloud.google.com/appengine/docs/go/how-requests-are-handled]]
+* API: [https://cloud.google.com/appengine/docs/about-the-standard-environment#index_of_features]

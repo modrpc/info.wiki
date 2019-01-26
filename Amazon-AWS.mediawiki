@@ -1,0 +1,3 @@
+= Amazon S3: Storage =
+= Amazon EC: Elastic Cloud Compute Service =
+* [[EC2 Instance Pricing | http://www.ec2instances.info/]]

@@ -1,0 +1,44 @@
+= Platforms =
+{| class="wikitable"
+|-
+!colspan="2"| General
+|-
+| Sites
+| '''[[hackingdistributed.com | http://hackingdistributed.com/2013/12/26/introducing-replicant/]]'''
+|-
+!colspan="2"| Cloud Platforms
+|-
+| '''Clouds'''
+| '''[[Hadoop]]''', [[Amazon AWS]], [[Microsoft Azure]], '''[[Google App Engine]]''', [[Google Pub/Sub | https://cloud.google.com/pubsub]]
+|-
+| '''Distributed DBs'''
+| '''[[Google Spanner|https://cloud.google.com/blog/topics/perspectives/rethinking-commercial-software-delivery-with-cloud-spanner-and-serverless?utm_source=newsletter&utm_medium=email&utm_campaign=2019-january-gcp-newsletter-en]]'''
+|-
+| '''Containers'''
+| [[Linux containers | Linux containers/Docker]], [[CoreOS | https://en.wikipedia.org/wiki/CoreOS]]
+|-
+| [[Deployment and Orchestration | Orchestration]]
+| '''[[Kubernetes]]''', [[Heat]], [[Fleet]], [[MaestroNG]], [[Tosca]]
+|-
+| Consensus, Leader Election 
+| [[Raft]], [[Paxos]], '''[[State Machine Replication | https://en.wikipedia.org/wiki/State_machine_replication]]''': [[OpenReplica | http://openreplica.org/]], [[Virtual Synchrony | https://en.wikipedia.org/wiki/Virtual_synchrony]], '''[[Failure semantics | https://en.wikipedia.org/wiki/Failure_semantics]]'''
+|-
+| [[Service Discovery|https://en.wikipedia.org/wiki/Service_discovery]]
+| [[Netflix Eureka | https://github.com/Netflix/eureka]], [[Consul | https://www.consul.io/]], [[Etcd | https://github.com/coreos/etcd]], [[ZooKeeper | https://zookeeper.apache.org/]], [[DNS]], '''[[mDNS | mDNS (ChromeCast)]]''', '''[[Gossip Protocol]]''', [[Beacon Frames|https://en.wikipedia.org/wiki/Beacon_frame]]
+|-
+| '''[[Microservices]]'''
+| [[Micro microservices framework]], [[Cloud Native Go]], [[Enterprise JavaBeans]], [[Spring Framework]], [[Hibernate]], [[Go Kit | http://gokit.io]], [[Parse.com]]  
+|-
+| '''Message Queues'''
+| [[ZeroMQ]], [[MQTT]], [[CoAP]], [[ZigBee]], [[BTLE]], [[HTTP]], [[Kafka pubsub | https://kafka.apache.org/]], [[queues.io | http://queues.io]], [[Disruptor/LMAX | https://lmax-exchange.github.io/disruptor/]]
+|-
+| [[Serialization/Wire Formats| https://en.wikipedia.org/wiki/Comparison_of_data_serialization_formats]]
+| [[Google Protocol Buffers]], [[Python pickle/shelve]], [[JSON]], '''[[Protobuf]]''', [[GRPC]]
+|-
+| '''[[Robots]]''' 
+|'''[[ROS]]''', '''[[Gobot | https://gobot.io]]''', [[mainflux| https://github.com/mainflux]], '''[[NATS | https://github.com/nats-io/go-nats]]''', [[Drones]]
+|-
+| '''etc'''
+| [[v2v wiki | https://en.wikipedia.org/wiki/Vehicle-to-vehicle]], [[connected car|https://en.wikipedia.org/wiki/Connected_car]], 
+[[LSF]] (Grid computing), [[Multi-Agent Systems]]  [[Alternative Internet | https://github.com/mvcode/alternative-internet]], '''[[MongoDB]]'''
+|}

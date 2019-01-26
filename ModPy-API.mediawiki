@@ -1,0 +1,97 @@
+= Overview =
+All functions for resource access are coroutines. Therefore, they should be called using "yield from" or "await" constructs. 
+```python
+  result = await modpy.call("node0/get_temperature")
+  addr = await modpy.call("*/lookup_node", "node1")
+```
+
+= ModPy Node Management =
+== init_node ==
+
+```python
+init_node(**params)
+```
+Create a node with optional parameters. A paramter can be one
+* <code>str name</code>: name of the node
+* <code>int rpcport</code>: IP port for which this node can be accessed.
+* <code>str mcastip</code>: IP address which is used for message multicasting.
+* <code>int mcastport</code>: IP port used for message multicasting.
+* <code>asyncio.AbstractEventLoop loop</code>: In case external loop 
+* <code>bool verbose</code>: Set verbose mode.
+* <code>bool debug</code>: Set debug mode in which debugging messages are printed.
+
+
+== start_node ==
+
+Start running the 
+
+== Node class ==
+
+
+= API For Functions =
+== call ==
+```python
+  call(url, *args)
+```
+<code>call</code> make a blocking call to the function at the given url. When the callee returns a value one can get the result.  When url is of the form "*/resource", it will broadcast the request to all ModPy nodes on the local network. Multiple nodes can return values for this function call but only the first result will be returned to the calller.
+
+When the target URL is not a function, a ModPy exception will be raised. For broadcasting calls, all exceptions will be ignored. 
+
+
+== call_tm ==
+```python
+  call_tm(url, timeout, *args)
+```
+
+== call_nb ==
+```python
+  call_nb(url, *args)
+```
+<code>call_nb</code> makes a nonblocking call to the function at the given url but does not wait for results, even if the callee returns values. 
+
+== call_opt ==
+```python
+  call_opt(url, callopt, *args)
+```
+<code>call_opt</code> makes a call with the given option, callopt. callopt should be an instance of the <code>CallOption</code> class, which controls the behavior of the function call.
+
+== CallOption ==
+
+== CallContext ==
+* caller
+* timeout
+* ...
+
+= API for Events =
+Each ModPy event has exactly one publisher and zero or more subscribers. 
+
+== waitfor ==
+```python
+  waitfor(*url)
+```
+Waits for the given events until any of the given events occurs. The result will be an instance of <code>EventInstance</code>. An <code>EventInstance</code> instance contains two fields: key and value. The key is the url of the event which ocurred and value is the its value shipped with the event instance, if any. The value is None when the event publisher did not ship any value.
+
+
+== waitfor_tm ==
+```python
+  waitfor_tm
+```
+
+== fire ==
+```python
+  fire(url, *value)
+```
+url must be of the form "./<resource>" or "<resource>" since the event should be fired by local publisher. 
+Events can never be fired by remote nodes.
+
+== EventInstance ==
+
+= API for Processes =
+== start ==
+== suspend ==
+== resume ==
+== kill ==
+
+= API to be used in a different thread  =
+ModPy depends on Python asyncio library and all ModPy resources are implemented as asyncio coroutines. 
+As an example, consider a ModPy function, say <code>foo</code>.

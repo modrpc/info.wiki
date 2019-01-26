@@ -1,0 +1,48 @@
+= Websites =
+* Instructables: [[http://www.instructables.com]]
+* Makezine: [[https://makezine.com]]
+* UCB CS194-5 Internet of Everyday Things: [[http://inst.eecs.berkeley.edu/~cs194-5/]]
+
+= Platforms =
+{| class="wikitable"
+!colspan="2"| Software Platforms
+|-
+| <u>'''[[PLATFORM LIST| https://dzone.com/articles/iot-software-platform-comparison]]'''</u>
+|  [[Google Home | https://madeby.google.com/home/]], [[Apple HomeKit]], [[Amazon Echo]], [[Weave/Brillo]], '''[[Amazon GreenGrass|https://aws.amazon.com/greengrass]]''', [[Android Things | https://developer.android.com/things/index.html]], [[SAP Leonardo]], [[Home Assistant]],   [[Zetta]], [[SiteWhere]],  '''[[Polymer]]''', '''[[Mangos]]'''
+|-
+| '''Standards Consortium'''
+| [[AllJoyn]], [[IoTivity]], [[ThreadGroup|https://www.threadgroup.org]], [[GE Predix|https://www.ge.com/digital/iiot-platform]]
+|-
+|  
+| '''[[Meadow]]''', [[Mongoose OS (esp32)]], [[GoCircuit]],  '''[[Inferno]]''', [[OpenDOF]], [[IIC]], [[SmartThings]], [[Google Nest]], [[Zonoff]], [[Nogs | http://nogs.cc]], [[Blynk | http://www.blynk.cc]], [[TinyOS]], [[Contiki OS]], [[The Thread Group]], [[Ocean Mobius Platform]], '''[[D-Bus | https://dbus.freedesktop.org/doc/dbus-tutorial.html]]''', [[Alexa API | https://developer.amazon.com/public/solutions/alexa/alexa-voice-service/content/avs-api-overview]]
+|-
+| '''[[Wireless Protocols]]'''
+| [[Bluetooth]], [[ZigBee]], [[Wi-Fi]], [[Zwave]], [[NFC]]
+|-
+!colspan="2"| Device Platforms
+|-
+| <u>'''[[BOARD LIST|https://www.postscapes.com/internet-of-things-hardware/]]'''</u>
+| '''[[Raspberry Pi]]''', [[Arduino]], [[ARTIK]], '''[[Esp8266 | Esp8266/Esp32]]''', [[Node9]], [[Intel Edison]], '''[[CHIP | http://docs.getchip.com/chip.html]]''', [[Particle | https://www.particle.io]], [[Chromecast]], '''[[Mojo]]'''
+|-
+!colspan="2"| Cloud Platforms
+|-
+| '''Clouds'''
+| [[Amazon AWS]], [[Microsoft Azure]], '''[[Google App Engine]]''', [[Google Pub/Sub | https://cloud.google.com/pubsub]]
+|-
+| '''Containers'''
+| [[Linux containers | Linux containers/Docker]], [[CoreOS | https://en.wikipedia.org/wiki/CoreOS]]
+|-
+| [[Deployment and Orchestration | Orchestration]]
+| '''[[Kubernetes]]''', [[Heat]], [[Fleet]], [[MaestroNG]], [[Tosca]]
+|-
+| '''[[Microservices]]'''
+| [[Micro microservices framework]], [[Cloud Native Go]], [[Enterprise JavaBeans]], [[Spring Framework]], [[Hibernate]], [[Go Kit | http://gokit.io]], [[Parse.com]]  
+|-
+| '''[[Robots]]''' 
+|'''[[ROS]]''', '''[[Gobot | https://gobot.io]]''', [[mainflux| https://github.com/mainflux]], '''[[NATS | https://github.com/nats-io/go-nats]]''', [[Drones]]
+|-
+| '''etc'''
+| [[v2v wiki | https://en.wikipedia.org/wiki/Vehicle-to-vehicle]], [[connected car|https://en.wikipedia.org/wiki/Connected_car]], 
+[[LSF]] (Grid computing), [[Multi-Agent Systems]]  [[Alternative Internet | https://github.com/mvcode/alternative-internet]], '''[[MongoDB]]'''
+|}
+

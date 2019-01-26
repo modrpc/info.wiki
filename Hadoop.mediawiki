@@ -1,0 +1,18 @@
+= Overview =
+* [[Creating cluster | http://bigthinkingapplied.com/creating-a-ha-cluster-with-red-hat-cluster-suite-part-2/]]
+* [[UCB MapReduce and Hadoop slides | http://www.cs.berkeley.edu/~matei/talks/2010/amp_mapreduce.pdf]]
+
+= Books =
+* [[Hadoop Guide 3ed | https://www.dropbox.com/home/distributed%20systems/Practices/hadoop?preview=hadoop-definitive-guide-3ed.pdf]]
+
+= Howto =
+* [[Single-node cluster setup | http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html]]
+* [[MapReduce Tutorial | https://hadoop.apache.org/docs/current/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html]]
+** grep/wc: 
+*** INPUT: <file> <string>
+*** OUTPUT: the number of lines in <file> which contains <string>
+
+= Applications =
+* [[Nature: Biology - The big challenges of big data |http://www.nature.com/nature/journal/v498/n745full/498255a.html]]
+
+

@@ -1,0 +1,166 @@
+= Core Architecture =
+* 24-bit instructions (to reduce code-size) which perform 32-bit operations
+
+== Registers ==
+=== AR: General Registers ===
+* AR ("address" registers) (cf. coprocessor registers, which serve as "data" registers)
+* If windowed register option is configured; address register file is extended and a mapping from virtual to physical registers is used
+=== SAR: Shifts and Shift Amount Register ===
+
+
+= Tools =
+== Linux/Xtensa ==
+* Wiki: [[http://wiki.linux-xtensa.org/index.php/Main_Page]]
+** [http://wiki.linux-xtensa.org/index.php/Instructions_for_building_and_booting_Linux Building/booting Linux]
+* Resources
+** [http://wiki.linux-xtensa.org/index.php/ABI_Interface ABI Interface]
+
+== Xtensa on QEMU ==
+* [http://wiki.linux-xtensa.org/index.php/Xtensa_on_QEMU Xtensa on QEMU]
+* Prerequisites
+** Install libffi (assuming no root privilege)
+*** <code>wget sourceware.org:/pub/libffi/libffi-3.2.1.tar.gz</code>
+*** <code>./configure --prefix=<mypath></code>
+*** <code>make install</code>
+** Install GLIB
+*** <code>wget -c http://ftp.acc.umu.se/pub/GNOME/sources/glib/2.6/glib-2.36.3.tar.xz</code>
+*** <code># allows configure to find libffi</code>
+*** <code>setenv PKG_CONFIG_PATH <mypath>/lib/libffi/pkgconfig</code>
+*** <code>./configure --prefix=<mypath></code>
+*** <code>make install</code>
+** Install Automake, Autoconf
+** Install OpenSSL (twice; once for .so; once for .h files)
+*** <code>./config  --prefix=/usr/local --openssldir=/usr/local/ssl</code>
+*** <code>make && make install </code>
+*** <code>./config shared --prefix=/usr/local --openssldir=/usr/local/ssl</code>
+*** <code>make clean</code>
+*** <code>make && make install</code>
+
+== Cross Compilation Toolchain ==
+* wiki: [http://wiki.linux-xtensa.org/index.php/Crosstool-NG]
+* crosstool-NG for Xtensa: [https://github.com/foss-xtensa/crosstool-NG]
+
+= TIE (Tensilica Instruction Extension) Language =
+== Overview ==
+* Create new instructions to increase processor performance and efficiency
+* Exploit data-level parallelism
+** create SIMD registers and operations and perform same operation across multiple elements of vector word
+* Exploit instruction-level parallelism
+** create multi-operation instruction using FLIX (Xtensa Flexible Lenghth Instruction eXtensions) -- a multi-issue VLIW with vairable slot widths
+* Increate data bandwidth
+** '''Ports''' (GPIO) for point-to-point direct connections without flow control 
+** '''Queue''' (FIFO) for point-to-point data transfers with flow control
+** '''Memory lookup interfaces''' for connecting to arbitrary-width memories or RTL blocks for low-latency data transfers
+
+
+== Extending Xtensa Instruction Pipeline ==
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-pipeline.png]]
+
+== Adding I/O Interfaces to Xtensa ==
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-ports.png]]
+
+=== Ports ===
+* Ports (GPIOs) are wires which directly connect two Xtensa processors or connect an Xtensa processor to external RTL.
+* Up-to 1024 wires wide allowing wide data types to be transferred using single load/strore operations.
+* Mostly for transfer '''control''' and '''status''' information
+* No '''handshake mechanism'''
+* Two TIE Port types
+** '''Export State''': State made visible to the extenal world
+** '''Import Wire''': External wires made visible to the data path of an Xtensa processor
+
+=== Queue Interfaces ===
+* Queue interfaces enable simple connectivity from an Xtensa processor to external synchronous, FIFO devices.
+* Two Queue Types
+** '''Input Queue interface'''
+** '''Output Queue interface'''
+
+
+==== Output queue interface ====
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-queue.png]]
+
+Three ports are created for every output Queue interface, e.g. for <code>MY_OQ</code>
+```
+  queue MY_OQ 32 out
+  operation MY_PushQ
+     {in AR qdata}
+     {out MY_OQ} {
+     assign MY_OQ = qdata ;
+   }
+```
+* Operations created:
+** <code>TIE_MY_OQ_Full</code>:
+** <code>TIE_MY_OQ_PushReq</code>:
+** <code>TIE_MY_OQ[31:0]</code>:
+* How to use Queue in C
+```
+  # include <xtensa/tie/outqueue.h>
+  int data = 12;
+  MY_PushQ(data);
+```
+=== Lookup Interfaces ===
+* For directly connecting to external memories (ROM/RAM) for performing table lookups or for connecting special-purpose hardware with fixed latencies (e.g. other RTL)
+** e.g. strobing 
+
+= Xtensa Inter-Processor Communications in SOCs =
+== Processor Buses ==
+* '''Bus''': shared-access HW mechanism allowing one or more processors to communciate with slave memories and I/O blocks
+** in simple designs, slave is accessible only from ONE bus (processor which owns the bus owns the slave)
+** in bus-based, multiprocessor systems, different processors must arbitrate for the bus
+* processors and slaves have a range of bus-tranfer requirements or traffic patterns
+
+=== Bus Design Tradeoffs ===
+* ''Bus width and clock rate''
+* ''Arbitration''
+** '''Round-robin arbitration''': fair but long latency for time-critical requests
+** '''Strict-priority arbitration''': min latency for critial requests
+** '''Reserved-bandwidth arbitration''': min guaranteed bandwidth over a time interval
+* ''Transfer types'':
+** '''fixed-block transfers''':
+** '''vairable-block transfers''':
+** '''split transactions''': decomposition of bus requests (usually a read) into two transfers:
+*** one to convey an address from the machine to the slave
+*** the other to return a response data block from the slave to the master
+** '''atomic transactions''':
+
+== Bus Implementation with Xtensa ==
+=== Global memory access over a system bus ===
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-bus-glob-mem.png]]
+
+=== Local memory of another processor accessed over a system bus ===
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-bus-local-mem.png]]
+
+=== Multi-ported memory directly connected to processors ===
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-bus-multi-mem.png]]
+
+=== Direct connections to local memories ===
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-bus-local.png]]
+
+== Direct Connections to Xtensa Processor Ports, Queues, and Lookups ==
+=== Using Ports (GPIO) ===
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-bus-ports.png]]
+
+==== Ports: Interrupt-driven Handshake ====
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-bus-ports-interrupt.png]]
+
+=== Using a DMA Controller to Manage Data Transfers over a System Bus ===
+
+
+=== Using Queues (FIFO Interfaces) ===
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-bus-queues.png]]
+* Buffer streaming data between two points -- input/output queues are read/written as registers.
+* Data rate: Each queue can transfer up to 1Kb/cycle.
+* Can be used to boost processor I/O transfer rates
+* Queues allows to connect producer and consumer with different speed through buffering
+
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-bus-queues-encode.png]]
+
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-bus-queues-mmap.png]]
+* FIFO queues can be mapped into address spaces of the processors.
+* Store to the address of Queue's tail causes a PUSH
+* Load from the address of Queue's head causes a PPO
+
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-bus-queues-mailbox.png]]
+
+
+=== Using Lookup Interfaces ===
+[[https://github.com/modrpc/memo/blob/master/info/xtensa-connections.png]]

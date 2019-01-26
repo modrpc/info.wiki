@@ -1,0 +1,9 @@
+= Overview =
+* Wikipage: [https://en.wikipedia.org/wiki/Workflow_management_system]
+
+= Workflow Patterns =
+* [http://www.workflowpatterns.com Workflow Patterns webpage]
+
+== Basic Control Flow Patterns ==
+=== Sequence ===
+* e.g. Activity send_bill is executed after the execution of the activity send_goods

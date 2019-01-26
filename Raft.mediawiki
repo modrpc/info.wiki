@@ -1,0 +1,4 @@
+= Overview =
+* Raft Paper: [https://raft.github.io/raft.pdf]
+* Raft Animation: [http://thesecretlivesofdata.com/raft]
+* Raft Lab: [https://pdos.csail.mit.edu/6.824/labs/lab-raft.html]

@@ -1,0 +1,50 @@
+= Basic Concepts =
+== Authentication ==
+* '''authentication''': confirming the truth of an attribute of a single piece of data claimed true by an entity
+** '''identification''': act of stating or indicating a claim purportedly attesting to a person or thing's identity
+**  '''authentication'': the process of actually confirming that '''identity'''
+
+
+= Cryptographic Protocols =
+
+= TLS/SSL =
+== Practice: Golang ==
+* generate private key (.key)
+```sh
+  $ openssl genrsa -out server.key 2048
+```
+
+= Cryptography =
+== Public-key (asynmmetric) Cryptography ==
+* wiki: [[https://en.wikipedia.org/wiki/Public-key_cryptography]
+* any cryptographic system that uses '''pair of keys''': 
+** public keys: disseminated widely
+** private keys: known only to the user
+* Two functions
+** <u>authentication</u>: public key verifies that a holder of the paired parivate key sent the message; the sender is 'real'
+** <u>encryption</u>: only the paired private key holder can decrupt the message encrypted with the public key
+
+== Cryptographic Hash Functions ==
+* wiki: [[https://en.wikipedia.org/wiki/Cryptographic_hash_function]]
+* special class of hash functions that has certain properties which make it suitable for use in cryptography
+* mathematical algorithm (function) that maps <u>data of arbitrary size</u> into a <u>bit string of fized size (a '''hash''')</u>
+* is designed to be a '''one-way function''', that is a function which is infeasible to invert
+** i.e. it's practical infeasible to infer the INPUT just by seeing the OUTPUT of hash functions (other than trying exhaustive search)
+```
+   message ==> (hash function) ==> message digest
+```
+* 5 required properties
+** deterministic
+** quick to compute hash value 
+** infieasible to find the original INPUT message (other than exhaustive search)
+** a small change in INPUT message causes large change in OUTPUT digest
+** infeasible to find two different INPUT messages with the same OUTPUT digest
+
+=== Applications ===
+* '''verifying the integrity of files/messages'''
+* '''password verification'''
+* '''proof-of-work'''
+* '''file or data identifier'''
+
+
+=== Secure Hash Algorithms (SHA) ===

@@ -1,0 +1,59 @@
+= Dockers: Overview =
+* Wikipedia: [https://en.wikipedia.org/wiki/Docker_(software)]
+* '''[[초보자를 위한 도커|https://subicura.com/2017/01/19/docker-guide-for-beginners-1.html]]'''
+* Slides on linux containers: [http://www.haifux.org/lectures/320/netLec8_final.pdf]
+* '''[https://blog.golang.org/docker Deploying Go servers with docker]'''
+  If you would like to use Docker as a non-root user, you should now consider
+  adding your user to the "docker" group with something like:
+    sudo usermod -aG docker cjeong
+  Remember that you will have to log out and back in for this to take effect!
+* Nice article on docker: [https://www.sitepoint.com/docker-containers-software-delivery]
+
+= LXC: Overview =
+* LXC webpage: [https://linuxcontainers.org]
+* Wikipedia: [https://en.wikipedia.org/wiki/LXC]
+* LXC.org getting started: [https://linuxcontainers.org/lxc/getting-started/]
+* [http://blog.scottlowe.org/2013/11/25/a-brief-introduction-to-linux-containers-with-lxc/ Brief LXC intro]
+* commands
+** create container: <code>lxc-create -t ubuntun -n cn-01</code>
+** start container: <code>lxc-start -n cn-01</code>
+  To enable sshd, run: apt-get install openssh-server
+  For security reason, container images ship without user accounts
+  and without a root password.
+  Use lxc-attach or chroot directly into the rootfs to set a root password
+  or create user accounts.
+
+
+
+
+== Practices ==
+* [http://static.googleusercontent.com/media/research.google.com/en/us/pubs/archive/43438.pdf Google Borg cluster-management system]
+
+= Linux Features =
+== cgroups ==
+* wiki: [https://en.wikipedia.org/wiki/Cgroups]
+== Linux namespaces ==
+* wiki: [https://en.wikipedia.org/wiki/Linux_namespaces]
+
+== Libcontainer ==
+* [http://jancorg.github.io/blog/2015/01/03/libcontainer-overview/ Libcontainers overview]: '''Golang example'''
+
+== Linux Networking  ==
+=== Linux Network Interfaces ===
+
+=== Linux Network Namespaces ===
+* [http://blog.scottlowe.org/2013/09/04/introducing-linux-network-namespaces/ Brief intro to network namespaces]
+* ''add namespace'': <code>ip netns add BLUE</code>
+* ''list namespace'': <code>ip netns list</code>
+* ''assigning network interface to network namespaces'':
+** one cannot assign physical network interface to a namespace -- one can only assign '''virtual Ethernet (veth)''' interfaces to a network namespace
+** veth always come in pairs, connected like a tube
+** create veth pair: <code>ip link add veth0 type veth peer name veth1</code>
+** list veth pair: <code>ip link list</code>: this "listing" only shows global namespace
+* ''connecting veth-pair network interfaces to namespace'':
+** <code>ip link set veth1 netns BLUE</code>
+** now veth1 interface has disappeared from global namespace and put into BLUE namespace
+** so, to see veth* list the BLUE namespace <code>ip netns exec BLUE ip link list</code>
+*** '''ip netns exec <namespace>''': prefix to use when executing command in a namespace
+* configuring network interface:  <code>ip netns exec BLUE ifconfig veth1 10.1.1./24 up</code>
+** <u>assigns an IP address to veth1 interface and bring that interface up</u>

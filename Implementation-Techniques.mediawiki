@@ -1,0 +1,35 @@
+= Interpreters/Compilers =
+== Control Flow ==
+* Interpreter disptach techniques: 
+** Comparision: [[http://www.complang.tuwien.ac.at/forth/threaded-code.html]]
+*** Threaded code: [[http://en.wikipedia.org/wiki/Threaded_code]]
+*** Forth threading: [[http://www.complang.tuwien.ac.at/forth/threading]]
+* '''Continuation''':
+** callcc wiki: [[http://en.wikipedia.org/wiki/Call-with-current-continuation]]
+** [http://www-plan.cs.colorado.edu/diwan/5535-00/assignments/matthias6.pdf LEC: continuations vs setjmp/longjmp]
+** [http://www-plan.cs.colorado.edu/diwan/5535-00/lectures/19-continuations.PDF LEC: continuation]
+** [http://web.eecs.utk.edu/~plank/plank/cbthread CBTHREAD: continuation-based, non-preemptive threading]
+** [https://cloud.acrobat.com/file/c82f7444-8242-41cf-919f-cfceeb41874f Hieb/efficient saving of stack for continuation]
+* '''Co-routines'''
+** subroutine-call-based codegen restricts that the lifetime of callee must be contained in the lifetime of caller.
+** [http://dotat.at/cgi/git?p=picoro.git;a=blob;f=picoro.c;hb=HEAD PICORO: coroutine impl]
+** [http://www.chiark.greenend.org.uk/~sgtatham/coroutines.html LEC: producer-consumer example]
+** stackless python: [[http://http://www.stackless.com]]
+*** [http://www.grant-olson.net/files/why_stackless.html why stackless?]
+** [http://www.dabeaz.com/coroutines/Coroutines.pdf Beazley on Python coroutines]
+** [http://www.boost.org/doc/libs/1_58_0/libs/coroutine/doc/html/coroutine/coroutine.html Boost 1.58.0 coroutines]
+* Setjmp/Longjmp:
+** [https://www.google.com/search?q=multitasking+using+setjmp%2C+longjmp&ie=utf-8&oe=utf-8#safe=off&q=multitasking+using+setjmp++longjmp Google search]
+* Threads
+** Glibc threads: [http://www.akkadia.org/drepper/glibcthreads.html]
+
+= Server Design =
+== Dispatcher ==
+* Dan Kegel C10K: [http://www.kegel.com/c10k.html]
+** thundering herd problem: [http://www.citi.umich.edu/projects/linux-scalability/reports/accept.html]
+** scalable networking benchmarking: [http://bulk.fefe.de/scalability]
+** scalable networking slides: [http://bulk.fefe.de/scalable-networking.pdf]
+* High performance server architecture: [http://pl.atyp.us/content/tech/servers.html]
+* Fast Unix Servers (circa-2009): [https://nick-black.com/dankwiki/index.php/Fast_UNIX_Servers]
+* libevent: [http://libevent.org]
+** '''libevent refman''': [http://www.wangafu.net/~nickm/libevent-book]

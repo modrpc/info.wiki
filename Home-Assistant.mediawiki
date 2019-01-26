@@ -1,0 +1,29 @@
+= Overview =
+* PyCon 2016 Talk: [https://www.youtube.com/watch?v=Cfasc9EgbMU]
+* '''More videos/talks and related tools''': [https://home-assistant.io/help/]
+
+== Documentation ==
+* '''Developer's Guide''': [https://home-assistant.io/developers/]
+** Python API doc: [https://dev-docs.home-assistant.io/en/master/]
+* General Documentation: [https://home-assistant.io/docs/]
+
+== Architecture ==
+* Architecture: [https://home-assistant.io/developers/architecture/]
+[[https://github.com/modrpc/memo/blob/master/info/hass-architecture.png]]
+
+* Components Architecture: [https://home-assistant.io/developers/architecture_components/]
+[[https://github.com/modrpc/memo/blob/master/info/hass-component.png]]
+
+
+= HOWTO =
+* How to install/run
+```bash
+pip3 install homeassistant
+hass --open-ui
+```
+* Web interface
+```bash
+http://localhost:8123
+```
+
+

@@ -1,0 +1,57 @@
+= Overview =
+* Martin Fowler's page: [[http://martinfowler.com/articles/microservices.html]]
+* Bounded Context: [[https://martinfowler.com/bliki/BoundedContext.html]]
+
+= Sites from GoKit =
+== Service frameworks ==
+* [[gizmo | https://github.com/nytimes/gizmo]]: a microservice toolkit from The New York Times ★
+* [[go-micro | https://github.com/myodc/go-micro]]: a microservices client/server library ★
+* [[[h2 | https://github.com/hailocab/h2]]: a microservices framework ★
+* [[gotalk | https://github.com/rsms/gotalk]]: async peer communication protocol &amp; library
+* [[Kite | https://github.com/koding/kite]]: a micro-service framework
+* [[gocircuit | https://github.com/gocircuit/circuit]]: dynamic cloud orchestration ([[gocircuit.org]])
+* [[gokit | https://github.com/go-kit/kit]]: distributed programming toolkit [[https://gokit.io]]
+
+== Individual components ==
+* [[afex/hystrix-go | https://github.com/afex/hystrix-go]]: client-side latency and fault tolerance library
+* [[armon/go-metrics | https://github.com/armon/go-metrics]]: library for exporting performance and runtime metrics to external metrics systems
+* [[codahale/lunk | https://github.com/codahale/lunk]]: structured logging in the style of Google's Dapper or Twitter's Zipkin
+* [[eapache/go-resiliency | https://github.com/eapache/go-resiliency]]: resiliency patterns
+* [[sasbury/logging | https://github.com/sasbury/logging]]: a tagged style of logging
+* [[grpc/grpc-go | https://github.com/grpc/grpc-go]]: HTTP/2 based RPC
+* [[inconshreveable/log15 | https://github.com/inconshreveable/log15]]: simple, powerful logging for Go ★
+* [[mailgun/vulcand | https://github.com/vulcand/vulcand]]: programmatic load balancer backed by etcd
+* [[mattheath/phosphor | https://github.com/mondough/phosphor]]: distributed system tracing
+* [[pivotal-golang/lager | https://github.com/pivotal-golang/lager]]: an opinionated logging library
+* [[rubyist/circuitbreaker | https://github.com/rubyist/circuitbreaker]]: circuit breaker library
+* [[Sirupsen/logrus | https://github.com/Sirupsen/logrus]]: structured, pluggable logging for Go ★
+* [[sourcegraph/appdash | https://github.com/sourcegraph/appdash]]: application tracing system based on Google's Dapper
+* [[spacemonkeygo/monitor | https://github.com/spacemonkeygo/monitor]]: data collection, monitoring, instrumentation, and Zipkin client library
+* [[streadway/handy | https://github.com/streadway/handy]]: net/http handler filters
+* [[vitess/rpcplus | https://godoc.org/github.com/youtube/vitess/go/rpcplus]]: package rpc + context.Context
+* [[gdamore/mangos | https://github.com/gdamore/mangos]]: nanomsg implementation in pure Go
+
+== Web frameworks ==
+
+* [[Gorilla | http://www.gorillatoolkit.org]]
+* [[Gin | https://gin-gonic.github.io/gin]]
+* [[Negroni | https://github.com/codegangsta/negroni]]
+* [[Goji | https://github.com/zenazn/goji]]
+* [[Martini | https://github.com/go-martini/martini]]
+* [[Beego | http://beego.me]]
+* [[Revel | https://revel.github.io]]: considered harmful
+
+== Dependency management ==
+There are several tools which make vendoring easier, including
+* [[gb | http://getgb.io]]
+* [[glide | https://github.com/Masterminds/glide]]
+* [[gvt | https://github.com/FiloSottile/gvt]]
+* [[govendor | https://github.com/kardianos/govendor]]
+* [[vendetta | https://github.com/dpw/vendetta]]
+In addition, Go kit uses a variety of continuous integration providers to find and fix compatibility problems as soon as they occur.
+
+
+== Additional reading ==
+* [[Architecting for the Cloud | http://fr.slideshare.net/stonse/architecting-for-the-cloud-using-netflixoss-codemash-workshop-29852233]]: Netflix
+* [[Dapper, a Large-Scale Distributed Systems Tracing Infrastructure | http://research.google.com/pubs/pub36356.html]]: Google
+* [[Your Server as a Function | http://monkey.org/~marius/funsrv.pdf]]: Twitter

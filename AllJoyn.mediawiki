@@ -1,0 +1,49 @@
+== Overview ==
+* Website: [https://allseenalliance.org/]
+** Architecture: [https://allseenalliance.org/developers/learn/architecture]
+** Downloading (REPO): [https://wiki.allseenalliance.org/develop/downloading_the_source]
+** Developing/Building: [https://allseenalliance.org/developers/develop]
+** '''API reference''': [https://allseenalliance.org/developers/develop/api-reference]
+
+== Software Architecture ==
+* '''AllJoyn APP code'''
+* '''AllJoyn Service Frameworks'''
+** ''Basic services''
+*** <u>Onboarding</u>: provide a consistent way to bring a new device onto the Wi-Fi network
+*** <u>Configuration</u>: allows one to configure certain attributes of an application/device, such as its friendly name
+*** <u>Notification</u>: allows text-based notifications to be sent and received by devices on the AJ network; also supports audios and images via URLs
+*** <u>Control panel</u>: allows devices to advertise a virtual control paneel to be controlled remotely
+** ''More services''
+*** Location services
+*** Media delivery
+* '''AllJoyn Core Library''': lowest level set of APIs
+** <u>Advertisements and discovery</u>
+** <u>Session creation</u>
+*** one session consists of 1) participating devices and 2) '''ports''' of these devices
+*** '''BusObject''' implements some overlay network (private channel)
+** <u>Object creation and handling</u>
+** <u>Interface definition of methods, properties, and signals</u>
+*** '''signals''': sessionless and occurrs asynchronously
+*** '''events and actions''': similar to ''reactor''
+<pre>
+        <interface name="com.example.LightBulb">
+          <method name="ToggleSwitch">
+             <description>Toggle light switch</description>
+          </method>
+          <signal name="LightOn" sessionless="true">
+             <description>The light has been turned on</description>
+          </signal>
+        </interface>
+</pre>
+
+* '''AllJoyn Router''': routes AllJoyn messages between AJ routers and Applications (incl. between different transports)
+
+== Programming Models ==
+* '''AllSeen Core Framework''': proactive, service-oriented model
+* '''Data-Driven API (DDAPI) ''': alternative API for AJ Core Framework; reactive model
+** built on top of AJ Core API and is specifically tailored to use casess for the IOT. Instead of AJ Core Framework's service-oriented paradigm, it uses publish/subscribe paradigm.
+
+== Basics ==
+* Alljoyn workflow: [https://app.box.com/files/0/f/1456530370/1/f_16945573797]
+* Alljoyn service framework: [https://app.box.com/files/0/f/1456530370/1/f_17693121918]
+

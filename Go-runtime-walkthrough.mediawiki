@@ -1,0 +1,28 @@
+= Main main() call =
+== runtime/rt0_linux_amd64.s ==
+* <code>main(SB),NOSPLIT,$-8</code>
+**  jump to <code>$runtime.rt0_go(SB), AX</code>
+** SB:  Static base pointer: global symbols. 
+** see [https://golang.org/doc/asm Go assembler guide]] for basic
+== runtime/rt0_go(SB) ==
+* entry point
+* copy arguments on an even stack
+* create istack out of the given OS stack. 
+* needtls
+** if tls needed jump to <code>runtime.settls(SB)</code>
+* set the per-goroutine and per-mach "registers"
+** <code>get_tls(BX)</code>
+** <code>LEAQ runtime.g0(SB), CX</code>
+** <code>MOVQ CX, g(BX)</code>
+** <code>LEAQ runtime.m0(SB), AX</code>]
+== initialization ==
+* <code>CALL runtime.args(SB)</code>
+* <code>CALL runtime.osinit(SB)</code>
+* <code>CALL runtime.schedinit(SB)</code>
+== create a new goroutine to start program ==
+* <code>MOVQ runtime.mainPC(SB), AX</code>: entry
+* <code> CALL runtime.newproc(SB)</code>
+== start this M ==
+* <code>CALL runtime.mstart(SB)</code>
+
+= Function call =

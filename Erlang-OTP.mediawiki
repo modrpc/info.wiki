@@ -1,0 +1,78 @@
+= Websites =
+* Website: http://www.erlang.org/
+* Documentation: http://www.erlang.org/doc.html
+* Papers: http://www.cs-lab.org/papers.html
+
+= Erlang Language =
+== Overview ==
+* Erlang is a functional programming language - '''referential transparency'''
+** however, pure functional programming paradigm has difficulty with handling the notion of time -- anyhow the world of equation has no notion of time (unless explicitly modeled)
+** Erlang is impure in the sense message passing requires '''data copy''', i.e. side effect
+* Erlang program consists of concurrent processes which communicate with messages
+** message-base communication means: ''connectionless'' -- cf. TCP vs UDP; telephone vs mailing system
+** also, ''no shared memory'' (no shared state)
+* Erlang code is compiled into bytecode and runs on a virtual machine.
+
+== Language Basics ==
+* commands finish with DOT(.): <code>var = 1.</code>
+* '''atom''' is a literal: i.e. a **constant where only value is its own name**: <code>thisisatom.</code>
+* '''tuple''': <code>point = {4, 5}.</code>
+* '''list''': <code> mylist = [1,2,3]. mylist2 = mylist ++ [4,5]. hd[mylist]. tl[mylist].</code>
+* '''bit values''': <code>16#F0942A. <<312, 43, 33>>. </code>
+
+== Modules ==
+* '''module''': a bunch of functions grouped togher in a single file, under a single name
+* module declaration includes: functions and attributes' <code> -module(ModuleName). -export([foo/3, bar/2, ..., funname/arity]). </code>
+* '''exported functions represent a module's interface'''
+
+== Erlang Processes ==
+* Erlang processes are not OS processes (it's more like Verilog always process, which is conceptually a concurrent process) but sequentially executed. 
+* Erlang system consists of events, processes (or 'reactors' i.e. "contiguously executable code blocks") and event-reactor associations.
+* Doesn't depend on shared memory since ''frequent crash'' in a distributed system could easily result in inconsistent global state.
+* One big challenge in distributed system is: '''you cannot assume that because a remote node was there when you made a function call'''
+** it will still be there for the whole communication of the call, 
+** it will eventually execute the call correctly
+** it is hanging in the remote node or it's just taking too long or etc.
+
+== Actor Model of Computation ==
+* Three concurrency primitives in process in Actor model of computation
+** '''spawn a process''':
+*** <code><0.44.0></code> is a '''process identifier (pid)''', used as an address to communite with this process
+** '''send messages'''
+** '''receive messages'''
+<pre>
+ // spawn
+ spawn(fun() -> 2 + 2 end). 
+ <0.44.0>
+ //send
+ dest_process() ! my_message.
+ // receive
+ myfun() -> 
+   receive msg1 -> dothis; 
+           msg2 -> dothat; 
+           _ -> dorest; 
+ end.
+</pre>
+
+== Timers ==
+* '''timers''': <code>receive <...> after 3000 -> timeout_error</code>
+* '''flush''': <code>flush() -> receive _ -> flush() after 0 -> ok end.</code>
+
+== Links ==
+* '''link''': specific kind of relationship that can be created between two processes
+* usages:
+** establish larger groups of proceses that should die together: <code>chain(0) -> receive _ -> ok after 2000 -> exit("chain dies here") end; chain(N) -> Pid = spawn(fun() -> chain(N-1) end), link(Pid), receive _ -> ok end.</code>
+
+= OTP =
+
+= Erlang BEAM =
+== BEAM instruction set ==
+* http://www.cs-lab.org/historical_beam_instruction_set.html
+
+= GOOD/BAD =
+== GOOD ==
+* Erlang's process model is very efficient and scalable. Maybe close to the performance of HDL native simulator.
+ 
+== BAD ==
+* Erlang syntax is unorthodox from mainstream programmer's viewpoint -- I don't think this will get wide acceptance
+

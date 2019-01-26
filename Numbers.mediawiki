@@ -1,0 +1,3 @@
+= Memories =
+* SRAM: 1-2 nsec on-chip SRAM; 5-10ns off-chip SRAM
+* DRAM: 

@@ -1,0 +1,6 @@
+= Multicast DNS =
+* Wikipage: [https://en.wikipedia.org/wiki/Multicast_DNS]
+* Used for '''device discovery in ChromeCast'''
+* resovles host names to IP addresses within small networks that do no include a local name server.
+* <u>zero-configuration</u> service
+* uses IP multicast UDP packets, and is implemented by Apple Bonjour and Avahi software packages

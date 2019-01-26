@@ -1,0 +1,16 @@
+* Azure IoT services
+** '''Azure Event Hubs'''
+*** A scalable service for ingesting and storing data from line-of-business assets and sensors.
+*** '''Service Bus''': [[http://azure.microsoft.com/en-us/documentation/services/service-bus]]
+** '''Azure DocumentDB'''
+*** A NoSQL document database-as-a-service that helps enable fast deployment of IoT applications that are flexible and scalable, handle a diversity of data, and run in a trusted cloud environment.
+** '''Azure Stream Analytics'''
+*** A real-time distributed stream computation service that provides low-latency, scalable processing of streaming data in the cloud with an enterprise-grade service-level agreement.
+** '''Azure Notification Hubs'''
+*** A scalable, mobile-push notification engine for quickly sending millions of messages to iOS, Android, or Windows devices.
+** '''Azure Machine Learning'''
+*** Harness machine-generated data with powerful, cloud-based predictive analytics.
+** '''Azure HDInsight'''
+*** A Hadoop distribution powered by the cloud to process unstructured or semi-structured data from web clickstreams, social media, server logs, devices and sensors, and more.
+** '''Microsoft Power BI'''
+*** A self-service analytics tool for all your data.

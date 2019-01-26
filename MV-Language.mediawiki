@@ -1,0 +1,97 @@
+= Definitions =
+== Property Definition ==
+* :m: '''PROPDEF''': <code>[exported] property P0;</code>
+** A '''property''' is a piece of data which can be read/written by devices. A property, defined without the <code>exported</code> attribute, is local and can be only accessed by the device which defines it. An ''exported'' property can be accessed by devices other than the one which defines it. 
+** When there is a name conflict with any of existing properties, functions, events, or reactors, the given property will not be defined. 
+** <strike>A persistent property stores the value across different lifetimes of the runtime which executes the MV code. In some sense, a persistent property is more like a table in a DB rather than a variable in a program. The value of a volatile property loses its value on the shutdown of the runtime. A volatile property is more like typical variable in a program. By defauilt, a property is persistent.</strike>
+
+== Event Definition ==
+* :m: '''EVENTDEF''': <code>[exported] event E0;</code> 
+** An '''event''' is a class of information which can be pushed to devices which '''subscribe''' it. A device which defines an event, say <code>E0</code> can '''publish''' an occurrence of the event. An event can be either local or exported -- only exported events can be subscribed by other devices.
+
+* :m: '''TIMERDEF''': <code>timer T0(timeout [,period]);</code>
+** A '''timer''' is a special type of event which is generated when the given <code>timeout</code> expires. When a <code>period</code> is given, event occurrences will be generated periodically.  When the <code>period</code> is not specified,  the timer event will not be generated any more. 
+
+== Function Definition ==
+* :m: '''FUNDEF''':  <code>[exported] function F (A1 A2 ...) = { S } </code>
+** A '''function''' is a parameterized code, which can be ''called'' with arguments. An exported function can be called by other devices.
+** There is a special function, say <code>:INIT</code> which is always executed when the runtime first boots. This is just like <code>main</code> in C programs.
+** Functions cannot be executed by itself. There must exist a "caller" -- the only exception is <code>:INIT</code>.
+
+= Expressions =
+== Constants ==
+* :m: '''NUMBER''': <code> 1 0 -1 1.1 2.3 -3.3  3E23 </code>
+* :m: '''STRING''': <code> ""  "this is a string"</code>
+* :m: '''TIME''': <code> #10s #10s2ms </code>
+
+=== Name References ===
+* :m: '''NAMEREF''': <code>[[dev0]:]prop0</code> <code>[[dev1]:]E0</code>
+
+=== Select Expressions ===
+* :m: '''MAPREF''': <code>P0.key</code>
+* :m: '''VECREF''': <code>P1[10]</code>
+
+=== Function Calls ===
+* :m: '''FUNCALL''': <code> [[device]:]foo(arg0, args) </code>
+** A blocking function call will call the function and will suspend until the return value is available.
+* :m: '''FUNCALL_ASYNC''': <code> device:foo!(arg0, args) </code>
+
+= Statements =
+== Assignments ==
+* :m: '''ASSIGN''': <code> L = R </code>
+
+== Fork-Join ==
+* :m: '''FORKJOIN''': <code> fork { S1; S2; } join([ANY|ALL|NONE])</code>
+
+== Blocks ==
+* :m: '''SEQBLOCK''': <code> { S1; S2; } </code>
+** Executes the contained statements sequentially.
+* :m: '''REACTBLOCK''': <code> @([[dev1:]event] e) { S1; S2; } </code>
+** '''REACTBLOCK suspends execution until an instance of event, say <code>BatteryLowEvent</code> is received.''' This event instance will be bound to a name <code>e</code> in block <code>{ S1; S2; }</code> -- i.e. S1 or S2 can refer to <code>e</code> to access the payload of event instance '''which caused this reactive block to be executed'''.
+** If the sensitivity list contains only a '''event variable''' (e.g. <code>e</code>), this variable must have been declared in a module port.
+** This reactive block can be used to handle errors during distributed computation. In particular, special system-event will be introduced, say <code>:MVREPLY</code>, which represents a reply message which is obtained as a reply to a request. 
+*** If one to call a function in a nonblocking way, one can just call the function without any reactive block. Any error during the remote function call (or any remote service request) without reactive block will cause the entire function or reactor to exit.
+
+== Branching ==
+* :m: '''IF-THEN-ELSE''': <code> if (C) S1 </code>  <code>if (C) S1 else S2</code>
+
+== Loops ==
+* :m: '''WHILE''': <code> while (C) S</code>
+* :m: '''FOR''':  <code> for (I; C; S1)  S</code>
+
+== Jumps ==
+* :m: '''RETURN''': <code> return </code> <code> return V</code>
+* :m: '''CONTINUE''': <code>continue</code>
+* :m: '''BREAK''': <code>break</code>
+
+== Function Calls ==
+* :m: '''TASKCALL''': <code> [[dev]:]foo(arg0, arg1);</code>
+** This (blocking) function call suspends the execution until the function execution is finished in the server device.
+* :m: '''TASKCALL_ASYNC''': <code> dev:foo!(arg0, arg1);</code>
+** <code>foo</code> must be a remote function.
+** This (nonblocking) function call will not suspend the execution, regardless of the execution/success of the function or not. The next statement will be executed, if any.
+
+= Reactors =
+== Reactor Definitions ==
+* :m: '''REACTDEF''': <code> reactor R0 = @([[[dev]:]EV] e){ S1; S2; }</code>
+** Reactor definition is similar to function definition but the body of the reactor must be a reactive block. This reactor is evaluated only when an instance of EV is generated.
+** When the event is an external event, say <code>extdev:batterylow</code>, when the runtime is loaded, it will contact the device <code>extdev</code> and subscribe to its <code>batterylow</code> event. On any exception (e.g. device is not one, or device does not have (or no longer have) the given event, the reactor will be inactive -- '''until when'''?)
+** The sensitivity list of a reactor definition can contain either a '''constant''' or a '''variable''' event.
+
+= Modules =
+== Module Definitions ==
+* :m: '''MODULEDEF''': <code> module M0(P0, P1, ...) { ... }</code>
+** Modules allow to encapulate MV artifacts (properties, events) under a namespace provided by the module. 
+** Modules can be defined with a list of ports, where a '''port''', which can be ''used'' inside the module. A port is untyped (just like properties, events, etc.), and can be a property, event, or a function.
+
+
+= Misc =
+== Imported Function Declaration ==
+* :m: '''FUNDECL''': <code> import "C" function F(T1 A1, T2 A2 ...) {S} </code>
+** Depending on the language in which the imported function is defined, the signature may need to contain some functions.
+** FIX: We don't add this import facility as part of system library function OR a pragma. e.g. <code> $import_function("C", "int foo(int a, char *b);"); </code>
+
+= Semantics =
+== Failiure Semantics ==
+* A reactor or a function is a "unit of failure" -- i.e. when an "uncaught failure" happens, we stop the evaluation of the reactor OR the closest-enclosing function which contains the failure point.
+* Whenever we stop due to uncaught failure, we generate an special system event, say <code>:SYSERR</code>.

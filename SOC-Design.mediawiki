@@ -1,0 +1,141 @@
+= SOC Verification =
+* [[http://www.deepchip.com]]
+* SNUG: [[https://snug.search.synopsys.com/]]
+* Jason Andrews: ARM Coverification: [https://github.com/modrpc/memo/blob/master/Digital%20Systems/SOC-ARM-SOC-Coverification.pdf]
+[[https://github.com/modrpc/memo/blob/master/info/soc-verify.png]]
+
+== Verification Planning ==
+* vManager: [[https://www.cadence.com/content/dam/cadence-www/global/en_US/documents/tools/system-design-verification/integrated-circuit-verification-wp.pdf]]
+
+= Embedded Software Development =
+== Debugging CPU ==
+* [[JTAG | https://www.xjtag.com/about-jtag/jtag-a-technical-overview/]]-based
+** JTAG is about writing/reading registers in CPU.
+** What can we not do when we can write to registers and control CPU
+* Stub-based
+
+== Embedded Software Types ==
+* System (CPU) initialization code
+**  e.g. configure operating modes, caches, memory protection, MMU unit, interrupt controller configuration, timer setup, DRAM initialization
+* HAL (Hardware Abstraction Layer)
+** On top of system initialization code, provides common interface for  higher-level software to use hardware-specific functionality after the system is initialized
+* Hardware diagnostics suite
+* RTOS
+* RTOS device drivers
+* Applications
+
+
+= System Validation =
+== Computer Architecture Simulator ==
+* Wiki: [[https://en.wikipedia.org/wiki/Computer_architecture_simulator]]
+* aka: architectural simulator
+
+=== Full-system Simulator ===
+* architecture simulator which simulates an electronic system at such a level of detail that complete software stacks from real systems (i.e. OS, device drivers, user applications) can run on the simulator without any modification
+* includes:
+** processor cores
+** peripheral devices
+** memories
+** interconnection buses
+** network connections
+
+=== Instruction-set simulator ===
+* only simulates '''instruction set architecture''' usually faster but not cycle-accruate to a specific implementation of this architecture
+* wiki: [[https://en.wikipedia.org/wiki/Instruction_set_simulator]]
+* faster than cycle-accurate simulator
+** useful when  ''the processor core itself is not being verified''
+* <u>'''[[OVP (Open Virtual Platforms)|http://www.ovpworld.org]]'''</u>
+
+=== Cycle-accurate simulator ===
+* computer program that simulates a microarchitecture on a cycle-by-cycle basis.
+** c.f. instruction-set simulator 
+* use when time precisons are very important from legacy reasons.
+* ensures that all operations (incl. branch prediction, cache misses, fetches, pipeline stalls, thread context switching) are executed in proper virtual time
+
+== Virtual (System) Platform ==
+* Benefits
+** Allows to start SW development months before RTL/FPGA prototypes are available
+** Creates a first-working virtual prototype in days vs weeks
+
+
+=== VirtualBridge Adaptor ===
+* SW adaptor which enables user applications and OS drivers to establish a virtual protocol connection to PZ1.  ([[CDNS | https://www.cadence.com/content/cadence-www/global/en_US/home/tools/system-design-and-verification/acceleration-and-emulation/virtualbridge-adapters.html]])
+** emulates HW design along with SW applications via OS drivers
+** run SW application against emulated HW via OS drivers
+** perform SW OS driver verification
+* consists of
+** transactor that enables high-speed transactions between DUT (in PZ1) and host workstation
+*** user-app => OS driver => transactor ====> BFM => DUT
+** user-app running on any OS supported by VM (virtual machine)
+
+[[https://github.com/modrpc/memo/blob/master/info/soc-virtual-adaptor.png]]
+
+== Hybrid Systems ==
+* Benefits
+** 60X speedup of OS boot over in-circuit emulation for pre-silicon software validation; 10X speedup for post-boot software execution
+* integrates 
+** high-performance transaction-level model of the CPU subsystem running on the Virtual Platform (VSP) 
+** RTL for the rest of the SOC on PZ1
+
+[[https://github.com/modrpc/memo/blob/master/info/soc-hybrid.png]]
+
+= FPGA-Prototyping Platform =
+[[https://github.com/modrpc/memo/blob/master/info/soc-protium.png]]
+
+== Why FPGA-prototyping? ==
+=== High performance and accuracy ===
+
+
+
+= Virtual Prototyping =
+* [[ SNPS|https://www.synopsys.com/verification/virtual-prototyping.html]]
+* [[Embedded.com: Virtual Prototyping|https://www.embedded.com/collections/4401084/Virtual-prototyping]] 
+** '''ARM-based Android hardware-software design using virtual prototypes''' (mostly SNPS virtualizer)
+*** Pt.1: [[Why virtualize|https://www.embedded.com/design/prototyping-and-development/4399520/ARM-based-Android-hardware-software-design-using-virtual-prototypes---Part-1--Why-virtualize-]]
+*** Pt.2: [[Building a sensor subsystem|https://www.embedded.com/design/prototyping-and-development/4400771/Android-hardware-software-design-using-virtual-prototypes---Part-2--Building-a-sensor-subsystem]]
+*** Pt.3: [[Integrating Android's HAL|https://www.embedded.com/design/prototyping-and-development/4401419/Android-hardware-software-design-using-virtual-prototypes---Part-3--Integrating-Android-s-HAL]]
+
+= Android =
+* Architecture: [[https://source.android.com/devices/architecture/]]
+== Hardware Abstraction Layer (HAL) ==
+* [[https://source.android.com/devices/architecture/hal]]
+
+
+= SOC Development =
+== ARM-based SOC ==
+* '''[[ARM]]''': [https://en.wikipedia.org/wiki/ARM_architecture]
+* ARM Cotext-A53: [[https://en.wikipedia.org/wiki/ARM_Cortex-A53]]
+
+[[https://github.com/modrpc/memo/blob/master/info/arm-soc.svg]]
+[[https://github.com/modrpc/memo/blob/master/info/soc-example.png]]
+
+== AMBA ==
+
+[[https://github.com/modrpc/memo/blob/master/info/soc-amba-ex0.png]]
+
+== CoreLink ==
+[[https://github.com/modrpc/memo/blob/master/info/arm-corelink-400-system-ip.png]]
+* Alternative:
+[[https://github.com/modrpc/memo/blob/master/info/arm-corelink-400-system-ip-alt.png]]
+* Cadence Interconnect Validator
+[[https://github.com/modrpc/memo/blob/master/info/arm-interconnect-validator.png]]
+
+== MIPI ==
+* MIPI Alliance: [[https://www.mipi.org]]
+* MIPI Specifications: [[https://www.mipi.org/specifications]]
+* Cadence VIP
+[[https://github.com/modrpc/memo/blob/master/info/cadence-vip.png]]
+* Synopsys DesignWare MIPI
+[[https://github.com/modrpc/memo/blob/master/info/designware-mipi.jpg]]
+
+=== Camera and Imaging ===
+* CSI-2 (Cameria Serial Interface 2) [[https://www.mipi.org/specifications/csi-2]]
+
+=== Display and Touch ===
+* DSI-2 (Display Serial Interface 2) [[https://www.mipi.org/specifications/dsi-2]]
+
+=== Physical Layers ===
+* C-PHY (physical layer for cameras) [[https://www.mipi.org/specifications/c-phy]]
+* D-PHY (physical layer for displays) [[https://www.mipi.org/specifications/d-phy]]
+* M-PHY (physical layer for multimedia and chip-to-chip IPC) [[https://www.mipi.org/specifications/d-phy]]
+

@@ -1,0 +1,3 @@
+= Overview =
+* Wikipedia: [[http://en.wikipedia.org/wiki/Constrained_Application_Protocol]]
+* RFC 7252 CoAP: [[https://tools.ietf.org/html/rfc7252]]

@@ -1,0 +1,3 @@
+= MV Ideas =
+* PRIMS
+** Just like in digital world, can we make a small set of primitives whose composition can serve many distributed computing needs?

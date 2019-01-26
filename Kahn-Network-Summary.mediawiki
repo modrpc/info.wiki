@@ -1,0 +1,6 @@
+= Kahn Network: Overview =
+
+
+= Miscellaneous =
+* K. Winston. [http://web.mit.edu/keithw/Public/Winstein-6.827-Kahn-GPU.pdf Parallel execution of Kahn network on GPU].
+

@@ -1,0 +1,22 @@
+= Overview =
+* Wikipedia: [https://en.wikipedia.org/wiki/Orchestration_(computing)]
+* Youtube: [https://www.youtube.com/watch?v=tGlIgUeoGz8 Orchestration Tool Roundup - Kubernetes vs. Heat vs. Fleet vs. MaestroNG vs. TOSCA]
+* Groups:
+** '''Container Centric''': Kubernetes, Docker
+** '''Pure Play''': Cloudify/TOASCA, Terraform
+** '''Infrastructure Centric''': Heat
+
+= Orchestrating in Production =
+* Monitoring and LOG collection
+* Manual/Auto healing
+* Manual/Auto scaling
+* Maintenance:
+** Backup and restore
+** Continuous deployment
+** Infrastructure upgrades and patches
+
+= Common Requirements =
+* Dependency management
+* Reproducible
+* Cloneable
+* Recoverable

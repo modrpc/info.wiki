@@ -1,0 +1,3 @@
+= Overview =
+* Bloter article: [http://www.bloter.net/archives/270659]
+* SAP blog: [https://blogs.sap.com/2017/01/10/sap-leonardo-empowering-live-business-by-connecting-things-with-people-and-processes/]

@@ -1,0 +1,13 @@
+= Overview =
+* '''LSF''': Load Sharing Facility
+* LSF Suite:
+** '''LSF Batch''': batch job processing system 
+** '''LSF JobScheduler''': distributed production job scheduler
+** '''LSF MultiCluster''':
+** '''LSF Analyzer''':
+** '''LSF Parallel''':
+** '''LSF Make''':
+** '''LSF Base''': base infrastructure which includes network servers (IM, RES) and LSF API and load sharing tools
+
+= Basic Guide =
+* [http://www.vub.ac.be/BFUCC/LSF/]

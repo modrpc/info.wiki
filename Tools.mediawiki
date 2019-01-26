@@ -1,0 +1,268 @@
+= Coding Skills =
+== C/C++ ==
+* Eric Raymond: [[The lost art of C structure packing|http://www.catb.org/esr/structure-packing]]
+
+= Development Tools =
+== Autotools ==
+=== Autoconf ===
+* Used to generate a configuration script for a project
+
+=== Automake ===
+* Used to simplifiy the process of creating consistent and functional makefiles
+
+=== Libtool ===
+* Provides an abstraction for the portable creation of shared libaries
+* Documentation: [https://www.gnu.org/software/libtool/manual/libtool.html]
+
+== Git ==
+* [[http://eagain.net/articles/git-for-computer-scientists/]]
+* '''[[https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud|bit bucket intro ]]: great'''
+** '''[[GIT SUMMARY]]'''
+* how to reduce large .git: 
+```
+git gc --aggressive --prune
+git repack -a -d --depth=250 --window=250  # takes longer
+```
+* how to remove all history
+```
+Deleting the .git folder may cause problems in your git repository. 
+If you want to delete all your commit history but keep the code in 
+its current state, it is very safe to do it as in the following:
+
+Checkout
+
+git checkout --orphan latest_branch
+Add all the files
+
+git add -A
+Commit the changes
+
+git commit -am "commit message"
+Delete the branch
+
+git branch -D master
+Rename the current branch to master
+
+git branch -m master
+Finally, force update your repository
+
+git push -f origin master
+PS: this will not keep your old commit history around
+```
+
+== GDB ==
+* set $tmp = <somevalueorexpr>
+* How GDB works: [[https://blog.0x972.info/?d=2014/11/13/10/40/50-how-does-a-debugger-work]]
+* Linux '''ptrace''' API: allows other (debugger) process to access another process e.g.
+** read/write debugged process's memory: PTRACE_PEEKTEXT, PTRACE_POKE, ...
+** read/write debugged process's CPU registers
+** notified of system events
+** control debugged process's execution: PTRACE_SIGNLESTEP, PTRACE_INTERRUPT, PTRACE_CONT, etc.
+** alter its signal handling: PTRACE_SET_SIGINFO, etc.
+
+= Performance Tools =
+== SysStat Toolset ==
+* do <code>apt-get install sysstat</code>
+* '''vmstat''':
+* '''iostat''':
+* '''mpstat''':
+
+
+
+= Linux =
+== Shell scripting ==
+=== Periodical commands ===
+```bash
+  for i in {1..10}; do echo -n "This is a test in loop $i "; date ; sleep 5; done
+```
+
+== /proc file system ==
+* <code>/proc/pid</code>
+
+== Shared library debugging ==
+* export LD_DEBUG=files
+* export LD_DEBUG=bindings
+* export LD_DEBUG=libs
+
+== Terminals ==
+* Termios: [https://blog.nelhage.com/2009/12/a-brief-introduction-to-termios/]
+* TLPI: Chapter 62. Terminals
+
+== Services ==
+* systemctl
+```
+  $ sudo systemctl list-units -t service |grep emby
+  $ sudo service emby-server stop
+```
+* MongoDB example
+```
+cd /lib/systemd/system/
+vim mongod.service
+# contents
+[Unit]
+Description=High-performance, schema-free document-oriented database
+After=network.target
+Documentation=https://docs.mongodb.org/manual
+
+[Service]
+User=mongodb
+Group=mongodb
+ExecStart=/usr/bin/mongod --quiet --config /etc/mongod.conf
+
+[Install]
+WantedBy=multi-user.target
+```
+
+= Network =
+== DNS ==
+* dig -p 5353 @224.0.0.251 _ssh._tcp.local ptr
+
+== NMCLI ==
+* '''[[nmcli | https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/Networking_Guide/sec-Installing_NetworkManager.html#sec-Interacting_with_NetworkManager]]'''
+** nmcli device wifi list
+* UDP multicast checking
+** For each receiver (i.e. server) do <code>netstat -gn</code>
+** if it doesn't show the multicast address that you subscribed, it means that the server failed to joined the group.
+** if failed to join, it's either server or kernel setting
+
+== TCPDUMP ==
+* tcpdump dumps traffic on network
+
+== Network performance analysis ==
+* '''iperf''': [https://iperf.fr]
+** UDP packet loss in RPI 2: [https://github.com/raspberrypi/linux/issues/707]
+** UDP packet test:
+*** Server: iperf -s -u -i 1
+*** Ciient: iperf -c <servername>  -r -u -b 10M   (10Mbps testing; try 20 ~ 100 Mbps)
+** Multicast testing
+*** Servers: run several servers with the bind option (-B, --bind) set to the multicast group address:
+**** iperf -s -u B 224.0.0.251 -i 1 (multiple servers)
+*** Client: iperf -c 224.0.67.67 -u --ttl 5 -t 5 
+
+== modrpc.io ==
+* Cloudflare.com (cjeongkr:aintel): Free DNS provider
+
+= Database =
+== MySQL ==
+* [[Install MySQL on Ubuntu 18.04|https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04]]
+* SHELL:  mysql -p -u root
+** passwd: a-pass
+
+= Security =
+== ssh login without password ==
+```bash
+  ssh-keygen -t rsa
+  ssh b@B mkdir -p .ssh
+  cat .ssh/id_rsa.pub | ssh b@B 'cat >> .ssh/authorized_keys'
+  ssh b@B
+```
+
+= Media Servers =
+== Linux portable hard drive setup for Plex ==
+```bash
+  sudo blkid
+    #/dev/sda2: UUID="c0fba059-c2f3-43c4-9aca-cf1e03ec594d" TYPE="ext4"
+    #/dev/sda3: UUID="022113f6-b76c-4970-a3b8-db465c33ae5d" TYPE="swap"
+    #/dev/sdb1: LABEL="Seagate Expansion Drive" UUID="4AD86C68D86C53EB" TYPE="ntfs"
+  sudo vi /etc/fstab
+    #UUID=4AD86C68D86C53EB /media/external ntfs-3g defaults,uid=1000,gid=1000,umask=0022,fmask=0133 0 0
+```
+
+= Ubuntu =
+== Hangul ==
+```
+  $ sudo apt-get install language-pack-ko
+  $ sudo apt-get install korean*
+  $ sudo apt-get install fonts-arphic-ukai fonts-arphic-uming fonts-ipafont-mincho fonts-ipafont-gothic fonts-unfonts-core
+  $ sudo apt-get install fonts-nanum-coding
+  $ fc-cache -r 
+```
+
+= Latex =
+== Hangul ==
+* sudo apt-get install xzdec
+* see doc/memo/finance-basics file for example
+* file must be in '''UTF-8 Unicode text''' format (not ISO-8859 text; do "file <file>" to check)
+  * changing from ISO-8859-1 to UTF-8
+```
+  iconv -f ISO-8859-1 -t UTF-8//TRANSLIT input.file -o out.file
+```
+
+== Minion Font ==
+* getting otf fonts
+```
+sudo apt-get install lcdf-typetools
+```
+* Install acrobat reader so that you can get minion font Fonts are installed with Adobe Acrobat Reader, for example: otfinfo -v /opt/acrobat/Resource/Font/MinionPro-Regular.otf This should result in Version 2.015;PS 002.000;Core 1.0.38;makeotf.lib1.7.9032.
+```sh
+    sudo add-apt-repository "deb http://archive.canonical.com/ precise partner"
+    sudo apt-get update
+    sudo apt install adobereader-enu
+```
+* MinionPro installation
+```sh
+  wget ftp://dante.ctan.org/tex-archive/fonts/minionpro/scripts.zip 
+  wget ftp://dante.ctan.org/tex-archive/fonts/minionpro/enc-2.000.zip 
+  wget ftp://dante.ctan.org/tex-archive/fonts/minionpro/metrics-base.zip
+  unzip scripts.zip
+  cp /opt/acrobat/Resource/Font/MinionPro* otf
+  ./convert.sh
+  sudo mkdir -p `kpsexpand '$TEXMFLOCAL'`/fonts/type1/adobe/MinionPro
+  sudo cp pfb/*.pfb `kpsexpand '$TEXMFLOCAL'`/fonts/type1/adobe/MinionPro
+  sudo unzip -d `kpsexpand '$TEXMFLOCAL'` metrics-base.zip
+  sudo unzip -d `kpsexpand '$TEXMFLOCAL'` enc-2.000.zip
+  sudo texhash
+  sudo updmap-sys --enable Map MinionPro.map
+  `
+```  
+* MnSymbol installation
+```sh
+  wget ftp://tug.ctan.org/pub/tex-archive/fonts/mnsymbol.zip
+  unzip mnsymbol.zip
+  cd mnsymbol/tex
+  latex MnSymbol.ins
+  sudo mkdir -p `kpsexpand '$TEXMFLOCAL'`/tex/latex/MnSymbol
+  sudo cp MnSymbol.sty `kpsexpand '$TEXMFLOCAL'`/tex/latex/MnSymbol
+  cd ..
+  sudo mkdir -p `kpsexpand '$TEXMFLOCAL'`/fonts/source/public/MnSymbol
+  sudo cp -R source/* `kpsexpand '$TEXMFLOCAL'`/fonts/source/public/MnSymbol
+  sudo mkdir -p `kpsexpand '$TEXMFLOCAL'`/doc/latex/MnSymbol
+  sudo cp MnSymbol.ps MnSymbol.pdf README `kpsexpand '$TEXMFLOCAL'`/doc/latex/MnSymbol
+  sudo mkdir -p `kpsexpand '$TEXMFLOCAL'`/fonts/map/dvips/MnSymbol
+  sudo cp enc/MnSymbol.map `kpsexpand '$TEXMFLOCAL'`/fonts/map/dvips/MnSymbol
+  sudo mkdir -p `kpsexpand '$TEXMFLOCAL'`/fonts/enc/dvips/MnSymbol
+  sudo cp enc/*.enc `kpsexpand '$TEXMFLOCAL'`/fonts/enc/dvips/MnSymbol
+  sudo mkdir -p `kpsexpand '$TEXMFLOCAL'`/fonts/type1/public/MnSymbol
+  sudo cp pfb/*.pfb `kpsexpand '$TEXMFLOCAL'`/fonts/type1/public/MnSymbol
+  sudo mkdir -p `kpsexpand '$TEXMFLOCAL'`/fonts/tfm/public/MnSymbol
+  sudo cp tfm/* `kpsexpand '$TEXMFLOCAL'`/fonts/tfm/public/MnSymbol
+  sudo texhash
+  sudo updmap-sys --enable MixedMap MnSymbol.map
+```
+* Myriad installation
+```sh
+  cp /opt/acrobat/Resource/Font/MyriadPro-* otf/
+  ./convert.sh
+  wget faq.ktug.or.kr/wiki/uploads/MyriadProAR7.pdf faq.ktug.or.kr/wiki/uploads/MyriadProAR7.zip
+  mkdir myriad
+  cd myriad
+  unzip ../MyriadProAR7.zip
+  mv fonts/tfm/Adobe fonts/tfm/adobe
+  mv fonts/type1/Adobe fonts/type1/adobe
+  mkdir fonts/enc
+  mv dvips fonts/enc/
+  mkdir -p fonts/map/dvips/Myriad
+  mv fonts/enc/dvips/MyriadPro/MyriadPro.map fonts/map/dvips/Myriad/
+  cp ../pfb/MyriadPro-* fonts/type1/adobe/MyriadPro
+  sudo cp -R * `kpsexpand '$TEXMFLOCAL'`
+  sudo texhash
+  sudo updmap-sys --enable Map MyriadPro.map
+```
+* To use
+```tex
+    \usepackage[T1]{fontenc}
+    \usepackage{textcomp}
+    % Minion and Myriad fonts
+    \usepackage[minionint,mathlf]{MinionPro}
+    \renewcommand{\sfdefault}{Myriad-LF}
+```

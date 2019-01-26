@@ -1,0 +1,214 @@
+= Verilog Coding =
+
+== Shift Registers ==
+```verilog
+//
+// 8-bit Shift-Left Register with Positive-Edge Clock,
+// Serial In, and Serial Out
+//
+module v_shift_registers_1 (C, SI, SO);
+  input C,SI;
+  output SO;
+  reg [7:0] tmp;
+
+  always @(posedge C) begin
+    tmp = {tmp[6:0], SI};
+  end
+  assign SO = tmp[7];
+endmodule
+```
+
+== Priority Encoders ==
+```verilog
+//
+// 3-Bit 1-of-9 Priority Encoder
+//
+(* priority_extract="force" *)
+module v_priority_encoder_1 (sel, code);
+  input [7:0] sel;
+  output [2:0] code;
+  reg [2:0] code;
+  always @(sel) begin
+    if (sel[0]) code = 3'b000;
+    else if (sel[1]) code = 3'b001;
+    else if (sel[2]) code = 3'b010;
+    else if (sel[3]) code = 3'b011;
+    else if (sel[4]) code = 3'b100;
+    else if (sel[5]) code = 3'b101;
+    else if (sel[6]) code = 3'b110;
+    else if (sel[7]) code = 3'b111;
+    else code = 3'bxxx;
+  end
+endmodule
+```
+
+== Logical Shifters ==
+```verilog
+module v_logical_shifters_1 (DI, SEL, SO);
+  input [7:0] DI;
+  input [1:0] SEL;
+  output [7:0] SO;
+  reg [7:0] SO;
+  always @(DI or SEL) begin
+    case (SEL)
+    2'b00 : SO = DI;
+    2'b01 : SO = DI << 1;
+    2'b10 : SO = DI << 2;
+    default : SO = DI << 3;
+    endcase
+  end
+endmodule
+```
+
+= NCSIM =
+== Processes ==
+* astlib/sss.h defines '''pstate''', per-process state
+** keeps machine state for context switch and scheduling purposes
+```
+struct pstatea_a {
+  if_tag_t psa_flags;
+  pstatea_t *psa_next;
+  struct pstate_s {
+    ast_t *ps_ast;
+    pib_t *ps_pib;
+    instruction_t *ps_pc;
+    pstate_t *ps_next
+    swb_data_t *ps_swb;
+    swb_data_t *ps_slb;
+    wm_t *ps_wait;  /* things this process is waiting for */ 
+    long *ps_mc;    /* wait setup magic cookie */
+  } psa_a[IF_UNCONSTRAINED];
+};
+```
+
+= NCSIM DPI =
+== IMPORT DPI CALL ==
+Generate code should look like this:
+```
+  rts_dpi_savecontext(pstate);
+  dpi_scope_push();
+  dis_val = foo(args);
+  dpi_scope_pop(dis_val);
+  rts_dpi_restorecontext(pstate);
+```
+=== rts_dpi_savecontext ===
+* rts_dpi_context_t *ctx = '''rts_alloc_dpictx()'''
+* ctx->{fields} = MT_VAR(rts_gd_start)->fields
+** save the (rts_gd_start)->fields so that we can start new thread of execution
+* ctx->base_pib = rts_dpi_base_pib
+* '''rts_dpi_save_curr_context(ctx, 0);'''
+** curr_dpi_stack->stack_level = stack_level
+** ctx->dpi_local_stack = (long *) curr_dpi_stack
+** curr_dpi_stack = dpi_allocate_stack()
+** dpi_scope_st = curr_dpi_stack->stack_arr
+** stack_level = curr_dpi_stack->stack_level
+** stack_size = curr_dpi_stack->stack_size
+* ctx->key = pstate
+* '''rts_dpi_savestack(ctx)'''
+* '''insert_ctx(pstate, ctx)'''
+* clean up MT_VAR(rts_gd_start)->fields for new thread of execution
+* MT_VAR(rts_gd_start)->gd_dpi_context &= 0xff00ff00
+
+=== dpi_scope_push(vst_t *vp, pib_t *pib, int flag) ===
+Called before "context" import DPI tkas/functions is called.
+* if (stack_level == 0) rts_dpi_base_pib = pib;
+* stack_level++;
+* dpi_scope_st[stack_level].callxst = (xst_t *) vp;
+* dpi_scope_st[stack_level].callpib = pib;
+* dpi_scope_st[stack_level].retaddr = (long *) 0x1;
+* dpi_scope_st[stack_level].context = MT_VAR(rts_gd_start)->gd_dpi_context
+* dpi_scope_st[stacK_level].imp_task = (vst_t *) <find_vst_for_dpi_task>
+
+=== dpi_scope_pop(int disabled_val) ===
+* stack_level--;
+* if (stack_level > 0) MT_VAR(rts_gd_start)->gd_dpi_context = dpi_scope_stp[stack_level].context;
+* if (stack_level == 0) MT_VAR(rts_gd_start)->gd_dpi_retaddr = (long *) 0;
+* vst = dpi_scope_st[stack_level].imp_task
+* pstate-t *psp = SSS_CL2PSTATE(MT_VAR(rts_gd_start)->gd_cl);
+* actual_disabled_val = psp->ps_slb & 0x3 ...
+* check if disabled_val is consistent with actual_disable_val
+* dpi_scope_st[stack_level].implict_scope =NULL;
+* dpi_scope_st[stack_level].explict_scope =NULL;
+* dpi_scope_st[stack_level].imp_task = NULL;
+* '''ssl_check_stop_sim()'''
+** called to take care of vpi_control routine called from an import function/task
+
+=== rts_dpi_restorecontext ===
+
+== SV TASK/FUNC CALL ==
+=== sv_dpi_funccall ===
+=== sv_dpi_xvm_method_funccall ===
+
+
+= Interfaces =
+= HMPT =
+
+== fork_thread_raw ==
+* Wrapper for new_thread_raw: 1) create cThData for the thread, pass the cThData to new_thread_raw as arg
+```c
+fork_thread_raw(void (*fp)(void *), void *context) {
+  int err;
+  cThData *th = 0;
+  cThData *data = GetData();
+
+  assert(data->locked);
+
+  IncActive();
+
+  if (idleQRaw.cnt == 0) {
+    th = (cThData *) calloc(1, sizeof(cThData));
+    th->fp = fp;
+    th->context = context;
+    th->ev    = new pthread_cond_t;
+    th->scope = data->scope;
+    th->dpi = 1;
+
+    pthread_cond_init(th->ev, NULL);
+
+    pthread_create(&(th->pid), NULL, &new_thread_raw, th);
+  }
+  else {
+    th = rmQ(&idleQRaw);
+    th->fp = fp;
+    th->context = context;
+    th->scope = data->scope;
+    Signal(th->ev);
+  }
+
+  return th;
+}
+```
+
+== new_thread_raw ==
+```c
+static void* new_thread_raw(void *p){
+  cThData *data   = (cThData *) p;
+  pthread_setspecific(rthKey, p);
+
+  SyncOn(data);
+
+  data->id = GetDataId();
+
+  if(PROCESS_EXIT) return 0;
+
+  {
+    hmpi_gfifo_set_sched_ctx();
+    data->fp(data->context);
+    assert(data->slev == 1);
+    DecActive();
+  }
+
+  while(1){
+    addQ(&idleQRaw, data);
+    WaitRaw(data->ev);
+
+    if(PROCESS_EXIT) return 0;
+    data->id = GetDataId();
+    {
+      data->fp(data->context);
+      assert(data->slev == 1);
+      DecActive();
+    }
+  }
+}
+```

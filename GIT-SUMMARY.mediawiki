@@ -1,0 +1,5 @@
+= Basics =
+== Create a Git repository ==
+== Copy your Git repository and add files ==
+== Pull changes from your Git repository on Cloud ==
+== Use a Git branch to merge a file ==

@@ -1,0 +1,175 @@
+= Overview =
+* '''Golang website''': [https://golang.org]
+* '''Github''': [https://github.com/golang]
+* '''Go Language Spec''': [https://golang.org/ref/spec]
+* '''Effective Go''': [https://golang.org/doc/effective_go.html#package-names]
+* '''Golang wiki''': [https://github.com/golang/go/wiki]
+* ```Go proverbs''': [https://go-proverbs.github.io]
+== Conferences, Sites ==
+* '''GopherCon''': [https://gophercon.com/]
+* '''Gotham''': [http://gothamgo.com]
+* '''GopherAcademy''': [https://blog.gopheracademy.com] -- contains GopherCon/Advent conferences info
+* '''[https://golanglibs.com/ Golanglibs.com]
+== People ==
+* Rob Pike: [http://herpolhode.com/rob]
+** [http://commandcenter.blogspot.de/2012/06/less-is-exponentially-more.html Rob on WHYs of design decisions]
+** NewSqueak: precursor to Go [https://swtch.com/~rsc/thread/newsqueak.pdf]
+** NewSqueak talk: [https://www.youtube.com/watch?v=hB05UFqOtFA&list=WL&index=43]
+** Lectures on Concurrency: [http://herpolhode.com/rob/lec1.pdf #1] [http://herpolhode.com/rob/lec3.pdf #3] [http://herpolhode.com/rob/lec5.pdf #5]
+* Russ Cox: [https://swtch.com/~rsc/]
+* Dave Cheney: [http://dave.cheney.net/about]
+** [http://dave.cheney.net/2014/06/07/five-things-that-make-go-fast Five things that make Go fast]
+* Golang criticisms:
+** '''[http://dtrace.org/blogs/wesolows/2014/12/29/golang-is-trash/ Golang is trash]'''
+* [[http://devs.cloudimmunity.com/gotchas-and-common-mistakes-in-go-golang/ 50 shades of Go -- gotchas and common mistakes]]
+
+== Go and Distributed Computing ==
+* Go for Distributed Systems: [https://talks.golang.org/2013/distsys.slide#20]
+* https://github.com/mvcode/tunny
+* '''Google App Engine w/ Go''': [https://blog.golang.org/appengine-dec2013]
+* '''Go Network Programming''': [https://www.gitbook.com/book/jannewmarch/network-programming-with-go-golang-/details]
+
+== Go Memory Model ==
+* [https://golang.org/ref/mem Memory Model]
+* [https://deferpanic.com/blog/understanding-golang-memory-usage/ Understanding Go Memory Usage]
+
+= Go Compiler Implementation =
+== Go front-end ==
+=== Packages ===
+* '''go/token''': defines lexical tokens of Go
+* '''go/scanner''': tokenizes an input stream and records file position info
+* '''go/ast''': defines AST datatypes
+* '''go/parser''': recursive-descent parser which constructs AST
+* '''go/constant''': representations and arithmetic operations for the values of compile-time constant expressions
+* '''go/types''': type checking
+
+=== Lexical Scanning ===
+* Lexical Scanning in Go Talk: [https://talks.golang.org/2011/lex.slide#1]
+
+=== Type checking ===
+* Nice intro: [https://github.com/golang/example/tree/master/gotypes] [[gotypes-local]]
+* Go type checker does three things:
+** '''identifier resolution''': for every name in the program, determines which declration the name refers to 
+*** i.e. ast.Ident -> var/type/func/const/etc. (compiler object)
+** '''type deduction''': for every expression in the program, determines what type that expression has
+** '''constant evaluation''': for every constant epxression in the program, determines the value of constant
+* go/types.Info
+** Info.Types map[ast.Expr]TypeAndValue:
+*** expr -> types OR constexpr -> values
+
+** Info.Defs map[*ast.Ident]Object
+
+
+== Go compiler building ==
+* Bootstraping: [http://golang.org/s/go15bootstrap go15bootstrap] [http://golang.org/s/go13compiler go13compiler] [http://golang.org/s/go13linker go13linker] 
+* [[Go building steps]]
+
+
+== Go data structures & interfaces ==
+* Russ Cox' impl note on Go data structs: [http://research.swtch.com/godata] -- difference between <code>make([]int, 0)</code> and <code>new([]int)</code>
+* Russ Cox' impl note on Go interfaces: [http://research.swtch.com/interfaces]
+* Go Blog: Arrays, slices (and strings): The mechanics of 'append'  [https://blog.golang.org/slices]
+* Go Blog: Strings, bytes, runes and characters in Go [https://blog.golang.org/strings]
+
+
+== Goroutines ==
+* [https://golang.org/doc/effective_go.html#goroutines EffectiveGo: Goroutines]
+* [http://stackoverflow.com/questions/18058164/is-golang-goroutine-a-coroutine Goroutine vs coroutine]
+* [https://divan.github.io/posts/go_concurrency_visualize/ Visualizing concurrency in Go]
+
+== Go channels/select ==
+* IPC mechanism based on CSP channels
+* Processes communicate/synchronize through channels (not directly writing to them)
+** this allows to encapsulate all sync/comm inside channel implementation?
+* Behavior is similar to SV mailbox only with blocking try/put 
+* Channel impl: [[http://dmitryvorobev.blogspot.com/2016/08/golang-channels-implementation.html]]
+* See '''plan9 source for C implementation of channel.''': /home/cjeong/work/tools/sys-plan9/sys/src/libthread
+
+== Go runtime ==
+* [https://golang.org/doc/asm Go assembly]
+* [https://golang.org/s/go12symtab '''Go runtime symbols''']
+* [https://docs.google.com/document/d/1wAaf1rYoM4S4gtnPh0zOlGzWtrZFQ5suE8qr2sD8uWQ/pub Contiguous stacks]
+** [https://blog.cloudflare.com/how-stacks-are-handled-in-go/ How stacks are handled in go]
+* C stacks
+** GCC spilt stacks: [https://gcc.gnu.org/wiki/SplitStacks]
+** Stack frames and FP: [http://www.backerstreet.com/red/stack_frames.htm]
+** Stack-based buffer overflow: [http://www.tenouk.com/Bufferoverflowc/Bufferoverflow4.html]
+* <u>'''[[Go runtime walkthrough]]'''</u>
+
+== Go scheduler ==
+* [https://golang.org/s/go11sched '''Scalable go scheduler doc''']
+** Morsing's blog (easier to understand): [https://morsmachine.dk/go-scheduler]
+** [https://golang.org/src/runtime/proc.go runtime/proc.go: current scheduler impl]
+** [https://docs.google.com/document/d/1TTj4T2JO42uD5ID9e89oa0sLKhJYD0Y_kqxDv3I3XMw/edit# work stealing scheduler]
+* [https://code.google.com/p/go/source/browse/src/pkg/runtime/proc.c?r=01acf1dbe91f673f6308248b8f45ec0564b1d751 original scheduler impl]
+* [http://www.cs.columbia.edu/~aho/cs6998/reports/12-12-11_DeshpandeSponslerWeiss_GO.pdf Analysis of go scheduler]
+* Slides:
+** [http://www.slideshare.net/matthewrdale/demystifying-the-go-scheduler?from_action=save Demystifying Go scheduler]
+** [http://www.slideshare.net/BinWang10/go-scheduler Go scheduler]: covers C runtime  
+
+== Go netpoller ==
+* Morsing's blog: [https://morsmachine.dk/netpoller]
+
+
+= Go Library =
+== Go RPC ==
+* [https://golang.org/pkg/net/rpc/ Go RPC]
+* [[Go RPC Example]]
+* [http://skife.org/go/2013/02/08/rpc_with_ssh_and_domain_sockets.html Go RPC Over SSH and Domain Sockets]
+
+== Go CGO ==
+* Golang: [https://golang.org/cmd/cgo/]
+* [https://golang.org/src/runtime/cgocall.go cgocall.go: Go-to-C call impl]
+
+== Go Syscall ==
+
+= Go Concurrency Patterns =
+== Timeout ==
+== Pipelines (Fanin/Fanout) ==
+* [https://blog.golang.org/pipelines Pipelines and Cancellation]
+== Starting/Killing/Stopping/Resuming Goroutines ==
+* [http://stackoverflow.com/questions/6807590/how-to-stop-a-goroutine StackOverflow: How to Stop a Goroutine]
+* Curious channels: [http://dave.cheney.net/2013/04/30/curious-channels]
+* [http://golang-examples.tumblr.com/post/64474189870/stop-goroutine-by-closing-a-quit-channel Stopping goroutine by closing a channel]
+* [http://www.hydrogen18.com/blog/stopping-it-all-in-go.html another stopper]
+* '''Can we create some Erlang-link type of cascaded cancellation scheme?'''
+* [http://stackoverflow.com/questions/16101409/is-there-some-elegant-way-to-pause-resume-any-other-goroutine-in-golang Stop/resume goroutines]
+
+* '''[https://github.com/mvcode/tunny Tunny]''': Go library for spawning and managing a goroutine pool
+
+= Go Programming =
+== Go Profiling and Optimization ==
+* [http://blog.golang.org/profiling-go-programs Profiling Go Programs]
+* [https://signalfx.com/a-pattern-for-optimizing-go-2/ Pattern for optimizing Go]
+* [https://software.intel.com/en-us/blogs/2014/05/10/debugging-performance-issues-in-go-programs Debugging performance issues in Go]
+* [https://github.com/golang/tools/blob/master/cmd/stringer/stringer.go Go Stringer -- AST walk]
+
+== Debugging ==
+* [https://blog.codeship.com/using-gdb-debugger-with-go/ Using GDB with Go]
+** <code>go build -gcflags "-N -l" -o gdb_sandbox main.go </code>
+** <code>gdb gdb_sandbox</code>
+
+== First-Class Functions ==
+* [http://jordanorelli.com/post/42369331748/function-types-in-go-golang Function types]
+
+== Iterators ==
+* [https://github.com/GoogleCloudPlatform/google-cloud-go/wiki/Iterator-Guidelines]
+* [https://godoc.org/google.golang.org/api/iterator]
+
+== Go generate ==
+* [https://blog.gopheracademy.com/advent-2015/reducing-boilerplate-with-go-generate/ Reduce boilerplate with Go generate]
+
+== Go and JSON ==
+* [https://blog.golang.org/json-and-go JSON and Go]
+* [https://golang.org/pkg/encoding/json Package json]
+
+= Reference Systems =
+* [http://whispering-gophers.appspot.com/talk.slide Whispering Gosphers]: Go-based p2p networking 
+* [http://parse.com/ Parse.com]: Go-based web-app backend service
+** [http://blog.parse.com/learn/how-we-moved-our-api-from-ruby-to-go-and-saved-our-sanity/ Why from Ruby to Go]
+** [https://github.com/gophercon/2015-talks/blob/master/Abhishek%20Kona%20Rewriting%20Parse%20in%20GO/myslides.pdf Gopher talk]
+
+== Go Programming Tips ==
+* [https://github.com/golang/go/wiki/SliceTricks SliceTricks - Slices than linked lists]
+* Lexer: [https://talks.golang.org/2011/lex.slide]
+** token emitter/consumer -- python-like coroutine
