@@ -13,6 +13,12 @@
 * tutorials
 ** asyncio for the working programmers: [[https://hackernoon.com/asyncio-for-the-working-python-developer-5c468e6e2e8e]]
 
+=== 3.7 asyncio basics ===
+* three ways to run a couroutine
+** asyncio.run(coro())
+** await coro()
+** task1 = asyncio.create_task(coro());  await task1
+
 == gevent ==
 * tutorials
 ** gevent for the workking programmers: [[http://sdiehl.github.io/gevent-tutorial/]]
