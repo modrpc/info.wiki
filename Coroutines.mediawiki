@@ -19,6 +19,11 @@
 ** await coro()
 ** task1 = asyncio.create_task(coro());  await task1
 
+* three '''awaitable''' objects: can be used in an await expression
+** coroutine
+** asyncio.Task
+** asyncio.Future
+
 == gevent ==
 * tutorials
 ** gevent for the workking programmers: [[http://sdiehl.github.io/gevent-tutorial/]]
