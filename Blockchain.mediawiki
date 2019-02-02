@@ -2,6 +2,7 @@
 * wiki: [[https://en.wikipedia.org/wiki/Blockchain]]
 * [[What is a blockchain|https://www.oreilly.com/ideas/what-is-a-blockchain?utm_medium=email&utm_source=topic+optin&utm_campaign=awareness&utm_content=20180519_prog_nl&mkt_tok=eyJpIjoiTkdJd1lXTXpZelU1WVdVeiIsInQiOiI5RzRpZjJZelVva0VHM3NUU2ljWXYrOEw4V3l1M0xpUHMrNUxxK2hLRE0ybnJYaVR1Y2hUR1BlXC9OblNcL0h5dVRmbTJ3V2RCdXc5K0Q4UEdvWXVBS0hKdHlDY0N1b3N6eXJoOUlRTDVUU0h6VTRleTJuc3dEVGR3emtUbTJEK09KIn0%3D]]
 ** blockchain provides <u>an immutable store of facts</u>
+* '''<u>[[Herlihy: Blockchains and Cryptocurrencies|http://cs.brown.edu/courses/csci2952-a/]]</u>'''
 
 = Bitcoin =
 == Overview ==
