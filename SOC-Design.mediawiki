@@ -1,8 +1,8 @@
 = SOC Verification =
 * [[http://www.deepchip.com]]
 * SNUG: [[https://snug.search.synopsys.com/]]
-* Jason Andrews: ARM Coverification: [https://github.com/modrpc/memo/blob/master/Digital%20Systems/SOC-ARM-SOC-Coverification.pdf]
-[[https://github.com/modrpc/memo/blob/master/info/soc-verify.png]]
+* Jason Andrews: ARM Coverification: [https://github.com/modrpc/info/blob/master/docsDigital%20Systems/SOC-ARM-SOC-Coverification.pdf]
+[[https://github.com/modrpc/info/blob/master/pics/soc-verify.png]]
 
 == Verification Planning ==
 * vManager: [[https://www.cadence.com/content/dam/cadence-www/global/en_US/documents/tools/system-design-verification/integrated-circuit-verification-wp.pdf]]
@@ -68,7 +68,7 @@
 *** user-app => OS driver => transactor ====> BFM => DUT
 ** user-app running on any OS supported by VM (virtual machine)
 
-[[https://github.com/modrpc/memo/blob/master/info/soc-virtual-adaptor.png]]
+[[https://github.com/modrpc/info/blob/master/pics/soc-virtual-adaptor.png]]
 
 == Hybrid Systems ==
 * Benefits
@@ -77,10 +77,10 @@
 ** high-performance transaction-level model of the CPU subsystem running on the Virtual Platform (VSP) 
 ** RTL for the rest of the SOC on PZ1
 
-[[https://github.com/modrpc/memo/blob/master/info/soc-hybrid.png]]
+[[https://github.com/modrpc/info/blob/master/pics/soc-hybrid.png]]
 
 = FPGA-Prototyping Platform =
-[[https://github.com/modrpc/memo/blob/master/info/soc-protium.png]]
+[[https://github.com/modrpc/info/blob/master/pics/soc-protium.png]]
 
 == Why FPGA-prototyping? ==
 === High performance and accuracy ===
@@ -106,27 +106,27 @@
 * '''[[ARM]]''': [https://en.wikipedia.org/wiki/ARM_architecture]
 * ARM Cotext-A53: [[https://en.wikipedia.org/wiki/ARM_Cortex-A53]]
 
-[[https://github.com/modrpc/memo/blob/master/info/arm-soc.svg]]
-[[https://github.com/modrpc/memo/blob/master/info/soc-example.png]]
+[[https://github.com/modrpc/info/blob/master/pics/arm-soc.svg]]
+[[https://github.com/modrpc/info/blob/master/pics/soc-example.png]]
 
 == AMBA ==
 
-[[https://github.com/modrpc/memo/blob/master/info/soc-amba-ex0.png]]
+[[https://github.com/modrpc/info/blob/master/pics/soc-amba-ex0.png]]
 
 == CoreLink ==
-[[https://github.com/modrpc/memo/blob/master/info/arm-corelink-400-system-ip.png]]
+[[https://github.com/modrpc/info/blob/master/pics/arm-corelink-400-system-ip.png]]
 * Alternative:
-[[https://github.com/modrpc/memo/blob/master/info/arm-corelink-400-system-ip-alt.png]]
+[[https://github.com/modrpc/info/blob/master/pics/arm-corelink-400-system-ip-alt.png]]
 * Cadence Interconnect Validator
-[[https://github.com/modrpc/memo/blob/master/info/arm-interconnect-validator.png]]
+[[https://github.com/modrpc/info/blob/master/pics/arm-interconnect-validator.png]]
 
 == MIPI ==
 * MIPI Alliance: [[https://www.mipi.org]]
 * MIPI Specifications: [[https://www.mipi.org/specifications]]
 * Cadence VIP
-[[https://github.com/modrpc/memo/blob/master/info/cadence-vip.png]]
+[[https://github.com/modrpc/info/blob/master/pics/cadence-vip.png]]
 * Synopsys DesignWare MIPI
-[[https://github.com/modrpc/memo/blob/master/info/designware-mipi.jpg]]
+[[https://github.com/modrpc/info/blob/master/pics/designware-mipi.jpg]]
 
 === Camera and Imaging ===
 * CSI-2 (Cameria Serial Interface 2) [[https://www.mipi.org/specifications/csi-2]]
