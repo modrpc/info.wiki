@@ -9,10 +9,10 @@
 
 == Architecture ==
 * Architecture: [https://home-assistant.io/developers/architecture/]
-[[https://github.com/modrpc/memo/blob/master/info/hass-architecture.png]]
+[[https://github.com/modrpc/info/blob/master/pics/hass-architecture.png]]
 
 * Components Architecture: [https://home-assistant.io/developers/architecture_components/]
-[[https://github.com/modrpc/memo/blob/master/info/hass-component.png]]
+[[https://github.com/modrpc/info/blob/master/pics/hass-component.png]]
 
 
 = HOWTO =

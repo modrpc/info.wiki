@@ -9,7 +9,7 @@
 * [https://www.cs.york.ac.uk/amadeus/news/event2004/Styx-tutorial.pdf]*
 *
 == Device interface ==
-[[https://github.com/modrpc/memo/blob/master/info/inferno-device.png]]
+[[https://github.com/modrpc/info/blob/master/pics/inferno-device.png]]
 
 == 13 Styx message types ==
 * '''attach''':  authenticate user of connection, return FID

@@ -91,7 +91,7 @@ $ <REBOOT if failed to access network>
 ** blocked signals, when generated, remains pending until it's unblocked (i.e. removed from signal mask) later
 
 == Linux Signals ==
-[[https://github.com/modrpc/memo/blob/master/info/linux-signals.png]]
+[[https://github.com/modrpc/info/blob/master/pics/linux-signals.png]]
 
 == API ==
 === sigaction()/signal(): Change signal actions ===
@@ -113,7 +113,7 @@ $ <REBOOT if failed to access network>
 ```
 
 * signal delivery:
-[[https://github.com/modrpc/memo/blob/master/info/linux-signal-delivery.png]]
+[[https://github.com/modrpc/info/blob/master/pics/linux-signal-delivery.png]]
 
 === kill(): Send signals ===
 ```

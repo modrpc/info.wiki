@@ -8,7 +8,7 @@
 !colspan="2" | Software Systems
 |- 
 | style="text-align:right" | <u>'''[[Operating Systems]]'''</u>
-| [[Linux Kernel]], [[Virtualization]], '''[[6.828 | http://pdos.csail.mit.edu/6.828/ ]]''' ([[OS-note | notes]], [[linker-loader]], [[xv6-note | https://github.com/modrpc/doc/blob/master/memo/system-xv6/system-xv6.pdf]])
+| [[Linux Kernel]], [[Virtualization]], '''[[6.828 | http://pdos.csail.mit.edu/6.828/ ]]''' ([[OS-note | notes]], [[linker-loader]], [[xv6-note | https://github.com/modrpc/info/blob/master/docs/system-xv6.pdf]])
 |-
 | style="text-align:right;" | <u>'''[[Distributed Systems]]'''</u>
 | '''[[6.824 | https://pdos.csail.mit.edu/6.824]]''' ([[Distributed Systems Note | notes]]), '''[[Network Systems]]''', [[Security]], <u>'''''[[Platforms]]'''''</u>, <u>[[Blockchain]]</u>
