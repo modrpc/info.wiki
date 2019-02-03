@@ -54,10 +54,10 @@
 
 
 == Extending Xtensa Instruction Pipeline ==
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-pipeline.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-pipeline.png]]
 
 == Adding I/O Interfaces to Xtensa ==
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-ports.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-ports.png]]
 
 === Ports ===
 * Ports (GPIOs) are wires which directly connect two Xtensa processors or connect an Xtensa processor to external RTL.
@@ -76,7 +76,7 @@
 
 
 ==== Output queue interface ====
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-queue.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-queue.png]]
 
 Three ports are created for every output Queue interface, e.g. for <code>MY_OQ</code>
 ```
@@ -124,43 +124,43 @@ Three ports are created for every output Queue interface, e.g. for <code>MY_OQ</
 
 == Bus Implementation with Xtensa ==
 === Global memory access over a system bus ===
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-bus-glob-mem.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-bus-glob-mem.png]]
 
 === Local memory of another processor accessed over a system bus ===
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-bus-local-mem.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-bus-local-mem.png]]
 
 === Multi-ported memory directly connected to processors ===
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-bus-multi-mem.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-bus-multi-mem.png]]
 
 === Direct connections to local memories ===
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-bus-local.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-bus-local.png]]
 
 == Direct Connections to Xtensa Processor Ports, Queues, and Lookups ==
 === Using Ports (GPIO) ===
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-bus-ports.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-bus-ports.png]]
 
 ==== Ports: Interrupt-driven Handshake ====
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-bus-ports-interrupt.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-bus-ports-interrupt.png]]
 
 === Using a DMA Controller to Manage Data Transfers over a System Bus ===
 
 
 === Using Queues (FIFO Interfaces) ===
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-bus-queues.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-bus-queues.png]]
 * Buffer streaming data between two points -- input/output queues are read/written as registers.
 * Data rate: Each queue can transfer up to 1Kb/cycle.
 * Can be used to boost processor I/O transfer rates
 * Queues allows to connect producer and consumer with different speed through buffering
 
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-bus-queues-encode.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-bus-queues-encode.png]]
 
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-bus-queues-mmap.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-bus-queues-mmap.png]]
 * FIFO queues can be mapped into address spaces of the processors.
 * Store to the address of Queue's tail causes a PUSH
 * Load from the address of Queue's head causes a PPO
 
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-bus-queues-mailbox.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-bus-queues-mailbox.png]]
 
 
 === Using Lookup Interfaces ===
-[[https://github.com/modrpc/info/docs/blob/master/info/xtensa-connections.png]]
+[[https://github.com/modrpc/info/pics/blob/master/info/xtensa-connections.png]]
