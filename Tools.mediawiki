@@ -1,6 +1,6 @@
 = PDF =
 * updating PDF metainfo
-<code>
+```
 $ pdftk book.pdf dump_data output report.txt
  
 InfoKey: Title
@@ -11,7 +11,7 @@ InfoKey: Subject
 InfoValue: Programming
 
 $ pdftk book.pdf update_info report.txt output bookcopy.pdf
-</code>
+```
 
 = Coding Skills =
 == C/C++ ==
