@@ -20,7 +20,7 @@ $ nm kernel | grep _start   # find the entry point of kernel
 = LAB #1 =
 * [[Phil Storrs PC Hardware book | http://web.archive.org/web/20040221235006/http://members.iweb.net.au/~pstorr/pcbook/index.htm]]
 ** [[Memory and Basic I/O | http://web.archive.org/web/20040310120541/http://members.iweb.net.au/~pstorr/pcbook/book2/book2.htm]]
-* PC Assembly book: [https://github.com/modrpc/memo/blob/master/info/pcasm-book.pdf]
+* PC Assembly book: [https://github.com/modrpc/info/blob/master/docs/pcasm-book.pdf]
 
 == QEMU ==
 ```bash
@@ -620,7 +620,7 @@ K> kerninfo
 
 * Puzzle: do we need to create a separate UVPD mapping too?
 
-[[https://github.com/modrpc/memo/blob/master/info/os-pagetables.png]]
+[[https://github.com/modrpc/info/blob/master/pics/os-pagetables.png]]
 * CR3 points at the page directory. 
 ** The PDX part of the address indexes into the page directory to give you a page table. 
 ** The PTX part indexes into the page table to give you a page, and then you add the low bits in.
@@ -631,7 +631,7 @@ K> kerninfo
 * If we put a pointer into the page directory that points back to itself at index V, as in
 
 
-[[https://github.com/modrpc/memo/blob/master/info/os-vpt.png]]
+[[https://github.com/modrpc/info/blob/master/pics/os-vpt.png]]
 
 * then when we try to translate a virtual address with PDX and PTX equal to V, following three arrows leaves us at the page directory. So that virtual page translates to the page holding the page directory. In Jos, V is 0x3BD, so the virtual address of the UVPD is (0x3BD<<22)|(0x3BD<<12).
 
@@ -710,7 +710,7 @@ K> kerninfo
 = LAB #3 =
 == ELF format ==
 * Two views: one for '''linking''' and the other for '''execution'''
-[[https://github.com/modrpc/memo/blob/master/info/elf-view.png]]
+[[https://github.com/modrpc/info/blob/master/pics/elf-view.png]]
 
 == Interrupts ==
 * 80386 Interrupts Chapter: [[https://pdos.csail.mit.edu/6.828/2017/readings/i386/c09.htm]]

@@ -6,15 +6,15 @@
 = UVM: Overview =
 
 == UVM TB Architecture ==
-[[https://github.com/modrpc/memo/blob/master/info/uvm-02.png]]
+[[https://github.com/modrpc/info/blob/master/pics/uvm-02.png]]
 
 == Class Diagram ==
 === Overall ===
-[[https://github.com/modrpc/memo/blob/master/info/uvm-01.png]]
-[[https://github.com/modrpc/memo/blob/master/info/uvm-03.png]]
+[[https://github.com/modrpc/info/blob/master/pics/uvm-01.png]]
+[[https://github.com/modrpc/info/blob/master/picsinfo/uvm-03.png]]
 
 === Sequence ===
-[[https://github.com/modrpc/memo/blob/master/info/uvm-04.png]]
+[[https://github.com/modrpc/info/blob/master/picsinfo/uvm-04.png]]
 
 
 = Basic Concepts =
