@@ -19,7 +19,7 @@
 === FXCM ===
 * FXCM Socket REST: [[https://fxcm.github.io/rest-api-docs/#]]
 ** <u>[[Sockets REST API Spec|https://github.com/modrpc/info/blob/master/docs/fxcm-socket-rest-api.pdf]]</u>: read!
-
+** socket-io client (in Python): [[https://pypi.org/project/socketIO-client/]]
 
 = Python for Data Analysis =
 == DX Analytics ==
