@@ -1,5 +1,6 @@
 = General =
 * [[Technical indicators for option trading | https://www.investopedia.com/articles/active-trading/101314/top-technical-indicators-options-trading.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=13043773&utm_medium=email]]
+* [[CME 그룹 선물소개 (good)|https://www.cmegroup.com/ko/education/learn-about-trading/courses/introduction-to-futures.html]]
 
 = Basics =
 * '''option''': a contract to buy or sell a specific underlying asset (e.g. stock or ETF) at a specified price, within a specified time frame
