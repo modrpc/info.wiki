@@ -22,7 +22,7 @@
 * wiki: [[https://en.wikipedia.org/wiki/Advanced_Microcontroller_Bus_Architecture]]
 
 == AMBA-based SoC ==
-[[https://github.com/modrpc/memo/blob/master/info/amba-soc.png]]
+[[https://github.com/modrpc/info/blob/master/pics/amba-soc.png]]
 
 == AMBA 5 ==
 * AHB5  (Advanced High-Performance Bus)

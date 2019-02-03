@@ -93,11 +93,11 @@ Detected flash size: 1MB
 * Precompiled libraries and ready-to-compile driver libraries
 * NON-OS version or RTOS version
 ** '''NON-OS SDK'''
-*** [[Non-OS SDK API reference| https://github.com/modrpc/memo/blob/master/Embedded%20Systems/esp8266/esp8266-non-os-sdk-api.pdf]]
+*** [[Non-OS SDK API reference| https://github.com/modrpc/info/blob/master/docs/esp8266-non-os-sdk-api.pdf]]
 *** Uses '''timers''' and '''callbacks''' as the main mthoeds for performing functionssuch as nested events and functions triggered by certain conditions.
 *** '''espconn''' interface: add callbacks for network events
 ** '''RTOS SDK'''
-*** [[RTOS SDK API reference| https://github.com/modrpc/memo/blob/master/Embedded%20Systems/esp8266/esp8266-rtos-sdk-api.pdf]]
+*** [[RTOS SDK API reference| https://github.com/modrpc/info/blob/master/docs/esp8266/esp8266-rtos-sdk-api.pdf]]
 *** Based on FreeRTOS -- multi-tasking OS
 **** resource management
 **** recycling operations
@@ -132,9 +132,9 @@ Detected flash size: 1MB
 * On top of ESP-SDK has AT processor (with a set of AT commands) to interact with ESP8266/ESP32
 
 == ESP-MESH ==
-* [[Non-OS Mesh API reference| https://github.com/modrpc/memo/blob/master/Embedded%20Systems/esp8266/esp8266-non-os-mesh-api.pdf]]
+* [[Non-OS Mesh API reference| https://github.com/modrpc/info/blob/master/docs/esp8266/esp8266-non-os-mesh-api.pdf]]
 * ESP nodes can establish a network and forward packets. Allows a large number of nodes to connect to the internet without any change to router (typically routers have maximum limit of 32 nodes)
-[[https://github.com/modrpc/memo/blob/master/info/esp-mesh.jpg]]
+[[https://github.com/modrpc/info/blob/master/pics/esp-mesh.jpg]]
 
 == ESP-TOUCH ==
 * Implements SmartConfig technology to help connect ESP8266EX-devices to WiFi network through simple configuration on a smartphone
