@@ -20,7 +20,7 @@
 *** To facilitate the plugin of "process-objects" INTO kernel, we subclass predefined classes.
 
 == SystemC Language Architecture ==
-[[https://github.com/modrpc/memo/blob/master/info/sysc-arch.png]]
+[[https://github.com/modrpc/info/blob/master/pics/sysc-arch.png]]
 
 
 == Modeling Reactivity ==

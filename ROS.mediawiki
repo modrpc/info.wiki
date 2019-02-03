@@ -2,7 +2,7 @@
 * ROS webpage: [http://www.ros.org/]
 * ROS wiki: [http://wiki.ros.org/]
 ** '''Core ROS tutorials''': [http://wiki.ros.org/ROS/Tutorials]
-** '''CHEAT SHEET''': [[https://github.com/modrpc/memo/blob/master/info/roscheatsheet.pdf]]
+** '''CHEAT SHEET''': [[https://github.com/modrpc/info/blob/master/docs/roscheatsheet.pdf]]
 
 = Basic Concepts =
 * Packages: unit of deployment

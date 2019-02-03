@@ -29,13 +29,13 @@
 = Memory =
 == Memory Controllers ==
 * Overview
-[[https://github.com/modrpc/memo/blob/master/info/memory-controller-01.png]]
+[[https://github.com/modrpc/info/blob/master/pics/memory-controller-01.png]]
 * Memory Mapping:
 ** maps: memory address => (bank, row, column)
 * Arbiter:
 ** chooses the order in which requests access memory
 * Command Generator:
-[[https://github.com/modrpc/memo/blob/master/info/memory-controller-02.png]]
+[[https://github.com/modrpc/info/blob/master/pics/memory-controller-02.png]]
 
 
 
@@ -126,7 +126,7 @@
 * '''UART good intro''': [[https://learn.sparkfun.com/tutorials/serial-communication/uarts]]
 * '''Lower-level great article''': [[http://www.simplyembedded.org/tutorials/msp430-uart/]]
 
-[[https://github.com/modrpc/memo/blob/master/info/ttl-uart-pinout.jpg]]
+[[https://github.com/modrpc/info/blob/master/pics/ttl-uart-pinout.jpg]]
 
 == I/O Addressing (i.e. Designating Destination) Methods ==
 === Port-based I/O ===
@@ -146,7 +146,7 @@
 * (+) don't need special instruction for I/O access -- MOV, ADD over memory location will suffice
 * (-) loss of memory address space
 
-[[https://github.com/modrpc/memo/blob/master/info/memory-mapped-io.png]]
+[[https://github.com/modrpc/info/blob/master/pics/memory-mapped-io.png]]
 
 
 ==== Standard I/O (I/O-mapped I/O) ====
@@ -179,17 +179,17 @@
 == SPI ==
 === Basics ===
 * SPI connection
-[[https://github.com/modrpc/memo/blob/master/info/spi-connection.png]]
+[[https://github.com/modrpc/info/blob/master/pics/spi-connection.png]]
 
 * SPI master port 0 registers
-[[https://github.com/modrpc/memo/blob/master/info/spi-master-port0-regs.png]]
+[[https://github.com/modrpc/info/blob/master/pics/spi-master-port0-regs.png]]
 ** '''SPI0CS''': control register
-[[https://github.com/modrpc/memo/blob/master/info/spi-spi0cs-fields.png]]
+[[https://github.com/modrpc/info/blob/master/pics/spi-spi0cs-fields.png]]
 ** '''SPI0FIFO''': written to transmit a byte and read to get the byte received back
 ** '''SPI0CLK''': configures the SPI clock frequency by dividing the 250Mhz peripheral clock by a power of two specified in the register. e.g. when SPI0CLK=2, clock frequency = 250Mhz/2 = 125Mhz.
 
 === Example: Connect RPI master with FPGA slave over SPI ===
-[[https://github.com/modrpc/memo/blob/master/info/spi-rpi-fpga.png]]
+[[https://github.com/modrpc/info/blob/master/pics/spi-rpi-fpga.png]]
 
 ====  RPI Linux code: device driver on top of EasyPIO ====
 ```c
@@ -253,10 +253,10 @@ endmodule
 * [[Sparkfun Serial Communication | https://learn.sparkfun.com/tutorials/serial-communication]] (good)
 * Each side must agree about the data rate and must each locally generate its own clock
 * UART connection
-[[https://github.com/modrpc/memo/blob/master/info/uart-connection.png]]
+[[https://github.com/modrpc/info/blob/master/pics/uart-connection.png]]
 
 === Example: Connect RPI with FPGA with UART ===
-[[https://github.com/modrpc/memo/blob/master/info/spi-rpi-fpga.png]]
+[[https://github.com/modrpc/info/blob/master/pics/spi-rpi-fpga.png]]
 
 ==== RPI Linux code: device driver on top of EasyPIO ====
 ```c
@@ -331,4 +331,4 @@ module serial_tx(); ... endmodule
 == JTAG ==
 * Intro: [[https://www.xjtag.com/about-jtag/jtag-high-level-guide]]
 * More info: [[https://www.xjtag.com/about-jtag/what-is-jtag]]
-[[https://github.com/modrpc/memo/blob/master/info/jtag.jpg]]
+[[https://github.com/modrpc/info/blob/master/pics/jtag.jpg]]
