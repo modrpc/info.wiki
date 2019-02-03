@@ -33,7 +33,7 @@
 ** protocol specification defines '''sequences of message exchanges''' in the transfer of data
 ** protocol specifies the '''minimal state machine''' that any implementation must conform to.
 
-[[https://github.com/modrpc/memo/blob/master/info/protocol-machine.png]]
+[[https://github.com/modrpc/info/blob/master/pics/protocol-machine.png]]
 
 
 

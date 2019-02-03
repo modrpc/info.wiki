@@ -26,5 +26,5 @@
 
 = IPC =
 
-[[https://github.com/modrpc/doc/blob/master/info/unix-ipc.PNG]]
+[[https://github.com/modrpc/info/blob/master/pics/unix-ipc.PNG]]
 

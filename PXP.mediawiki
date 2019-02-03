@@ -29,9 +29,9 @@
 |}
 
 
-[[https://github.com/modrpc/memo/blob/master/info/pxp-proto-01.jpg]]
+[[https://github.com/modrpc/info/blob/master/pics/pxp-proto-01.jpg]]
 
-[[https://github.com/modrpc/memo/blob/master/info/pxp-proto-02.jpg]]
+[[https://github.com/modrpc/info/blob/master/pics/pxp-proto-02.jpg]]
 
 = PZ2 =
 == Overview ==
