@@ -1,18 +1,3 @@
-= PDF =
-* updating PDF metainfo
-```
-$ pdftk book.pdf dump_data output report.txt
- 
-InfoKey: Title
-InfoValue: Coders At Work
-InfoKey: Author
-InfoValue: Peter Seivel
-InfoKey: Subject
-InfoValue: Programming
-
-$ pdftk book.pdf update_info report.txt output bookcopy.pdf
-```
-
 = Coding Skills =
 == C/C++ ==
 * Eric Raymond: [[The lost art of C structure packing|http://www.catb.org/esr/structure-packing]]
