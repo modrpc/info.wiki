@@ -142,6 +142,10 @@ WantedBy=multi-user.target
 == modrpc.io ==
 * Cloudflare.com (cjeongkr:aintel): Free DNS provider
 
+
+== VPN ==
+
+
 = Database =
 == MySQL ==
 * [[Install MySQL on Ubuntu 18.04|https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04]]
