@@ -170,6 +170,8 @@
 *** <u>기대수익률이 높을수록 위험도가 높다; 즉, 사람들은 그 정도의 위험을 감수하는 대신 그만큼 높은 수익률을 기대한다</u>
 
 == What Works on Wall Street ==
+* [[Summary Article|https://www.businessinsider.com/oshaughnessys-cornerstone-growth-screen-beating-the-market-through-relative-strength-and-price-to-sales-2011-4]]
+
 === Key points ===
 * Most small-capitalization strategies owe their superior returns to micro-cap stocks having market capitalizations below $25 million. These stocks are too small for virtually any investor to buy.
 * Buying low PE ratio stocks is most profitable when you stick to larger, better-known issues.
