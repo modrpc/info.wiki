@@ -1,3 +1,6 @@
+= 사업자등록 =
+* [[제과점 영업신고 구비서류|http://kfcon.com/bbs/list.php?bbs_id=terms1&article_id=69]]
+
 = 인사관리 =
 == 4대 보험 ==
 * [[4대 사회보험 정보연계센터|http://www.4insure.or.kr]]
