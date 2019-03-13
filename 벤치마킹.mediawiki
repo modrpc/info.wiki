@@ -1,5 +1,6 @@
 = 개선사항 =
 * 잘 정수된 물을 사용할것
+* [[포장지|https://post.naver.com/viewer/postView.nhn?volumeNo=10728773&memberNo=35869883]]
 
 = 제품 라인업 =
 * 기존: 크림바게트, 새우바게트, 치즈 타르트, 기본 빵
