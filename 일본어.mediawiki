@@ -31,8 +31,12 @@
 == 기본 동사 ==
 {| class="wikitable"
 |-
+| style="text-align:right;" |  
+| 기본형  
+|-
+|-
 | style="text-align:right;" | 가다 
-| 行(い)く 
+| 行(い)く 会あう
 |-
 | style="text-align:right;" | 오다 
 | 来(く)る 
