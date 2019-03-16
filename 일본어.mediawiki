@@ -31,9 +31,9 @@
 == 기본 동사 ==
 {| class="wikitable"
 |-
-| 가다 | 行(い)く |
+| style="text-align:right;" | 가다 | 行(い)く |
 |-
-| 오다 | 来(く)る | 
+| style="text-align:right;" | 오다 | 来(く)る | 
 |-
 |}
 
