@@ -9,7 +9,7 @@
 !colspan="2"| Cloud Platforms
 |-
 | '''Clouds'''
-| '''[[Hadoop]]''', [[Amazon AWS]], [[Microsoft Azure]], '''[[Google App Engine]]''', [[Google Pub/Sub | https://cloud.google.com/pubsub]]
+| '''[[Hadoop]]''', [[Amazon AWS]], [[Microsoft Azure]], '''[[Google App Engine]]''', [[Google Pub/Sub | https://cloud.google.com/pubsub]], '''[[Google TPU|https://cloud.google.com/tpu]]'''
 |-
 | '''Distributed DBs'''
 | '''[[Google Spanner|https://cloud.google.com/blog/topics/perspectives/rethinking-commercial-software-delivery-with-cloud-spanner-and-serverless?utm_source=newsletter&utm_medium=email&utm_campaign=2019-january-gcp-newsletter-en]]'''
