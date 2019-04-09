@@ -1,18 +1,17 @@
-= 건물 Setup =
-== 5층 ==
-=== 방 #1 ===
+= 5층 =
+== 방 #1 ==
 * 침대, TV, Couch
 
-=== 방 #2 ===
+== 방 #2 ==
 * Closet, 금고, 가방 저장 etc
 * 작은 table
 
-=== 서재 ===
+== 서재 ==
 * CD racks (x4)
 * 당장 안보는 책들
 
-== 3층 ==
-=== 사무실 ===
+= 3층 =
+== 사무실 ===
 * 장비
 ** ThinkPad t430s
 ** ThinkPad Docking Station
@@ -21,7 +20,7 @@
 * 책장
 ** 장부 넣을수 있는 곳 (금고)
 
-=== Lab ===
+== Lab ==
 * 장비
 ** HP Envy Desktop
 ** All external HDDs
@@ -38,7 +37,7 @@
 * 책상/의자 (Crate & Barrel)
 
 
-== 네트웍 ==
+= 네트웍 =
 * [[네트웍 구축|http://blog.weirdx.io/post/36097]]
 * 3층 Lab에 network center
 * 각 방별로 1-2개 LAN port를 뽑도록
