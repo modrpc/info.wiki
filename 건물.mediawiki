@@ -34,11 +34,6 @@
 
 == Lab ==
 * <u>일본 영화 "Like Someone in Love"에 나오는 노교수 연구실 인테리어</u>
-* 서버 장비 
-** HP 32" Monitor
-** HP Envy Desktop
-** Bose SoundLink speaker
-** All external HDDs
 
 * 네트웍 센터
 ** 회선은 2개로:
@@ -46,17 +41,29 @@
 ** 1회선은 외부 WiFi
 ** UPS power system
 
-* <u>IOT Workbench (긴 ㄱ자형 책상 짤 것)<u>
-** High Performance Desktop
-** ThinkPad x220: Linux 깔것
-** HP 21.5" monitor
-** IOT devices, etc.
-
 * 책상/의자/책장 (Crate & Barrel)
 ** 당장 볼 책들
+** x280 laptop
+
+* <u>IOT Workbench (긴 ㄱ자형 책상 짤 것)<u>
+** IOT 실험 장비
+*** ThinkPad x220: Linux 깔것
+*** HP 21.5" monitor
+*** IOT devices, etc.
+** 서버 장비 
+*** HP 32" Monitor
+*** HP Envy Desktop
+*** Bose SoundLink speaker
+*** All external HDDs
+
 
 * Toshiba/LG 42" TV
 ** TV stand (steel)
+
+* 장비/공구 창고
+** 오래된 laptops, etc.
+** 공구 boxes
+
 
 * 학용품 창고
 ** AmazonBasics ruled notebooks
