@@ -12,14 +12,16 @@
 * 당장 안보는 책들
 
 = 3층 =
-== 사무실 ===
+== Office ==
 * 장비
 ** ThinkPad t430s
 ** ThinkPad Docking Station
 ** Acer 27" Monitor
 ** Printer
+* 책상/의자: 한국에서 살것
 * 책장
-** 장부 넣을수 있는 곳 (금고)
+** 장부 넣을수 있는 곳 
+** 금고 
 * TV: 삼성 35" TV
 
 == Lab ==
@@ -35,13 +37,12 @@
 ** 1회선은 내부 네트웍용 
 ** 1회선은 외부 WiFi
 
-* 책장 (Crate & Barrel)
-** 당장 볼 책들
-
-* IOT Workbench
+* IOT Workbench (큰 table을 짤 것)
 ** IOT devices, etc.
 
-* 책상/의자 (Crate & Barrel)
+* 책상/의자/책장 (Crate & Barrel)
+** 당장 볼 책들
+
 * Toshiba/LG 42" TV
 ** TV stand (steel)
 
