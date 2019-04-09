@@ -1,7 +1,9 @@
 = 5층 =
 == 방 #1 ==
 * 침대, Couch
-* TV + Roku
+* 65" TV + Roku
+** Soundbar
+** Blueray player
 
 == 방 #2 ==
 * Closet 용도의 방
