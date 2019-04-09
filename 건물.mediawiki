@@ -17,9 +17,11 @@
 
 = 3층 =
 == Office ==
+* <u>Open door policy</u>
 * 장비
 ** ThinkPad t430s
 ** ThinkPad Docking Station
+** 현재 CDNS에서 쓰고 있는 아마존 키보드
 ** Acer 27" Monitor
 ** Printer
 * 책상/의자: 한국에서 살것
