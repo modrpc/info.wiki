@@ -1,6 +1,7 @@
 = 5층 =
 == 방 #1 ==
-* 침대, TV, Couch
+* 침대, Couch
+* TV + Roku
 
 == 방 #2 ==
 * Closet, 금고, 가방 저장 etc
@@ -19,10 +20,13 @@
 ** Printer
 * 책장
 ** 장부 넣을수 있는 곳 (금고)
+* TV: 삼성 35" TV
 
 == Lab ==
 * 장비
+** HP 32" Monitor
 ** HP Envy Desktop
+** Bose SoundLink speaker
 ** All external HDDs
 ** ThinkPad x280s
 
@@ -34,8 +38,12 @@
 * 책장 (Crate & Barrel)
 ** 당장 볼 책들
 
-* 책상/의자 (Crate & Barrel)
+* IOT Workbench
+** IOT devices, etc.
 
+* 책상/의자 (Crate & Barrel)
+* Toshiba/LG 42" TV
+** TV stand (steel)
 
 = 네트웍 =
 * [[네트웍 구축|http://blog.weirdx.io/post/36097]]
