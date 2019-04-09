@@ -68,6 +68,13 @@ PS: this will not keep your old commit history around
 * '''mpstat''':
 
 
+= Ubuntu Installation =
+* Swap Ctrl-CapsLock: 
+```
+$ sudo apt install gnome-tweak-tool
+$ gnome-tweaks
+=> Gnome Tweaks -> Keyboard & Mouse -> Additional Layout Options -> Caps Lock key behavior.
+```
 
 = Linux =
 == Shell scripting ==
