@@ -17,20 +17,24 @@
 
 = 3층 =
 == Office ==
+* '''<u>세금을 위해 비용처리할수 있는 것은 비용처리</u>'''
 * <u>Open door policy</u>
-* 장비
+* 책상/의자: 한국에서 살것
 ** ThinkPad t430s
 ** ThinkPad Docking Station
 ** 현재 CDNS에서 쓰고 있는 아마존 키보드
 ** Acer 27" Monitor
 ** Printer
-* 책상/의자: 한국에서 살것
+
 * 책장
 ** 장부 넣을수 있는 곳 
 ** 금고 
 * 응접세트
-* TV: 삼성 35" TV
-* '''<u>세금을 위해 비용처리할수 있는 것은 비용처리</u>'''
+** TV: 삼성 35" TV
+
+* '''<u>CCTV monitors</u>'''
+** Data 관리
+
 
 == Lab ==
 * <u>일본 영화 "Like Someone in Love"에 나오는 노교수 연구실 인테리어</u>
