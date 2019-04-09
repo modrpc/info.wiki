@@ -39,7 +39,6 @@
 ** HP Envy Desktop
 ** Bose SoundLink speaker
 ** All external HDDs
-** ThinkPad x280s
 
 * 네트웍 센터
 ** 회선은 2개로:
@@ -49,6 +48,7 @@
 
 * IOT Workbench (긴 ㄱ자형 책상 짤 것)
 ** High Performance Desktop
+** ThinkPad x280s
 ** HP 21.5" monitor
 ** IOT devices, etc.
 
