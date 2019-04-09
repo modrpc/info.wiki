@@ -35,15 +35,20 @@
 == Lab ==
 * <u>일본 영화 "Like Someone in Love"에 나오는 노교수 연구실 인테리어</u>
 
-* 네트웍 센터
+* '''<u>네트웍 센터</u>'''
 ** 회선은 2개로:
 ** 1회선은 내부 네트웍용 
 ** 1회선은 외부 WiFi
 ** UPS power system
+** [[네트웍 구축|http://blog.weirdx.io/post/36097]]
+** 각 방/section별로 1-2개 LAN port를 뽑도록
 
-* 책상/의자/책장 (Crate & Barrel)
+
+
+* '''<u>책상/의자/책장 (Crate & Barrel)</u>'''
 ** 당장 볼 책들
 ** x280 laptop
+** Kindle, Samsung Galaxy tab s4
 
 * <u>IOT Workbench (긴 ㄱ자형 책상 짤 것)<u>
 ** IOT 실험 장비
@@ -81,13 +86,9 @@
 * TV 큰 것
 
 == 휴게실 ==
+* <u>천천히 하나씩 추가 할것; 동시에는 하기 힘들고, 효과도 떨어짐</u>
 * 당구대, 기타
 * Good Couch
 
 == Gym ==
 * Treadmill, 간단한 weight
-
-= 네트웍 =
-* [[네트웍 구축|http://blog.weirdx.io/post/36097]]
-* 3층 Lab에 network center
-* 각 방별로 1-2개 LAN port를 뽑도록
