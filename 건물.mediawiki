@@ -1,16 +1,24 @@
 = 5층 =
 == 방 #1 ==
-* 침대, Couch
+* 침대 
 * 65" TV + Roku
 ** Soundbar
 ** Blueray player
+* '''Couch'''
 
 == 방 #2 ==
 * Closet 용도의 방
 * 작은 책장 
 ** for 귀중품 organization
 *** 만년필
-*** 가방
+* 가방
+** Victorinox Luggages
+** Victorinox/Tumi Briefcases
+** Osprey/LoweAlpine Hiking Backpacks
+** EagleCreek/Fjallraven/JackWolfskin/BMW duffels
+
+
+
 
 * '''금고'''
 ** 현금, 중요 자료, 시계
@@ -72,6 +80,11 @@
 *** Bose SoundLink speaker
 *** All external HDDs
 
+* <u>On-the-road EDC</u>
+** Maxpedition verisipak
+** Knifes
+** LED Flashlight
+** Victorinox multi-tool
 
 * Toshiba/LG 42" TV
 ** TV stand (steel)
