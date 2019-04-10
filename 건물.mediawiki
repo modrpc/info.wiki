@@ -86,6 +86,8 @@
 ** Moleskine notebooks
 ** 연필, 볼펜, letter 용지 etc
 
+== 손님 방 ==
+
 == 라커룸 ==
 * 남/녀 1개씩
 
