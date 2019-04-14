@@ -95,6 +95,12 @@ $ gnome-tweaks
 * Termios: [https://blog.nelhage.com/2009/12/a-brief-introduction-to-termios/]
 * TLPI: Chapter 62. Terminals
 
+== NETHOG: Network bandwidth monitor ==
+```
+sudo apt install nethogs
+sudo nethogs wlan0
+```
+
 == Services ==
 * systemctl
 ```
