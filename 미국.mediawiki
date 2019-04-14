@@ -1,5 +1,6 @@
 = General =
-* [[미국인이 많이 쓰는 500 문장|english-500]]
+* '''[[usexpr|미국인이 많이 쓰는 500 문장]]'''
+
 = Transfer Prep =
 == 미국 setup ==
 * '''자산관리'''
