@@ -67,6 +67,14 @@ PS: this will not keep your old commit history around
 * '''iostat''':
 * '''mpstat''':
 
+== NETHOG: Network bandwidth monitor ==
+```
+sudo apt install nethogs
+sudo nethogs wlan0
+```
+
+== Memory query ==
+* '''free -m'''
 
 = Ubuntu Installation =
 * Swap Ctrl-CapsLock: 
@@ -95,11 +103,6 @@ $ gnome-tweaks
 * Termios: [https://blog.nelhage.com/2009/12/a-brief-introduction-to-termios/]
 * TLPI: Chapter 62. Terminals
 
-== NETHOG: Network bandwidth monitor ==
-```
-sudo apt install nethogs
-sudo nethogs wlan0
-```
 
 == Services ==
 * systemctl
