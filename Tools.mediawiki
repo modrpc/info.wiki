@@ -62,7 +62,9 @@ PS: this will not keep your old commit history around
 
 = Performance Tools =
 == SysStat Toolset ==
-* do <code>apt-get install sysstat</code>
+```
+sudo apt-get install sysstat
+```
 * '''vmstat''':
 * '''iostat''':
 * '''mpstat''':
