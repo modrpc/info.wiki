@@ -86,6 +86,12 @@ $ gnome-tweaks
 => Gnome Tweaks -> Keyboard & Mouse -> Additional Layout Options -> Caps Lock key behavior.
 ```
 
+== Acrobat reader ==
+```
+sudo apt install gdebi-core libxml2:i386 libcanberra-gtk-module:i386 gtk2-engines-murrine:i386 libatk-adaptor:i386
+wget ftp://ftp.adobe.com/pub/adobe/reader/unix/9.x/9.5.5/enu/AdbeRdr9.5.5-1_i386linux_enu.deb:
+```
+
 = Linux =
 == Shell scripting ==
 === Periodical commands ===
