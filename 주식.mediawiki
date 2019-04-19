@@ -2,6 +2,8 @@
 * Backtesting을 100년 씩 하는 것은 의미가 없음. 솔직히 4-5년 내에서 결과를 원할 경우에는 4년짜리 interval들에 대해 계속하여 result들을 구해서 "평균"을 얻는 것이 더 의미가 있지 않을까?
 * 3.3.2.4. AM 에서 "변동성"은 어떻게 quantify?
 
+* Q1: 기간을 어떻게 정하느냐에 따라 그 안의 등락을 잡음으로 볼 수도 있고 추세로 볼 수도 있다. 하지만 대체적으로 말해서 주가의 경우 추세인 구간은 <u>20% 이하, 80% 이상의 구간</u>을 횡보 (혹은 잡음) 로 볼 수 있다. 환율의 경우 90% 이상, 밴드를 넉넉하게 잡으면 그 이상 의 구간, 예를 들어 99% 이상의 구간도 횡보 (혹은 잡음) 로 볼 수 있다.
+
 = 참고서적 =
 
 == 벤저민 그레이엄: 현명한 투자자 ==
@@ -193,6 +195,3 @@ one of the worst things you can do.
 = Automated Trading Systems =
 * [[Pros and cons|https://www.investopedia.com/articles/trading/11/automated-trading-systems.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=14112431&utm_medium=email]]
 * [[power of program trades|https://www.investopedia.com/articles/trading/07/program_trading.asp]]
-
-= 재테크 소고 =
-* Q1: 기간을 어떻게 정하느냐에 따라 그 안의 등락을 잡음으로 볼 수도 있고 추세로 볼 수도 있다. 하지만 대체적으로 말해서 주가의 경우 추세인 구간은 <u>20% 이하, 80% 이상의 구간</u>을 횡보 (혹은 잡음) 로 볼 수 있다. 환율의 경우 90% 이상, 밴드를 넉넉하게 잡으면 그 이상 의 구간, 예를 들어 99% 이상의 구간도 횡보 (혹은 잡음) 로 볼 수 있다.
