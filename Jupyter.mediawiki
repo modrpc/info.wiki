@@ -1,5 +1,5 @@
 = General =
-* ___'''[[How IPython and Jupyter Notebook work|https://jupyter.readthedocs.io/en/latest/architecture/how_jupyter_ipython_work.html]]'''___
+* <u>'''[[How IPython and Jupyter Notebook work|https://jupyter.readthedocs.io/en/latest/architecture/how_jupyter_ipython_work.html]]'''</u>
 * Tips, Shortcuts, etc: [[https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts]]
 * Matplotlib: [[https://matplotlib.org/tutorials/index.html]]
 
