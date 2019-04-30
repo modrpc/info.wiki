@@ -1,7 +1,7 @@
 {| class="wikitable"
 !colspan="3" | 사업
 |-
-| style="text-align:right;" | 경영
+| style="text-align:right;" rowspan="3" | 경영
 | 기초
 |  [[사업기초]], [[경영전략]], [[제품개발]] ([[벤치마킹]])
 |-
