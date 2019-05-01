@@ -2,7 +2,7 @@
 !colspan="3" | 사업
 |-
 | style="text-align:right;"| 경영
-| colspan="2" | [[사업기초]], [[경영전략]], [[제품개발]] ([[벤치마킹]])
+| colspan="2" | [[사업기초]], [[경영전략]], [[제품개발]] ([[벤치마킹]]) '''[[ :factory: |https://github.com/modrpc/info/wiki]]'''
 |-
 | rowspan="3"| 관리
 | style="text-align:right;" | 생산관리
@@ -15,16 +15,10 @@
 | [[인사]], [[총무]], [[건물관리]], [[안전관리]], [[위생관리]]
 |-
 | style="text-align:right;" | [[회계]]
-| colspan="2" | [[재무회계]], [[관리회계]], [[원가회계]], [[세무회계]]
-|-
-| style="text-align:right;" | 기초
-| colspan="2" | '''[[세금]]''', '''[[회계]]''' ([[나무위키 | https://namu.wiki/w/%ED%9A%8C%EA%B3%84%ED%95%99]], [[위키 | https://ko.wikipedia.org/wiki/%ED%9A%8C%EA%B3%84]], [[창업회계학교 | https://brunch.co.kr/magazine/account]], [[전산세무회계|https://namu.wiki/w/%EC%A0%84%EC%82%B0%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84]]), '''[[ :factory: |https://github.com/modrpc/info/wiki]]'''
-|-
-| style="text-align:right;" | 회계
-| colspan="2" | [[사업기초]],  '''[[세금]]''', '''[[회계]]''' ([[나무위키 | https://namu.wiki/w/%ED%9A%8C%EA%B3%84%ED%95%99]], [[위키 | https://ko.wikipedia.org/wiki/%ED%9A%8C%EA%B3%84]], [[창업회계학교 | https://brunch.co.kr/magazine/account]], [[전산세무회계|https://namu.wiki/w/%EC%A0%84%EC%82%B0%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84]]), '''[[ :factory: |https://github.com/modrpc/info/wiki]]'''
+| colspan="2" | [[재무회계]], [[관리회계]], [[원가회계]], [[세무회계]] ('''[[세금]]''')
 |-
 | style="text-align:right;" | 경영
-| colspan="2" | '''[[경영]]''', [[가이드]], [[사업계획]], [[마케팅]], [[벤치마킹]], [[커피]], [[건물]]
+| colspan="2" | '''[[경영]]''', [[가이드]], [[사업계획]],  [[커피]], [[건물]]
 |-
 !colspan="3" | 투자
 |- 
