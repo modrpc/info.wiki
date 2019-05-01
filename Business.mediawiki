@@ -25,7 +25,7 @@
 | style="text-align:right;" | 경영
 | '''[[경영]]''', [[가이드]], [[사업계획]], [[마케팅]], [[벤치마킹]], [[커피]], [[건물]]
 |-
-!colspan="2" | 투자
+!colspan="3" | 투자
 |- 
 | style="text-align:right;" | 기초
 | 
