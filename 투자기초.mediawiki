@@ -1,4 +1,7 @@
 = 기초 정보 =
+== 세계 시장 ==
+* [[MSCI|https://www.msci.com]]: Indices
+
 == 미국 시장 ==
 * '''DQYDJ'''
 ** [[S&P 500 Return Calculator|https://dqydj.com/sp-500-return-calculator/]]
