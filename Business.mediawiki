@@ -27,8 +27,15 @@
 |-
 !colspan="3" | 기타
 |-
-| style="text-align:right;" | 생활
-| colspan="2" | '''[[미국]]''', [[음식]], [[건강]], [[음악]], [[일본어]], [[여행]], [[항해]], [[Stuffs]]
+| rowspace="3" | 생활
+| style="text-align:right;color:green;" | [[미국]]
+| 
+|-
+| style="text-align:right;color:green;" | 한국
+| [[여행]], [[항해]], [[음악]], [[일본어]],
+|-
+| style="text-align:right;color:green;" | 한국
+| [[음식]], [[건강]], <u>[[Stuffs]]</u>
 |-
 | rowspan="3" | 법
 | style="text-align:right;color:green;" | 공법 
@@ -39,9 +46,5 @@
 |-
 | style="text-align:right;color:green;" | 사회법 
 | [[노동법]], [[경제법]], [[사회보장법]]
-|- 
-| style="text-align:right;" | 기타
-| colspan="2" | [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), '''[[서식]]''',
-[[학술정보서비스| http://www.riss.kr]]
 |}
 
