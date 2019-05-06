@@ -17,9 +17,6 @@
 | style="text-align:right;" | [[회계]]
 | colspan="2" | [[재무회계]], [[관리회계]], [[원가회계]], [[세무회계]] ('''[[세금]]''')
 |-
-| style="text-align:right;" | 경영
-| colspan="2" | '''[[경영]]''', [[가이드]], [[사업계획]],  [[커피]], [[건물]]
-|-
 !colspan="3" | 투자
 |- 
 | style="text-align:right;" | 기초
