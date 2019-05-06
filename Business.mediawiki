@@ -27,14 +27,14 @@
 |-
 !colspan="3" | 기타
 |-
-| rowspace="3" | 생활
+| rowspan="3" | 생활
 | style="text-align:right;color:green;" | [[미국]]
 | 
 |-
 | style="text-align:right;color:green;" | 한국
-| [[여행]], [[항해]], [[음악]], [[일본어]],
+| [[여행]], [[항해]], [[음악]], [[일본어]]
 |-
-| style="text-align:right;color:green;" | 한국
+| style="text-align:right;color:green;" | 기타
 | [[음식]], [[건강]], <u>[[Stuffs]]</u>
 |-
 | rowspan="3" | 법
