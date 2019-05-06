@@ -22,12 +22,12 @@
 | style="text-align:right;" | Background
 | colspan="2" | [[수학기초]], [[경제기초]], '''[[재무기초]]''', [[투자기초]]
 |-
-| style="text-align:right;" | 투자 
-| colspan="2" | '''[[주식]]''' ([[옵션]], [[스왑]], [[선물]], '''[[Quant]]''', <u>[[qbits]]</u>), [[채권]], [[부동산]]
+| style="text-align:right;" | Investing 
+| colspan="2" | '''[[주식]]''' ([[옵션]], [[스왑]], [[선물]], '''[[Quant]]'''), [[채권]], [[부동산]]
 |-
 !colspan="3" | 기타
 |-
-| rowspan="3" | 생활
+| rowspan="3" | Life
 | style="text-align:right;color:green;" | [[미국]]
 | [[미국주택|주택]]
 |-
@@ -37,7 +37,7 @@
 | style="text-align:right;color:green;" | 기타
 | [[음식]], [[건강]], <u>[[Stuffs]]</u>
 |-
-| rowspan="3" | 법
+| rowspan="3" | Laws
 | style="text-align:right;color:green;" | 공법 
 | [[헌법]], [[행정법]], [[형법]], 절차법 ([[형사소송법]], [[행정소송법]], [[민사소송법]])
 |- 
