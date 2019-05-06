@@ -1,3 +1,7 @@
+= Python etc =
+== Jupyter Notebooks ==
+* <u>[[Gallery of interesting Jupyter notebooks|https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#statistics-machine-learning-and-data-science]]</u>
+
 = 퀀트 사이트 =
 * [[genport|http://genport.newsystock.com]]: 시뮬레이션
 
