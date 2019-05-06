@@ -29,7 +29,7 @@
 |-
 | rowspan="3" | 생활
 | style="text-align:right;color:green;" | [[미국]]
-| [[주택]]
+| [[미국주택|주택]]
 |-
 | style="text-align:right;color:green;" | 한국
 | [[여행]], [[항해]], [[음악]], [[일본어]]
