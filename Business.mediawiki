@@ -1,7 +1,7 @@
 {| class="wikitable"
 !colspan="3" | 사업
 |-
-| style="width=30%; text-align:right;"| 경영경영경영경영
+| style="width=30%; text-align:right;"| 전략/연구개발
 | colspan="2" | [[사업기초]] ([[rampup]]), [[경영전략]], [[제품개발]] ([[벤치마킹]]) '''[[ :factory: |https://github.com/modrpc/info/wiki]]'''
 |-
 | rowspan="3"| 관리
