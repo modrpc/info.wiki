@@ -4,6 +4,7 @@
 
 = 퀀트 사이트 =
 * [[genport|http://genport.newsystock.com]]: 시뮬레이션
+*  <u>[[qbits]]</u>
 
 == 퀀트 데이타: 한국 ==
 * [[네이버 퀀트킹|https://cafe.naver.com/quantking]]: 퀀트 재무데이타 제공
