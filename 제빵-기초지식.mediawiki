@@ -26,6 +26,9 @@
 |-
 | style="width=30%; text-align:right;"| 이탈리아 
 | [[카놀라]] 
+|-
+| style="width=30%; text-align:right;"| 독일 
+| [[프레첼]] 
 |}
 
 
