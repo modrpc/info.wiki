@@ -4,16 +4,12 @@
 {| class="wikitable"
 !colspan="2" | 식사빵
 |-
-| style="width=30%; text-align:right;"| 프랑스
-| [[바게트]]
+| 프랑스 | [[바게트]]
 |-
 !colspan="2" | 식사빵
 |-
-| 프랑스
-| [[크로아상]] 
-|-
-| style="text-align:right;color:green;" | 사회법 
-| [[노동법]], [[경제법]], [[사회보장법]]
+| 프랑스 | [[크로아상]] 
+]
 |}
 
 
