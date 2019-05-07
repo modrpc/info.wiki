@@ -2,12 +2,12 @@
 * [[빵종류 위키|https://namu.wiki/w/%EB%B9%B5/%EC%A2%85%EB%A5%98]]
 
 {| class="wikitable"
-!colspan="2" | 식사빵
+!colspan="2" | [[식사빵|http://monthly.chosun.com/client/news/viw.asp?nNewsNumb=201206100053&ctcd=F]]
 |-
 | style="width=30%; text-align:right;"| 프랑스 
 | [[바게트]]
 |-
-!colspan="2" | 식사빵
+!colspan="2" | 
 |-
 | style="width=30%; text-align:right;"| 프랑스 
 | [[크로아상]] 
