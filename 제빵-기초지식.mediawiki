@@ -32,6 +32,12 @@
 | style="width=30%; text-align:right;"| 이탈리아 
 | [[카놀라]] 
 |-
+| style="width=30%; text-align:right;"| 영국 
+| [[스콘]] 
+|-
+| style="width=30%; text-align:right;"| 아시아 
+| [[난]] [[로티 프라타]] 
+|-
 | style="width=30%; text-align:right;"| 독일 
 | [[프레첼]] 
 |}
