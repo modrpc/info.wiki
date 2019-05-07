@@ -6,11 +6,15 @@
 |-
 | style="width=30%; text-align:right;"| 프랑스 
 | [[바게트]]
+| style="width=30%; text-align:right;"| 이탈리아 
+| [[치아바타]], [[파니니]], [[포카치아]], [[그리씨니]]
 |-
-!colspan="2" | 
+!colspan="2" | [[간식빵]]
 |-
 | style="width=30%; text-align:right;"| 프랑스 
 | [[크로아상]] 
+| style="width=30%; text-align:right;"| 이탈리아 
+| [[카놀라]] 
 |}
 
 
