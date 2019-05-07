@@ -4,11 +4,13 @@
 {| class="wikitable"
 !colspan="2" | 식사빵
 |-
-| style="width=30%; text-align:right;"| 프랑스 | [[바게트]]
+| style="width=30%; text-align:right;"| 프랑스 
+| [[바게트]]
 |-
 !colspan="2" | 식사빵
 |-
-| style="width=30%; text-align:right;"| 프랑스 | [[크로아상]] 
+| style="width=30%; text-align:right;"| 프랑스 
+| [[크로아상]] 
 |}
 
 
