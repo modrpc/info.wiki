@@ -4,13 +4,21 @@
 {| class="wikitable"
 !colspan="2" | [[식사빵|http://monthly.chosun.com/client/news/viw.asp?nNewsNumb=201206100053&ctcd=F]]
 |-
+| style="width=30%; text-align:right;"| 영국 
+| [[식빵]]
+|-
 | style="width=30%; text-align:right;"| 프랑스 
 | [[바게트]]
 |-
 | style="width=30%; text-align:right;"| 이탈리아 
 | [[치아바타]], [[파니니]], [[포카치아]], [[그리씨니]]
 |-
+| style="width=30%; text-align:right;"| 중국
+| [[꽃빵]]
 !colspan="2" | [[간식빵]]
+|-
+| style="width=30%; text-align:right;"| 일본 
+| [[앙금빵]], [[크림빵]], [[소보로]], [[모카빵]], [[멜론빵]], [[소라빵]], [[베이글]] 
 |-
 | style="width=30%; text-align:right;"| 프랑스 
 | [[크로아상]] 
