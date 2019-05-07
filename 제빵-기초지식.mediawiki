@@ -1,5 +1,5 @@
 = 빵 =
 * 발효빵: 효모를 발효시켜 만드는 빵
 ** 자연발효: 밀가루의 효소는 물과 알맞은 온도가 있으면 시간이 경과하면서 증가하는데, 그 반죽의 일부를 남겨 종으로 사용하는것
-** [[이스트|https://namu.wiki/w/%EC%9D%B4%EC%8A%A4%ED%8A%B8]]
+** [[이스트 (효모)|https://namu.wiki/w/%ED%9A%A8%EB%AA%A8]]
 *** [[네이버 빵이야기 이스트|https://m.blog.naver.com/PostView.nhn?blogId=bogly97&logNo=220681816892&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]
