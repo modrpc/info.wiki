@@ -1,7 +1,10 @@
 = 빵 종류 =
 * [[빵종류 위키|https://namu.wiki/w/%EB%B9%B5/%EC%A2%85%EB%A5%98]]
+* <u>[[List of Baked Goods|https://en.wikipedia.org/wiki/List_of_baked_goods]]</u>
 ** [[세계의 빵의 유래|https://m.blog.naver.com/PostView.nhn?blogId=dibrary1004&logNo=220517262256&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]
 ** [[나라별 빵의 종류|https://m.blog.naver.com/PostView.nhn?blogId=kbd50&logNo=10185887088&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]
+*** [[Viennoiserie|https://en.wikipedia.org/wiki/Viennoiserie]]
+
 
 * 분류표
 {| class="wikitable"
