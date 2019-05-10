@@ -5,4 +5,5 @@
 * [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]) 
 * '''[[서식]]'''
 * [[학술정보서비스| http://www.riss.kr]]
-* [[특허정보넷|http://www.kipris.or.kr/khome/main.jsp]]: 상표, 상호명 등록 검색
+* [[특허정보넷|http://www.kipris.or.kr/khome/main.jsp]]: 상표 등록 검색
+* [[인터넷 등기소|http://www.iros.go.kr/ifrontservlet?cmd=INSEWelcomeNseFrmC]]: 상호 등록 검색
