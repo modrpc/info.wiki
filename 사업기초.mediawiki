@@ -5,16 +5,4 @@
 * [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]) 
 * '''[[서식]]'''
 * [[학술정보서비스| http://www.riss.kr]]
-
-= 기초지식 =
-== 가게 종류 ==
-* 
-
-== 기술자 ==
-* 파티시에 (patissier): 제과사; 페이스트리 요리사. 오븐에 굽는 음식이나 페이스트리, 디저트 등에 대해 책임을 진다
-** [[중앙일보 파티시에|https://news.joins.com/article/3935273]]
-
-
-= 초기 단계 및 중요 결정사항 =
-== 제과점의 타입은 무엇인가 ==
-* Bakery & Cafe, Cake & Cafe, Full Line + Berverage, etc. (see book)
+* [[특허정보넷|http://www.kipris.or.kr/khome/main.jsp]]: 상표, 상호명 등록 검색
