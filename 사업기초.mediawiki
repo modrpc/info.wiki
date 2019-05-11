@@ -1,9 +1,20 @@
 = 기초 정보 =
-* [[공무원 직급체계 | http://watchrabbit.tistory.com/200]]
 * [[행자부 생활공감지도 | http://www.gmap.go.kr]]
+** [[공무원 직급체계 | http://watchrabbit.tistory.com/200]]
 * '''[[자영업 나무위키|https://namu.wiki/w/%EC%9E%90%EC%98%81%EC%97%85]]'''
 * [[국가통계포털| http://www.kosis.kr]] ([[100대 지표|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]) 
 * '''[[서식]]'''
 * [[학술정보서비스| http://www.riss.kr]]
 * [[특허정보넷|http://www.kipris.or.kr/khome/main.jsp]]: 상표 등록 검색
 * [[인터넷 등기소|http://www.iros.go.kr/ifrontservlet?cmd=INSEWelcomeNseFrmC]]: 상호 등록 검색
+
+= 창업 절차 =
+* "경리회계에서 인사총무" 책 참고
+== 1. 사업의 형태 걸정 및 자본금 준비 ==
+== 2. 상호 등 기본사항 결정 ==
+== 3. 임대차 계약 ==
+== 4. 인허가 ==
+== 5. 사업자 등록 ==
+== 6. 사업용 계좌 개설 ==
+== 7. 신용카드 단말기 등 설치 ==
+== 8. 홈택스 회원가입 및 등록 ==
