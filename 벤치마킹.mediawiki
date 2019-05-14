@@ -1,6 +1,7 @@
 = 일반 =
 * [[Zoë Bakes|https://zoebakes.com/]]
 * [[제과점 문제 해결 방안|http://bakery-net.co.kr/2015/consulting/%EC%A0%9C%EA%B3%BC%EC%A0%90%20%EB%AC%B8%EC%A0%9C%20%ED%95%B4%EA%B2%B0%20%EB%B0%A9%EC%95%88.html]]
+* [[토탈 베이커리 시스템|http://www.tostembakery.com/web/home.php?go=brand_product&brand_num=49&ckattempt=1]]
 
 = 한국 =
 * [[제과점 위키|https://namu.wiki/w/%EC%A0%9C%EA%B3%BC%EC%A0%90]]
