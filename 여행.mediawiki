@@ -1,6 +1,6 @@
 = 서울 =
 * [[서울 라면 맛집|https://www.mangoplate.com/top_lists/3793_ramen_japanese]]
-* 맥주:  [[https://github.com/modrpc/money/blob/master/recipe/beer.jpg]]
+* 맥주:  [[https://github.com/modrpc/info/blob/master/recipe/beer.jpg]]
 
 = 전라도 =
 * 순천만 정원
