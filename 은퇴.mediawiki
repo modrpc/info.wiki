@@ -4,10 +4,11 @@
 * Social Security: 100K (1.3K/mo)
 * Vanguard: 1M (4K/mo)
 * Savings Account: 500K (1K/mo)
+* 부동산: 3M
 
 == 한국 ==
 * 투자: 1M (4K/mo)
-* 부동산: 5M (임대료: 20K/mo) 
+* 부동산: 8M (임대료: 20K/mo) 
 
 == Fixed income ==
 * 30K+/mo
