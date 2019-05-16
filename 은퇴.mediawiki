@@ -1,16 +1,17 @@
 = 은퇴 자산 =
 == 미국 ==
-* IRA: 400K ($1400/mo)
-* 401: 100K ($1300/mo)
-* Vanguard: 1M ($5000/mo)
-* Savings Account: 500K ($2000/mo)
+* IRA: 400K (1.5K/mo)
+* Social Security: 100K (1.3K/mo)
+* Vanguard: 1M (4K/mo)
+* Savings Account: 500K (1K/mo)
 
 == 한국 ==
-* 투자: 1M ($5000/mo)
-* 부동산: 5M (임대료: $20000/mo) 
+* 투자: 1M (4K/mo)
+* 부동산: 5M (임대료: 20K/mo) 
 
 == Fixed income ==
-* 매월 약 30K+
+* 30K+/mo
+** 세금/유지비용: 10K+
 
 = 주택 =
 == 미국 ==
