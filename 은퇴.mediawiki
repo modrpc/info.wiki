@@ -1,6 +1,6 @@
 = 은퇴 자산 =
 == 미국 ==
-* IRA: 400K (1.5K/mo)
+* IRA: 350K (1.5K/mo)
 * Social Security: 100K (1.3K/mo)
 * Vanguard: 1M (4K/mo)
 * Savings Account: 500K (1K/mo)
