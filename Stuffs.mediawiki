@@ -1,13 +1,13 @@
-= Overview =
+= General =
 * [[James Brand|https://thejamesbrand.com]]: Knives
 * [[Levenger|http://www.levenger.com]]
-* [[Hodinkee|https://www.hodinkee.com]]
-* [[Shinola Watches|https://www.shinola.com/mens/watches.html]]
 
 = Watches =
 * [[Rolex DateJust 36|https://www.rolex.com/watches/datejust/m126200-0004.html]]
 * [[IWC Pilot's Watch Automatic 36|https://www.iwc.com/us/en/watch-collections/pilot-watches/iw324008-pilot_s-watch-automatic-36.html]]
 * [[Grand Seiko Manual 37mm SBGW231|https://shop.hodinkee.com/products/grand-seiko-sbgw231?variant=12223312134219&utm_source=shopping-ads&utm_medium=google-pla&utm_campaign=pla-watch-grandseiko&gclid=CjwKCAjw2cTmBRAVEiwA8YMgzVeCs2faCPLme5hxRxuIQ4FXGJTWojmP-39-Xpe987foSDdc84jCRBoCHo4QAvD_BwE]]
+* [[Shinola Watches|https://www.shinola.com/mens/watches.html]]
+* [[Hodinkee|https://www.hodinkee.com]]
 
 = Computers =
 * [[Thinkpad x280|https://www.lenovo.com/us/en/laptops/thinkpad/thinkpad-x/ThinkPad-X280/p/22TP2TX2800]]
