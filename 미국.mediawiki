@@ -3,19 +3,6 @@
 * <u>'''[미주 중앙일보|http://www.koreadaily.com/index.html?branch=HOME]]'''</u>
 
 = Transfer Prep =
-== 미국 setup ==
-* '''자산관리'''
-** me:
-*** IRA: 25만불 (Fidelity): BoA/marcus account에 연결해 놓을것
-*** BoA: 2만불
-*** Marcus: 2만불
-*** Schwab: 2만불
-*** Social security: ??
-** hshim:
-*** checking account: 25만불 (citibank)
-*** savings account: 25만불 (amex bank)
-*** 투자: 100만불 (Vanguard)
-*** Social security: ??
 
 == 영주권 포기 vs 시민권 장단 ==
 * 시민권: 국적포기세, 부부간 증여/상속세, IRA/social-security, 혹 중간에 돌아갈 경우 (don't burn bridge)
