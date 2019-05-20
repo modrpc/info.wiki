@@ -31,47 +31,19 @@
 ** 협회가입, todo list
 
 
-= 경영 전략 =
-* max 대비 7-80%정도의 quality를 40-50%의 price로 제공
-
 = 기술 =
 * Reverse Engineering: 푸드 스캐너, 음식 성분 분석기
 ** SCIO: [https://www.consumerphysics.com/myscio/order]
 
-= 인테리어/외장 =
-* 바닥은 나무 마루로 바꿀것 (적어도 2층 만이라도) -- 진한 장미목 ([[참고|http://www.woodplanet.co.kr/news/newsview.php?ncode=1065596050404105]])
-** 이층은 고풍스러운 (전체 목포 구도심 컨셉) 분위기의 나무 탁자, 나무 기둥, 나무 카운터 등으로 바꿀 것
-** 고급 원목으로 만들어 잘 weather되도록
-** pinterest 빵집 인테리어 검색 [[예|https://www.pinterest.co.kr/qplaceinterior/%EB%B9%B5%EC%A7%91-%EC%9D%B8%ED%85%8C%EB%A6%AC%EC%96%B4/]], [[qplace|http://www.qplace.kr/]]
-* 빵 만드는 공장 공개/유리로 (Boudin 과 같은 식으로)
-* 미국/유럽식 인테리어 참고 (pinterest)
-* 테이블, 의자는 고급스럽지만, 단단한것
-* 커피 냄새
-* '''오사카 crab 처럼 일종의 빵모양 간판 (명물로)'''
-* '''또는 I got baked in San Francisco (Holmes Bakery) 와 같은 photo spot"
-* 2층 창가에 1인용 테이블
-* Wooden table -- see Yelp for USA burger houses (e.g. Konjoe burger, etc.)
 
-= 화장실 =
-* 화장실에는 수건대신 air dryer 설치
 
-= 사무실, 연구실, 개발실 =
-== 개발실 ==
-* 신제품 개발실: 도서, 잡지, 작은 오븐 구비
+
 
 = Competitive Advantage  =
 == 싸고 맛있게 ==
 * '''100% 짜리 최고가 될 필요는 없다'''
 * '''80% 정도의 고급품''', 그렇지만 reasonable price
 * 85C bakery 처럼 커피와 빵을 동시에; 커피도 최고의 맛일 필요는 없다
-
-== 제빵 신기술 ==
-* 빵을 신선하게 계속 나오도록 굽는 기법 연구
-** 주문받고 만드는 것은 가능한지?
-** 아니면 on-demand version과 regular sales version
-* 자동화 기술: 계란 자동으로 까는 기계, 기타 등등
-* 어떻게 빵을 신선하게/따뜻하게 유지할수 있는지
-* '''공장인력 2-3명 데리고 서울/일본/대만 견학'''
 
 == Logo ==
 * 좀 더 고급스러운 로고로 바꿀것
