@@ -1,8 +1,19 @@
-= Selling Houses =
+= General =
+== Selling Houses ==
 * [[Home Selling Process|https://www.bayareamarketreports.com/trend/home-selling-process]]
 
-= Buying Houses =
+== Buying Houses ==
 * [[Making and Accepting Offers|https://realestate.usnews.com/real-estate/articles/the-guide-to-making-and-accepting-an-offer-on-a-home]]
+
+
+
+== 주택 관련 세금 ==
+  State	  House   Property Tax    Income     Income tax
+  CA	  $500,000        0.80    $4,000     13.30	
+  HI	  $700,000        0.28    $1,960     11.00	
+  NY	  $1,000,000      1.90    $19,000     8.82	
+  TX	  $350,000        1.90    $6,650      0.00	
+  NJ	  $400,000        2.20    $8,800      8.97	
 
 = 은퇴 후 계획 =
 == 집 구입 ==
