@@ -1,6 +1,9 @@
 = General =
+== 영어 ==
 * '''[[usexpr|미국인이 많이 쓰는 500 문장]]'''
+== 한인 커뮤니티 ==
 * <u>'''[미주 중앙일보|http://www.koreadaily.com/index.html?branch=HOME]]'''</u>
+
 
 = Transfer Prep =
 
@@ -215,15 +218,3 @@
 
 == 자동차 ==
 * [[교통사고처리|http://www.koreadaily.com/news/read.asp?art_id=1474649]]
-
-== 한인 커뮤니티 정보 ==
-* [[Korea Daily|http://www.koreadaily.com]]
-
-== 주택 구입 ==
-* LA 근교: Irvine
-  State	  House   Property Tax    Income     Income tax
-  CA	  $500,000        0.80    $4,000     13.30	
-  HI	  $700,000        0.28    $1,960     11.00	
-  NY	  $1,000,000      1.90    $19,000     8.82	
-  TX	  $350,000        1.90    $6,650      0.00	
-  NJ	  $400,000        2.20    $8,800      8.97	
