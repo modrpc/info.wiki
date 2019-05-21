@@ -5,19 +5,6 @@
 
 = 한국 =
 * [[제과점 위키|https://namu.wiki/w/%EC%A0%9C%EA%B3%BC%EC%A0%90]]
-* 프랜차이즈
-** [[파리 바게트|https://www.paris.co.kr/main/index.jsp]]
-*** 카페 아다지오 커피: [[http://news.mk.co.kr/newsRead.php?no=109163&year=2015]]
-** 백미당: 롯데 지하 소프트 아이스크림
-** [[뚜레쥬르 갓 구운 빵 매대|https://news.joins.com/article/19973865]]
-** [[신사동 타르틴|https://news.joins.com/article/22332055]]
-* [[브래댄코 Breadn& Co.|http://www.breadnco.kr]]
-* [[이태원 오월의 종: 식사빵|http://www.nocutnews.co.kr/news/4651567]]
-* [[전국 제과점 15곳|https://1boon.kakao.com/mango/bakery]]
-* [[서울의 식빵 전문 맛집|https://www.huffingtonpost.kr/2017/02/16/story_n_14787414.html]]
-** 이촌동 교토마블: 딸기치즈 삼색식빵
-* <u>'''[[전국빵지도 1편|https://www.siksinhot.com/theme/magazine/1964]]'''</u> <u>'''[[전국빵지도 2편|https://www.siksinhot.com/theme/magazine/1958]]'''</u>
-[[https://github.com/modrpc/info/blob/master/pics/bakery-map.jpg]]
 
 == 지방 빵집 ==
 ** 목포 코롬방: [[https://www.siksinhot.com/P/264043]]
@@ -29,6 +16,26 @@
 == 카페 ==
 ** [[종로 익선동 동백양과점|https://m.blog.naver.com/PostView.nhn?blogId=young_irang&logNo=221174366527&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]
 ** [[분카샤 과일 샌드|https://m.blog.naver.com/PostView.nhn?blogId=cobalt521&logNo=221479869434&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]
+
+
+==  프랜차이즈 ==
+* [[파리 바게트|https://www.paris.co.kr/main/index.jsp]]
+** 카페 아다지오 커피: [[http://news.mk.co.kr/newsRead.php?no=109163&year=2015]]
+* 백미당: 롯데 지하 소프트 아이스크림
+* [[뚜레쥬르 갓 구운 빵 매대|https://news.joins.com/article/19973865]]
+* [[신사동 타르틴|https://news.joins.com/article/22332055]]
+* [[브래댄코 Breadn& Co.|http://www.breadnco.kr]]
+
+== 유명 아티산 빵집 ==
+* [[이태원 오월의 종: 식사빵|http://www.nocutnews.co.kr/news/4651567]]
+* [[서울의 식빵 전문 맛집|https://www.huffingtonpost.kr/2017/02/16/story_n_14787414.html]]
+** 이촌동 교토마블: 딸기치즈 삼색식빵
+
+== 전국 제과점 지도 ==
+* [[전국 제과점 15곳|https://1boon.kakao.com/mango/bakery]]
+* <u>'''[[전국빵지도 1편|https://www.siksinhot.com/theme/magazine/1964]]'''</u> <u>'''[[전국빵지도 2편|https://www.siksinhot.com/theme/magazine/1958]]'''</u>
+[[https://github.com/modrpc/info/blob/master/pics/bakery-map.jpg]]
+
 
 
 = 대만/홍콩 =
