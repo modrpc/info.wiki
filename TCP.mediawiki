@@ -1,2 +1,2 @@
 = Basics =
-* [[Thttp://packetlife.net/blog/2010/jun/7/understanding-tcp-sequence-acknowledgment-numbers/|CP sequence and acknowledge numbers]]
+* [[http://packetlife.net/blog/2010/jun/7/understanding-tcp-sequence-acknowledgment-numbers/|TCP sequence and acknowledge numbers]]
