@@ -8,7 +8,6 @@
 == 부동산 관련법 ==
 * '''[[생활법령: 부동산/임대차|http://easylaw.go.kr/CSP/CsmSortRetrieveLst.laf?sortType=cate&csmAstSeq=3]]'''
 
-
 == 인허가 진단 ==
 * [[http://www.gmap.go.kr/tcportal/lds/ldsMainPage.do]]
 
@@ -26,6 +25,11 @@
 ** <u>[[원포인트레슨|http://realty.chosun.com/svc/list_in/list.html?catid=12]]</u>
 * [[한경 부동산|http://land.hankyung.com/]]
 * [[부동산 세금 완전정복|http://news.bizwatch.co.kr/issuewatch/more/516]]
+
+= 부동산 투자 기초 =
+== 도서: 부자들만 아는 부동산 시장의 법칙 ==
+* "경제력이 있는 통근 사람들이 선호하는 지역의 집"을 사라
+** Murano는 경제력이 되는 40대 이상의 engineer가 선호하는 house가 아니고 townhome임; 또 도로에 인접
 
 
 
