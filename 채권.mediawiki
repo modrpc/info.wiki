@@ -2,6 +2,8 @@
 * [[TreasuryDirect.gov|https://www.treasurydirect.gov]]
 ** [[Daily treasury yield curve rates|https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yieldYear&year=2018]]
 
+* [[Fidelity: Bond Prices, Rates, and Yields|https://www.fidelity.com/learning-center/investment-products/fixed-income-bonds/bond-prices-rates-yields]]
+
 == 채권이 바람직한지 판단하는 법 ==
 === 단계 1: 채권 기본 정보 파악 ===
 ====  Face value 확인 ====
