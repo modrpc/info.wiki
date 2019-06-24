@@ -2,7 +2,10 @@
 * [[James Brand|https://thejamesbrand.com]]: Knives
 * [[Levenger|http://www.levenger.com]]
 
-= Watches =
+
+= 의류, 장신구 =
+== Clothes ==
+== Watches ==
 * '''[[Rolex DateJust 36|https://www.rolex.com/watches/datejust/m126200-0004.html]]'''
 * '''[[IWC Pilot's Watch Automatic 36|https://www.iwc.com/us/en/watch-collections/pilot-watches/iw324008-pilot_s-watch-automatic-36.html]]'''
 * [[Grand Seiko Manual 37mm SBGW231|https://shop.hodinkee.com/products/grand-seiko-sbgw231?variant=12223312134219&utm_source=shopping-ads&utm_medium=google-pla&utm_campaign=pla-watch-grandseiko&gclid=CjwKCAjw2cTmBRAVEiwA8YMgzVeCs2faCPLme5hxRxuIQ4FXGJTWojmP-39-Xpe987foSDdc84jCRBoCHo4QAvD_BwE]]
@@ -11,23 +14,35 @@
 * [[Shinola Watches|https://www.shinola.com/mens/watches.html]]
 * [[Hodinkee|https://www.hodinkee.com]]
 
-= Shoes =
+== Shoes ==
 * [[Loake Gable|https://www.loake.co.uk/gable.html]]
 * [[Thursday Boots Statesman|https://thursdayboots.com/products/mens-shoe-statesman-natural?collection=mens-shoes]]
 
-= Luggages =
+= 가방 =
+== Luggages ==
 * [[Thule Revolve Luggage|https://www.thule.com/en-us/us/luggage/thule-revolve-collection]]
 
-= Bags =
+== Bags ==
 * [[REI RoadTripper Duffel 40L|https://www.rei.com/product/124504/rei-co-op-roadtripper-duffel-40l]]
 * [[REI Stuff Travel Duffel 30L|https://www.rei.com/product/137644/rei-co-op-stuff-travel-duffel-30l]]
 * [[REI Ruckpack 18|https://www.rei.com/product/118789/rei-co-op-ruckpack-18-pack]]
 * [[Osprey Siskin 8|https://www.youtube.com/watch?v=ulCMUwiGxfM]]
 
+= 전자기기 =
+== 데스크탑 ==
 
-= Computers =
+== 랩탑 ==
 * [[Thinkpad x280|https://www.lenovo.com/us/en/laptops/thinkpad/thinkpad-x/ThinkPad-X280/p/22TP2TX2800]]
 * [[MacBook Pro 13"|https://www.apple.com/shop/buy-mac/macbook-pro/13-inch-space-gray-256gb-2.3ghz-quad-core]]
+=== 기존 랩탑 ===
+* Thinkpad x220
+* Thinkpad t430s
+* Macbook Pro 13": 제원 Cornell Political Union
 
-= Cars =
+= 자동차 =
+== 한국 ==
+* 기아 소렌토 또는 현대 산타페
+* Audo Q5 or Q7
+
+== 미국 ==
 * [[Porsche 911|https://www.porsche.com/usa/models/911/]]
