@@ -54,12 +54,13 @@
 |-
 | colspan="2" | MacBook Pro 13" (Silver): Cornell Daily Sun 
 |-
-!colspan="3" | Computers, Electronics
+!colspan="3" | Cars
 |-
-| rowspan="3"| Cars
-| rowspan="2" style="width=30%; text-align:right;"| 한국
+| rowspan="2"| 한국
+| rowspan="1" style="width=30%; text-align:right;"| 목포
 | colspan="2" | 기아 소렌토 or 현대 산타페
 |-
+| rowspan="1" style="width=30%; text-align:right;"| 서울
 | colspan="2" | Audi Q5
 |-
 | rowspan="1" style="width=30%; text-align:right;"| 미국
