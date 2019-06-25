@@ -1,6 +1,5 @@
 = Stuffs =
 
-
 {| class="wikitable"
 !colspan="3" | Clothing, Shoes, Accessories
 |-
@@ -16,53 +15,14 @@
 | colspan="2" |  [[Breitling Transocean 38|https://www.watchmaxx.com/breitling-watch-a4531012-g751-437x?utm_source=google&utm_medium=cse&utm_term=A4531012/G751-437X&gclid=CjwKEAjwlujnBRDl2teOp_veulQSJAC5bHgtZcafrpy_WtBNxyBsemIZkfaPreWCgXBF-JzPEHklFhoC7P_w_wcB]]
 |-
 | rowspan="3"| Bags
-| style="text-align:right;" | Luggages 
+| rowspan="1" style="width=30%; text-align:right;"| Luggages
 | [[Thule Revolve Luggage|https://www.thule.com/en-us/us/luggage/thule-revolve-collection]]
 |-
-| style="text-align:right;" | rowspan="2" | Duffels 
-| [[REI RoadTripper Duffel 40L|https://www.rei.com/product/124504/rei-co-op-roadtripper-duffel-40l]]
+| rowspan="2" style="width=30%; text-align:right;"| Duffels
+| colspan="2" | [[REI RoadTripper Duffel 40L|https://www.rei.com/product/124504/rei-co-op-roadtripper-duffel-40l]]
 |-
-| style="text-align:right;" | 
-| [[REI Stuff Travel Duffel 30L|https://www.rei.com/product/137644/rei-co-op-stuff-travel-duffel-30l]]
+| colspan="2" | [[REI Stuff Travel Duffel 30L|https://www.rei.com/product/137644/rei-co-op-stuff-travel-duffel-30l]]
 |-
-| style="text-align:right;" | 판매관리
-| [[마케팅]], [[판매관리]], [[서비스관리]]
-|-
-| style="text-align:right;color:green;" | 인사총무
-| [[인사]], [[총무]], [[건물관리]], [[안전관리]], [[위생관리]]
-|-
-| style="text-align:right;"|[[회계]]
-| colspan="2" | [[재무회계]], [[관리회계]], [[원가회계]], [[세무회계]] ('''[[세금]]''')
-|-
-!colspan="3" | 투자
-|- 
-| style="text-align:right;" | Background
-| colspan="2" | [[수학기초]], [[경제기초]], '''[[재무기초]]''', [[투자기초]]
-|-
-| style="text-align:right;" | Investing 
-| colspan="2" |  '''[[Quant]]''', '''[[주식]]''', [[채권]], [[부동산]], [[옵션]], [[스왑]], [[선물]]
-|-
-!colspan="3" | 기타
-|-
-| rowspan="3" | Life
-| style="text-align:right;color:green;" | [[미국]]
-| [[미국주택|주택]], [[은퇴]]
-|-
-| style="text-align:right;color:green;" | 한국
-| [[여행]], [[항해]], [[음악]], [[일본어]]
-|-
-| style="text-align:right;color:green;" | 기타
-| [[음식]], [[건강]], <u>[[Stuffs]]</u>
-|-
-| rowspan="3" | Laws
-| style="text-align:right;color:green;" | 공법 
-| [[헌법]], [[행정법]], [[형법]], 절차법 ([[형사소송법]], [[행정소송법]], [[민사소송법]])
-|- 
-| style="text-align:right;color:green;" | 사법 
-| '''[[민법]]''', '''[[상법]]'''
-|-
-| style="text-align:right;color:green;" | 사회법 
-| [[노동법]], [[경제법]], [[사회보장법]]
 |}
 
 
