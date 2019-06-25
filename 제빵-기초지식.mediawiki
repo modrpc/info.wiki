@@ -64,10 +64,10 @@
 | [[카놀라]] 
 |-
 | style="width=30%; text-align:right;"| Flaky Pastry
-| [[스콘]] 
+|   
 |-
-| style="width=30%; text-align:right;"| Puff Pastry
-| [[딤섬 디저트]] 
+| style="width=30%; text-align:right;"| Puff Pastry (pâte feuilletée)
+| [[크로아상]], [[Viennoiserie]] 
 |-
 |}
 
