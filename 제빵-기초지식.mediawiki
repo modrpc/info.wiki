@@ -2,7 +2,7 @@
 * <u>[[List of Baked Goods|https://en.wikipedia.org/wiki/List_of_baked_goods]]</u>
 ** Buscuit
 ** [[Bread|https://en.wikipedia.org/wiki/List_of_breads]]: Bagel, [[Bread roll|https://en.wikipedia.org/wiki/List_of_bread_rolls|Bread roll]], [[Bun|https://en.wikipedia.org/wiki/List_of_buns]], Flatbread, Muffin
-** [[Pastry|https://en.wikipedia.org/wiki/List_of_pastries]]:
+** [[Pastry|https://en.wikipedia.org/wiki/List_of_pastries]]
 ** [[Viennoiserie|https://en.wikipedia.org/wiki/Viennoiserie]]
 ** [[Pies, Tarts, and Flans|https://en.wikipedia.org/wiki/List_of_pies,_tarts_and_flans]]
 * [[빵종류 위키|https://namu.wiki/w/%EB%B9%B5/%EC%A2%85%EB%A5%98]]
@@ -51,6 +51,24 @@
 |-
 | style="width=30%; text-align:right;"| 독일 
 | [[프레첼]] 
+|-
+!colspan="2" | [[Pastry]]
+|-
+| style="width=30%; text-align:right;"| Shortcrust Pastry
+| 
+|-
+| style="width=30%; text-align:right;"| Filo Pastry 
+|   
+|-
+| style="width=30%; text-align:right;"| Choux Pastry 
+| [[카놀라]] 
+|-
+| style="width=30%; text-align:right;"| Flaky Pastry
+| [[스콘]] 
+|-
+| style="width=30%; text-align:right;"| Puff Pastry
+| [[딤섬 디저트]] 
+|-
 |}
 
 
