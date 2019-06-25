@@ -7,7 +7,9 @@
 ** Osprey Stratos 34L
 *** Eagle Creek Shoe Bag: OluKai Sandal
 *** Eagle Creek Clean/Dirty Pack: Underwear/Socks
-*** Eagle Creek Toiletry Kit: Marvis Toothpaste, Tweezerman, Soap, Gillette Razor, Oral-B Toothbrush, Small perfume
+*** Eagle Creek Toiletry Kit:
+**** Marvis Toothpaste, Tweezerman, Soap, Gillette Razor, Oral-B Toothbrush, Small perfume
+**** Squadron sanding stick
 *** Laundry Bags: Clean bags
 ** Osprey Sispack 12L (Optional)
 *** Or, bring Matador Packable DayLite 16L (Indigo)
