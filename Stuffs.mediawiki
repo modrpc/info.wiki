@@ -53,16 +53,19 @@
 | colspan="2" | Thinkpad t430s
 |-
 | colspan="2" | MacBook Pro 13" (Silver): Cornell Daily Sun 
+|-
+!colspan="3" | Computers, Electronics
+|-
+| rowspan="3"| Cars
+| rowspan="2" style="width=30%; text-align:right;"| 한국
+| colspan="2" | 기아 소렌토 or 현대 산타페
+|-
+| colspan="2" | Audi Q5
+|-
+| rowspan="1" style="width=30%; text-align:right;"| 미국
+| colspan="2" | [[Porsche 911|https://www.porsche.com/usa/models/911/]]
 |}
 
-== 랩탑 ==
-* 
-* 
-
-=== 기존 랩탑 ===
-* Thinkpad x220
-* Thinkpad t430s
-* Macbook Pro 13": 제원 Cornell Political Union
 
 = 자동차 =
 == 한국 ==
@@ -70,4 +73,4 @@
 * Audo Q5 or Q7
 
 == 미국 ==
-* [[Porsche 911|https://www.porsche.com/usa/models/911/]]
+* 
