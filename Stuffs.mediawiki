@@ -15,9 +15,15 @@
 |-
 | colspan="2" |  [[Breitling Transocean 38|https://www.watchmaxx.com/breitling-watch-a4531012-g751-437x?utm_source=google&utm_medium=cse&utm_term=A4531012/G751-437X&gclid=CjwKEAjwlujnBRDl2teOp_veulQSJAC5bHgtZcafrpy_WtBNxyBsemIZkfaPreWCgXBF-JzPEHklFhoC7P_w_wcB]]
 |-
-| rowspan="4"| [[Management]]
-| style="text-align:right;" | 생산관리
-| [[자재관리]], [[품질관리]], [[공장관리]], [[원가관리]]
+| rowspan="3"| Bags
+| style="text-align:right;" | Luggages 
+| [[Thule Revolve Luggage|https://www.thule.com/en-us/us/luggage/thule-revolve-collection]]
+|-
+| style="text-align:right;" | Duffels 
+| [[REI RoadTripper Duffel 40L|https://www.rei.com/product/124504/rei-co-op-roadtripper-duffel-40l]]
+|-
+| style="text-align:right;" | Duffels 
+| [[REI Stuff Travel Duffel 30L|https://www.rei.com/product/137644/rei-co-op-stuff-travel-duffel-30l]]
 |-
 | style="text-align:right;" | 판매관리
 | [[마케팅]], [[판매관리]], [[서비스관리]]
