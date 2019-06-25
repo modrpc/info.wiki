@@ -2,6 +2,11 @@
 
 {| class="wikitable"
 !colspan="3" | Clothing, Shoes, Accessories
+| rowspan="2" style="width=30%; text-align:right;"| Shoes
+| rowspan="2" style="width=30%; text-align:right;"| Oxfords
+| colspan="2" | [[Loake Gable|https://www.loake.co.uk/gable.html]]
+|-
+| colspan="2" | [[Thursday Boots Statesman|https://thursdayboots.com/products/mens-shoe-statesman-natural?collection=mens-shoes]]
 |-
 | rowspan="5" style="width=30%; text-align:right;"| Watches
 | colspan="2" | '''[[Rolex DateJust 36|https://www.rolex.com/watches/datejust/m126200-0004.html]]'''
