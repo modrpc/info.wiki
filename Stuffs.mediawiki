@@ -2,6 +2,7 @@
 
 {| class="wikitable"
 !colspan="3" | Clothing, Shoes, Accessories
+|-
 | rowspan="2" style="width=30%; text-align:right;"| Shoes
 | rowspan="2" style="width=30%; text-align:right;"| Oxfords
 | colspan="2" | [[Loake Gable|https://www.loake.co.uk/gable.html]]
