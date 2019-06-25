@@ -57,7 +57,7 @@
 |-
 !colspan="3" | Cars
 |-
-| rowspan="2" style="width=30%; text-align:right;"| 한국
+| rowspan="3" style="width=30%; text-align:right;"| 한국
 | rowspan="2" style="width=30%; text-align:right;"| 목포
 | colspan="2" | 현대 산타페 또는 기아 소렌토
 |-
