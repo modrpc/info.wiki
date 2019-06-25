@@ -53,18 +53,6 @@
 | colspan="2" | Thinkpad t430s
 |-
 | colspan="2" | MacBook Pro 13" (Silver): Cornell Daily Sun 
-|-
-!colspan="3" | Cars
-|-
-| rowspan="2"| 한국
-| | 목포
-| colspan="2" | 기아 소렌토 or 현대 산타페
-|-
-| | 서울
-| colspan="2" | Audi Q5
-|-
-| | 미국
-| colspan="2" | [[Porsche 911|https://www.porsche.com/usa/models/911/]]
 |}
 
 
