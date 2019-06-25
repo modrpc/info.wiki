@@ -1,5 +1,10 @@
-= Stuffs =
+= General =
+* [[James Brand|https://thejamesbrand.com]]: Knives
+* [[Levenger|http://www.levenger.com]]
+* [[Hodinkee|https://www.hodinkee.com]]
+* [[Shinola|https://www.shinola.com/mens/watches.html]]
 
+= Stuffs =
 {| class="wikitable"
 !colspan="3" | Clothing, Shoes, Accessories
 |-
@@ -29,48 +34,30 @@
 |-
 | colspan="2" | [[REI Stuff Travel Duffel 30L|https://www.rei.com/product/137644/rei-co-op-stuff-travel-duffel-30l]]
 |-
+| rowspan="2" style="width=30%; text-align:right;"| Backpacks
+| colspan="2" | [[Osprey Siskin 12|https://www.youtube.com/watch?v=ulCMUwiGxfM]]
+|-
+| colspan="2" | [[Matador Packable DL16 (Indigo)|http://www.ambyuk.com/shop/shopdetail.html?branduid=1104834&xcode=404&mcode=468&scode=&special=2&GfDT=aG13WA%3D%3D]]
+|-
+!colspan="3" | Computers, Electronics
+|-
+| rowspan="5"| Laptops
+| rowspan="2" style="width=30%; text-align:right;"| Buy
+| colspan="2" | [[Thinkpad x280|https://www.lenovo.com/us/en/laptops/thinkpad/thinkpad-x/ThinkPad-X280/p/22TP2TX2800]] or [[x390|https://www.lenovo.com/us/en/laptops/thinkpad/thinkpad-x/X390/p/22TP2TX3900?gclid=Cj0KCQjwjMfoBRDDARIsAMUjNZoXflCN_jHQKbGfboycQMVPh7et9mjaQ341UpoEZ7uCC_kGDHvJL_4aAvbWEALw_wcB&cid=us:sem|se|google|653655334488|ThinkPad+x390|IIP_NX_ThinkPad+-+X+Series|205167824&kw=thinkpad%20x390&adid=353207234866&addisttype=g&ef_id=Cj0KCQjwjMfoBRDDARIsAMUjNZoXflCN_jHQKbGfboycQMVPh7et9mjaQ341UpoEZ7uCC_kGDHvJL_4aAvbWEALw_wcB:G:s&s_kwcid=AL!4030!3!353207234866!e!!g!!thinkpad%20x390]]
+|-
+| colspan="2" | [[MacBook Pro 13"|https://www.apple.com/shop/buy-mac/macbook-pro/13-inch-space-gray-256gb-2.3ghz-quad-core]]
+|-
+| rowspan="3" style="width=30%; text-align:right;"| Own
+| colspan="2" | Thinkpad x220 
+|-
+| colspan="2" | Thinkpad t430s
+|-
+| colspan="2" | MacBook Pro 13" (Silver): Cornell Daily Sun 
 |}
 
-
-
-
-* [[James Brand|https://thejamesbrand.com]]: Knives
-* [[Levenger|http://www.levenger.com]]
-* [[Hodinkee|https://www.hodinkee.com]]
-* [[Shinola|https://www.shinola.com/mens/watches.html]]
-
-
-= 의류, 장신구 =
-== Clothes ==
-== Watches ==
-* '''[[Rolex DateJust 36|https://www.rolex.com/watches/datejust/m126200-0004.html]]'''
-* '''[[IWC Pilot's Watch Automatic 36|https://www.iwc.com/us/en/watch-collections/pilot-watches/iw324008-pilot_s-watch-automatic-36.html]]'''
-* [[Grand Seiko Manual 37mm SBGW231|https://shop.hodinkee.com/products/grand-seiko-sbgw231?variant=12223312134219&utm_source=shopping-ads&utm_medium=google-pla&utm_campaign=pla-watch-grandseiko&gclid=CjwKCAjw2cTmBRAVEiwA8YMgzVeCs2faCPLme5hxRxuIQ4FXGJTWojmP-39-Xpe987foSDdc84jCRBoCHo4QAvD_BwE]]
-* [[Breitling SuperOcean II 36|https://www.youtube.com/watch?v=mBKzVX5GCQQ]]
-* [[Breitling Transocean 38|https://www.watchmaxx.com/breitling-watch-a4531012-g751-437x?utm_source=google&utm_medium=cse&utm_term=A4531012/G751-437X&gclid=CjwKEAjwlujnBRDl2teOp_veulQSJAC5bHgtZcafrpy_WtBNxyBsemIZkfaPreWCgXBF-JzPEHklFhoC7P_w_wcB]]
-* [[Timex Navi Ocean 38mm|https://www.timex.com/navi-ocean-38mm-fabric-strap-watch/TW2T40800LG.html?gclid=Cj0KCQjw6cHoBRDdARIsADiTTzbtCd6gP3g_5yTOx8BccjpsXpJsGZ4-im6fkyH9VfvRTsuBDdtROVwaAsLGEALw_wcB]]
-
-== Shoes ==
-* [[Loake Gable|https://www.loake.co.uk/gable.html]]
-* [[Thursday Boots Statesman|https://thursdayboots.com/products/mens-shoe-statesman-natural?collection=mens-shoes]]
-
-= 가방 =
-== Luggages ==
-* [[Thule Revolve Luggage|https://www.thule.com/en-us/us/luggage/thule-revolve-collection]]
-
-== Bags ==
-* [[REI RoadTripper Duffel 40L|https://www.rei.com/product/124504/rei-co-op-roadtripper-duffel-40l]]
-* [[REI Stuff Travel Duffel 30L|https://www.rei.com/product/137644/rei-co-op-stuff-travel-duffel-30l]]
-* [[Osprey Siskin 12|https://www.youtube.com/watch?v=ulCMUwiGxfM]]
-* [[Matador Packable DL16 (Indigo)|http://www.ambyuk.com/shop/shopdetail.html?branduid=1104834&xcode=404&mcode=468&scode=&special=2&GfDT=aG13WA%3D%3D]]
-
-= 전자기기 =
-== 데스크탑 ==
-* HP Envy Linux Box
-
 == 랩탑 ==
-* [[Thinkpad x280|https://www.lenovo.com/us/en/laptops/thinkpad/thinkpad-x/ThinkPad-X280/p/22TP2TX2800]] or [[x390|https://www.lenovo.com/us/en/laptops/thinkpad/thinkpad-x/X390/p/22TP2TX3900?gclid=Cj0KCQjwjMfoBRDDARIsAMUjNZoXflCN_jHQKbGfboycQMVPh7et9mjaQ341UpoEZ7uCC_kGDHvJL_4aAvbWEALw_wcB&cid=us:sem|se|google|653655334488|ThinkPad+x390|IIP_NX_ThinkPad+-+X+Series|205167824&kw=thinkpad%20x390&adid=353207234866&addisttype=g&ef_id=Cj0KCQjwjMfoBRDDARIsAMUjNZoXflCN_jHQKbGfboycQMVPh7et9mjaQ341UpoEZ7uCC_kGDHvJL_4aAvbWEALw_wcB:G:s&s_kwcid=AL!4030!3!353207234866!e!!g!!thinkpad%20x390]]
-* [[MacBook Pro 13"|https://www.apple.com/shop/buy-mac/macbook-pro/13-inch-space-gray-256gb-2.3ghz-quad-core]]
+* 
+* 
 
 === 기존 랩탑 ===
 * Thinkpad x220
