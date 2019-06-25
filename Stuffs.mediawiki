@@ -6,6 +6,7 @@
 |-
 | rowspan="4" style="width=30%; text-align:right;"| Watches
 | colspan="2" | '''[[Rolex DateJust 36|https://www.rolex.com/watches/datejust/m126200-0004.html]]'''
+|-
 | colspan="2" | '''[[IWC Pilot's Watch Automatic 36|https://www.iwc.com/us/en/watch-collections/pilot-watches/iw324008-pilot_s-watch-automatic-36.html]]'''
 |-
 | rowspan="4"| [[Management]]
