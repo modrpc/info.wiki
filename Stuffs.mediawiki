@@ -19,10 +19,10 @@
 | style="text-align:right;" | Luggages 
 | [[Thule Revolve Luggage|https://www.thule.com/en-us/us/luggage/thule-revolve-collection]]
 |-
-| style="text-align:right;" | Duffels 
+| style="text-align:right;" | rowspen="2" | Duffels 
 | [[REI RoadTripper Duffel 40L|https://www.rei.com/product/124504/rei-co-op-roadtripper-duffel-40l]]
 |-
-| style="text-align:right;" | Duffels 
+| style="text-align:right;" | 
 | [[REI Stuff Travel Duffel 30L|https://www.rei.com/product/137644/rei-co-op-stuff-travel-duffel-30l]]
 |-
 | style="text-align:right;" | 판매관리
