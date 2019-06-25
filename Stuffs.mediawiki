@@ -6,15 +6,16 @@
 
 = Stuffs =
 {| class="wikitable"
-!colspan="3" | Clothing, Shoes, Accessories
+!colspan="3" | Shoes
 |-
-| rowspan="2" style="width=30%; text-align:right;"| Shoes
 | rowspan="2" style="width=30%; text-align:right;"| Oxfords
 | colspan="2" | [[Loake Gable|https://www.loake.co.uk/gable.html]]
 |-
 | colspan="2" | [[Thursday Boots Statesman|https://thursdayboots.com/products/mens-shoe-statesman-natural?collection=mens-shoes]]
 |-
-| rowspan="5" style="width=30%; text-align:right;"| Watches
+!colspan="3" | Watches
+|-
+| rowspan="5" style="width=30%; text-align:right;"| Mechanical
 | colspan="2" | '''[[Rolex DateJust 36|https://www.rolex.com/watches/datejust/m126200-0004.html]]'''
 |-
 | colspan="2" | '''[[IWC Pilot's Watch Automatic 36|https://www.iwc.com/us/en/watch-collections/pilot-watches/iw324008-pilot_s-watch-automatic-36.html]]'''
