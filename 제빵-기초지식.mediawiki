@@ -90,3 +90,17 @@
 ** 중력분 (중간질밀): 조금 딱딱함; 국내산 밀 => 우동
 ** 박력분 (연질밀): 단백질 함유량이 적고 입자가 부드러움; 캐나다산 => 케이크/과자
 ** 듀럼가루 (듀럼밀): 딱딱한 밀; 마카로니, 스파게티 전용; 최근에는 빵에 사용
+
+= 제빵 순서 =
+== Mise en Place ==
+== Mixing ==
+== Primary Fermentation ==
+== Punching Down ==
+== Dividing ==
+== Rounding ==
+== Benching ==
+== Shaping and Panning ==
+== Proofing ==
+== Baking ==
+== Cooling ==
+== Storing ==
