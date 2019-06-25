@@ -53,7 +53,7 @@
 |-
 | colspan="2" | Thinkpad t430s
 |-
-| colspan="2" | MacBook Pro 13" (Silver): Cornell Daily Sun
+| colspan="2" | MacBook Pro 13" (Silver)  Cornell Daily Sun
 !colspan="3" | Cars
 |-
 | rowspan="2" style="width=30%; text-align:right;"| 한국
