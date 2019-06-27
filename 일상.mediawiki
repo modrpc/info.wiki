@@ -12,3 +12,9 @@
 === 운동 ===
 * 유달산 등반
 * Gym/Sauna
+
+== 목표 ==
+=== CS 책 집필 ===
+* CS principles
+
+=== iPhone/Android App ===
