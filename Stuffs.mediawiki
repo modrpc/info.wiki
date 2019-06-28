@@ -36,10 +36,12 @@
 |-
 | colspan="2" | [[REI Stuff Travel Duffel 30L|https://www.rei.com/product/137644/rei-co-op-stuff-travel-duffel-30l]]
 |-
-| rowspan="2" style="width=30%; text-align:right;"| Backpacks
+| rowspan="3" style="width=30%; text-align:right;"| Backpacks
 | colspan="2" | [[Osprey Siskin 12|https://www.youtube.com/watch?v=ulCMUwiGxfM]]
 |-
 | colspan="2" | [[Matador Packable DL16 (Indigo)|http://www.ambyuk.com/shop/shopdetail.html?branduid=1104834&xcode=404&mcode=468&scode=&special=2&GfDT=aG13WA%3D%3D]]
+|-
+| colspan="2" | [[Matador Beast 28|https://www.moosejaw.com/product/matador-beast-28l-backpack_10367579]]
 |-
 !colspan="3" | Laptops
 |-
