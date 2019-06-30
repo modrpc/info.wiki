@@ -5,11 +5,15 @@
 == 자영업 ==
 * '''[[자영업 나무위키|https://namu.wiki/w/%EC%9E%90%EC%98%81%EC%97%85]]'''
 
+== 회사법 ==
+* [[회사의 종류|http://blog.naver.com/PostView.nhn?blogId=kcgs2002&logNo=120203757457]]
+
 == 기타 정보 ==
 * [[행자부 생활공감지도 | http://www.gmap.go.kr]]
 * [[특허정보넷|http://www.kipris.or.kr/khome/main.jsp]]: 상표 등록 검색
 * [[인터넷 등기소|http://www.iros.go.kr/ifrontservlet?cmd=INSEWelcomeNseFrmC]]: 상호 등록 검색
 ** [[공무원 직급체계 | http://watchrabbit.tistory.com/200]]
+
 
 == 서식 ==
 * '''[[서식]]'''
