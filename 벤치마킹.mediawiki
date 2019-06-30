@@ -41,11 +41,6 @@
 * [[신사동 타르틴|https://news.joins.com/article/22332055]]
 * [[브래댄코 Breadn& Co.|http://www.breadnco.kr]]
 
-== 전국 제과점 지도 ==
-* [[전국 제과점 15곳|https://1boon.kakao.com/mango/bakery]]
-* <u>'''[[전국빵지도 1편|https://www.siksinhot.com/theme/magazine/1964]]'''</u> <u>'''[[전국빵지도 2편|https://www.siksinhot.com/theme/magazine/1958]]'''</u>
-[[https://github.com/modrpc/info/blob/master/pics/bakery-map.jpg]]
-
 
 
 = 대만/홍콩 =
@@ -161,3 +156,10 @@
 
 = 중동 =
 * [[Kanafeh|https://en.wikipedia.org/wiki/Kanafeh]]
+
+
+
+= 전국 제과점 지도 =
+* [[전국 제과점 15곳|https://1boon.kakao.com/mango/bakery]]
+* <u>'''[[전국빵지도 1편|https://www.siksinhot.com/theme/magazine/1964]]'''</u> <u>'''[[전국빵지도 2편|https://www.siksinhot.com/theme/magazine/1958]]'''</u>
+[[https://github.com/modrpc/info/blob/master/pics/bakery-map.jpg]]
