@@ -25,22 +25,9 @@
 *** [[사업용 신용카드 국세청 (hometax) 등록|https://m.blog.naver.com/PostView.nhn?blogId=jindong1982&logNo=220741774303&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]
 *** [[마일리지에 좋은 카드|http://blog.naver.com/PostView.nhn?blogId=jccman&logNo=221465301664&categoryNo=0&parentCategoryNo=0&viewDate=&currentPage=1&postListTopCurrentPage=1&from=postView]]
 
-== 행정 ==
+== 행정/세금 ==
 * '''사업자 등록'''
-
-== 세금 ==
 * 홈택스 계좌 열기
-
-== 사업장 ==
-=== 기초 setup ===
-* 신용카드 거래기
-* 금전등록기
-
-=== 인테리어 ===
-* LED 화면
-
-== 자재 ==
-=== 거래처 ===
 
 == 인사 ==
 === 인사정보 setup ===
@@ -49,3 +36,16 @@
 
 === 4대보험 ===
 * [[개인사업자 4대보험|https://m.blog.naver.com/PostView.nhn?blogId=liigiok&logNo=220932746937&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]:  [[blog|http://blog.naver.com/PostView.nhn?blogId=igo2001&logNo=221107044922]]
+
+
+= 사업장 =
+== 기초 setup ==
+* 신용카드 거래기
+* 금전등록기
+
+== 인테리어 ==
+* LED 화면
+
+== 자재 ==
+=== 거래처 ===
+
