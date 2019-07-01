@@ -23,9 +23,14 @@
 
 == 사업장 ==
 === 인테리어 ===
+
 == 자재 ==
 === 거래처 ===
+
 == 인사 ==
 === 인사정보 setup ===
+* 매장
+* 공장
+
 === 4대보험 ===
 * [[개인사업자 4대보험|https://m.blog.naver.com/PostView.nhn?blogId=liigiok&logNo=220932746937&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]:  [[blog|http://blog.naver.com/PostView.nhn?blogId=igo2001&logNo=221107044922]]
