@@ -35,8 +35,8 @@
 
 == 인사 ==
 === 인사정보 setup ===
-* 매장 직원
-* 공장 직원
+* 매장 직원: 이모님, 세영씨 처, etc
+* 공장 직원: 세영씨, 원석이 아들, etc
 
 === 4대보험 ===
 * [[개인사업자 4대보험|https://m.blog.naver.com/PostView.nhn?blogId=liigiok&logNo=220932746937&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]:  [[blog|http://blog.naver.com/PostView.nhn?blogId=igo2001&logNo=221107044922]]
