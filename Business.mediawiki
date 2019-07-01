@@ -29,7 +29,7 @@
 |-
 | rowspan="3" | Life
 | style="text-align:right;color:green;" | [[미국]]
-| [[미국주택|주택]], [[은퇴]], [[B2K]], [[KSETUP]]
+| [[미국주택|주택]], [[은퇴]], [[B2K]], [[KSETUP]], [[KBOOST]]
 |-
 | style="text-align:right;color:green;" | 한국
 | [[일상]], [[여행]], [[항해]], [[음악]], [[일본어]]
