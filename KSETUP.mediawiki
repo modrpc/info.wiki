@@ -44,7 +44,7 @@
 = 사업장 =
 == 기초 setup ==
 * 신용카드단말기: [[blog a-to-z|http://blog.naver.com/PostView.nhn?blogId=mukong76&logNo=221217941872]]
-* 금전등록기
+** 포스시스템: [[#1|http://blog.daum.net/_blog/photoList.do?blogid=0pob8]], [[#2|http://www.firstdatacardpos.co.kr/]]
 
 == 인테리어 ==
 * LED 화면
