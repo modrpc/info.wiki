@@ -41,6 +41,8 @@
 === 4대보험 ===
 * [[개인사업자 4대보험|https://m.blog.naver.com/PostView.nhn?blogId=liigiok&logNo=220932746937&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]:  [[blog|http://blog.naver.com/PostView.nhn?blogId=igo2001&logNo=221107044922]]
 
+=== 웹사이트 ===
+* 웹사이트 개설 
 
 = 사업장 =
 == 기초 setup ==
