@@ -55,7 +55,7 @@
 
 == 포장지, 쇼핑백 ==
 * 거래처 확보
-** [[우리팩|http://wooripack.co.kr/product/list.html?cate_no=161]], [[한아름종합포장|https://hanareumpackage.kr/]], [[이홈베이커리|http://www.ehomebakery.com/]]
+** [[bnc|http://www.bncmarket.com/m/product_list.html?xcode=093&type=M&mcode=028]], [[우리팩|http://wooripack.co.kr/product/list.html?cate_no=161]], [[한아름종합포장|https://hanareumpackage.kr/]], [[이홈베이커리|http://www.ehomebakery.com/]]
 * 로고 redesign
 ** 인터넷 사이트 참고
 
