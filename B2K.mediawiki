@@ -15,17 +15,23 @@
 * Vanguard
 
 = Residence =
+== Murano Cir ==
+* 판매 실패시, Property Manager 선임
+
 == Mailing address ==
 * Global Mail Service
 
 == 전화번호 ==
 * Google Voice
 
+== 시민권 ==
+* 심혜원: 시민권; 미국 패스포트, 국적포기
+
 == 자동차 ==
 * Honda Pilot: $2000 정도에 판매
 * RX350: 승훈이
 ** 자동차 등록, 명의 이전:  Google search "title/ownership transfer {NY|CA}"
-** 자동차 shipping: $1000
+** 자동차 shipping: $1000(?)
 
 
 = Account 정리 =
@@ -33,5 +39,7 @@
 
 = 이사 =
 == 버릴 것들 ==
+* 침대 (x2)
+* 식탁/의자
 
 == 정리할 것들 ==
