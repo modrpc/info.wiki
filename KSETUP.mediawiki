@@ -43,7 +43,7 @@
 
 = 사업장 =
 == 기초 setup ==
-* 신용카드 거래기
+* 신용카드단말기: [[blog a-to-z|http://blog.naver.com/PostView.nhn?blogId=mukong76&logNo=221217941872]]
 * 금전등록기
 
 == 인테리어 ==
