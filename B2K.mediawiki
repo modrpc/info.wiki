@@ -1,3 +1,7 @@
+= 스케줄 =
+* 11월 나갈 준비: 일단 나만 나가는 것도 생각
+* 2월에는 힘들수 있음
+
 = Finance =
 == 은행계좌 ==
 * BoA
@@ -14,9 +18,17 @@
 * Schwab
 * Vanguard
 
+== Social Security ==
+* 나, 심혜원 모두 계정으로 확인
+
 = Residence =
 == Murano Cir ==
 * 판매 실패시, Property Manager 선임
+
+== 세금 ==
+* 변호사에게 세금 관계 질의
+** 한명은 한국시민으로 남는 경우, 세금의 이득
+* 2019년 세금 보고 준비를 최대한 해놓고 갈것
 
 == Mailing address ==
 * Global Mail Service
@@ -27,6 +39,7 @@
 == 시민권 ==
 * 심혜원: 시민권; 미국 패스포트, 국적포기
 
+= 제원, 승훈 =
 == 자동차 ==
 * Honda Pilot: $2000 정도에 판매
 * RX350: 승훈이
