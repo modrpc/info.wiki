@@ -1,6 +1,18 @@
 = Finance =
 == 은행계좌 ==
+* BoA
+* Citibank
+* 제원/승훈 독립 계좌도 만들어 줄 것
+
 == 신용카드 ==
+* AMEX 없앨것
+* Chase 남길것
+
+== 401(K)/IRA ==
+* Fidelity
+* JPMorgan
+* Schwab
+* Vanguard
 
 = Residence =
 == Mailing address ==
