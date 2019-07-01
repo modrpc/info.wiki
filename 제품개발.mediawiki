@@ -1,4 +1,5 @@
 = 기초 지식 =
+* [[카페 베이커리 페어|http://www.cafenbakeryfair.com/]]
 * [[pâtisserie, boulangerie & viennoiserie?|https://www.cordonbleu.edu/news/what-are-patisserie-boulangerie-viennoiserie/en]]
 == 제빵 ==
 * [[제빵 기초지식]]
