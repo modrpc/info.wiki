@@ -32,6 +32,7 @@
 
 == Mailing address ==
 * Global Mail Service
+* 중요 사이트들 (e.g. IRA, etc.) 의 mail address 변경
 
 == 전화번호 ==
 * Google Voice
