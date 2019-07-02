@@ -1,4 +1,5 @@
-
+= 회계 소프트웨어 =
+* [[ERP 프로그램 비교|https://m.blog.naver.com/PostView.nhn?blogId=qkgkabxm87&logNo=221039317456&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]
 
 = 재무제표 =
 * [[Investopia|https://www.investopedia.com/terms/f/financial-statements.asp]], [[위키피디아|https://ko.wikipedia.org/wiki/%EC%9E%AC%EB%AC%B4%EC%A0%9C%ED%91%9C]]
