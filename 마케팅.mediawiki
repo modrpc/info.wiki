@@ -45,6 +45,7 @@
 * [[WIX 카페 베이커리 template|https://ko.wix.com/website/templates/html/restaurants-food/cafe-bakery]]
 ** WIX login: cjeongkr@naver.com, S..9...!
 ** '''[[https://cjeongkr.wixsite.com/colombang]]'''
+*** Upgrade to get "colombang.com" domain name
 
 = 정보 =
 == 소상공인 정보 ==
