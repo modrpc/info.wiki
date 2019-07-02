@@ -23,8 +23,10 @@
 
 == 폰트 ==
 * 영어폰트:
-** [[Google Font|https://fonts.google.com/]]: Russo One, Rubik Mono One
-*** 색도 지정할수 있음
+** [[Google Font|https://fonts.google.com/]]
+*** 굵은 고딕체: Russo One, Rubik Mono One, Lalezar, Passion One, Acme, Kanit
+*** 필기체: Logo site에서 확인 
+*** 독특한 폰트: Shomaru, Monton
 * 한글 폰트: 구입할것
 ** [[폰트 예|https://brunch.co.kr/@jade/203]]
 
