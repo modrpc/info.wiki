@@ -41,7 +41,8 @@
 * 비닐봉지/은박지 대신 재생 종이/봉투에 포장 (더 고급스런 이미지)
 
 
-
+== Web 홈페이지  제작 ==
+* [[WIX 카페 베이커리 template|https://ko.wix.com/website/templates/html/restaurants-food/cafe-bakery]]
 
 = 정보 =
 == 소상공인 정보 ==
