@@ -44,6 +44,7 @@
 == Web 홈페이지  제작 ==
 * [[WIX 카페 베이커리 template|https://ko.wix.com/website/templates/html/restaurants-food/cafe-bakery]]
 ** WIX login: cjeongkr@naver.com, S..9...!
+** '''[[https://cjeongkr.wixsite.com/colombang]]'''
 
 = 정보 =
 == 소상공인 정보 ==
