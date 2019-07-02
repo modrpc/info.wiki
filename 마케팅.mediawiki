@@ -22,8 +22,10 @@
 * '''로고는 인터넷에서 프리랜서들이 만들어주는 곳들이 많음'''
 
 == 폰트 ==
-* [[Google Font|https://fonts.google.com/]] 에서 확인
-* 한글 폰트는 구입할것
+* 영어폰트:
+** [[Google Font|https://fonts.google.com/]]: Russo One, Rubik Mono One
+*** 색도 지정할수 있음
+* 한글 폰트: 구입할것
 ** [[폰트 예|https://brunch.co.kr/@jade/203]]
 
 
