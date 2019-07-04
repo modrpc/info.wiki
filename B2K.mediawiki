@@ -41,6 +41,8 @@
 * Google Voice
 * cell phone 해지: 제원, 승훈 따로 만들것
 
+== 의료보험 ==
+* 제원, 승훈 의료보험
 
 == Xfinity ==
 * 해지
