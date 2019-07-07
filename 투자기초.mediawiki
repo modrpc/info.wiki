@@ -23,7 +23,7 @@
 * 금융포털 파인: [[http://fine.fss.or.kr/main/index.jsp]]
 ** 모든 공인금융회사는 파인에 등록되어 있음; 금융사기 판별시 사용
 * 나이스 평가정보: [[http://niceinfo.co.kr]]
-
+* 네이버 ETF 정보: [[https://finance.naver.com/sise/etf.nhn]]
 == 투자 정보 ==
 * [[이성수 다음카페 | http://cafe.daum.net/wealthM]]
 ** [[이성수 블로그| http://deathornot.tistory.com/2661]]
