@@ -15,7 +15,7 @@
 ** [[Stock Market|https://eresearch.fidelity.com/eresearch/landing.jhtml]]
 ** 섹터: [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
 ** [[Top Sector ETFs|https://money.usnews.com/funds/etfs/sector]]
-* <u>[[Compare Mutual Funds|https://www.fidelity.com/fund-screener/compare.shtml]]</u>
+** <u>[[Compare Mutual Funds|https://www.fidelity.com/fund-screener/compare.shtml]]</u>
 
 * '''Schwab'''
 ** <u>[[Compare ETFs|https://www.schwab.com/public/schwab/investing/investment_help/investment_research/etf_research/etfs.html?&&path=%2FProspect%2FResearch%2Fetfs%2Foverview%2Fcompare.asp%3Fsymbol%3DQQQ]]</u>
