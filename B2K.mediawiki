@@ -25,8 +25,6 @@
 * 나, 심혜원 모두 계정으로 확인
 
 = Residence =
-== Murano Cir ==
-* 판매 실패시, Property Manager 선임
 
 == 세금 ==
 * 변호사에게 세금 관계 질의
@@ -50,8 +48,9 @@
 == 24Hour Fitness ==
 * 해지
 
-== 시민권 ==
+== 시민권/영주권 ==
 * 심혜원: 시민권; 미국 패스포트, 국적포기
+* 나: 영주권 외국거주 re-entry permit 받을것인지 결정
 
 == 운전면허 ==
 * 심혜원 운전면허 바꾸기
@@ -64,7 +63,7 @@
 * RX350: 승훈이
 ** 자동차 등록, 명의 이전:  Google search "title/ownership transfer {NY|CA}"
 ** 자동차 shipping: $1000(?)
-
+ 
 
 = Account 정리 =
 * Columbia University 주소
