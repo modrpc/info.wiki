@@ -32,8 +32,10 @@
 * 2019년 세금 보고 준비를 최대한 해놓고 갈것
 
 == Mailing address ==
-* Global Mail Service
-* 중요 사이트들 (e.g. IRA, etc.) 의 mail address 변경
+* US Global Mail:
+** 대다수 사이트들 (e.g. IRA, etc.) 의 mail address 변경
+* 아주 중요한 사이트/ADP?
+** 스위스집 부탁
 
 == 전화번호 ==
 * Google Voice
