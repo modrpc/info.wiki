@@ -92,4 +92,6 @@
 * US Global Mail: $10/mo
 * Spotify: $20/mo
 * Cell Phone: $200/mo
-* '''Total: $250/mo'''
+* Jason: $1000/mo
+* Eric: $1000/mo
+* '''Total: $2250/mo'''
