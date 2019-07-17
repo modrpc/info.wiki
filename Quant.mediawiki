@@ -21,6 +21,8 @@
 * Kenneth French Data Library
 * AQRd Data library
 * portfolio visualizer: 자산배분, 듀얼 모멘텀 등 전력의 백테스트
+* [[시스템 트레이딩 사이트|https://iamaman.tistory.com/2124]]
+
 === FXCM ===
 * FXCM Socket REST: [[https://fxcm.github.io/rest-api-docs/#]]
 ** <u>[[Sockets REST API Spec|https://github.com/modrpc/info/blob/master/docs/fxcm-socket-rest-api.pdf]]</u>: read!
