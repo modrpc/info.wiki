@@ -2,7 +2,7 @@
 !colspan="3" | 사업
 |-
 | style="width=30%; text-align:right;"| Strategy/R&D
-| colspan="2" | [[사업기초]] ([[rampup]]), [[경영전략]], [[제품개발]] ([[벤치마킹]]) '''[[ :factory: |https://github.com/modrpc/info/wiki]]'''
+| colspan="2" | [[사업기초]], [[경영전략]], [[제품개발]] ([[벤치마킹]]) '''[[ :factory: |https://github.com/modrpc/info/wiki]]'''
 |-
 | rowspan="4"| [[Management]]
 | style="text-align:right;" | 생산관리
