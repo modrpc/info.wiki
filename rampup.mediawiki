@@ -8,21 +8,7 @@
 * Then, what? Should you be making decisions?
 * SNS -- everyone does that. Do you think SNS alone made it work?
 
-== 문답사항 ==
-* 종업원 현황
-** 신상정보, 성격, 연봉정보, 보너스
-** 회식횟수, 휴가 일정
-** 식사 관련
 
-* 종업원 앙케이트
-** 가장 원하는 변화는
-** 가장 좋아하는 점은
-** 가장 싫어하는 점은
-
-* 처음 시작할때, key employee들을 서울로 데려가서 먹어보게 함
-
-* 세금정보
-** 절세사항
 
 * 제과점 관련
 ** 협회가입, todo list
