@@ -8,11 +8,13 @@
 ** '''세련된 머그 (새로운 로고 + 세련된 폰트)'''
 
 == 로고 디자인 ==
-* [[FreePiK|https://www.freepik.com/]]: 디자인
-* Google에서 "pigeon logo" 검색 ("비둘기 로고", 또는 "colombe logo" 등으로 검색)
+* free logo design site에서 아이디어 얻을것
+** [[FreePiK|https://www.freepik.com/]]: 디자인
+* Google에서 "pigeon logo" 검색 ("비둘기 로고", 또는 "colombe logo" 등으로 검색; 디자인 사이트에서 "pigeon"으로 자동 로고 생성)
 ** 포장지: 하얀/갈색 봉투에 비둘기 로고 (한면), 코롬방 (다른 면)
+** "since 1949": 오래된 역사 부각
 ** 2층 하얀 벽에 비둘기 로고 하나 + 코롬방
-* 로고색이나 로고/상호 배치 아이디어는 "logo"를 검색한 후 참고할것
+* 로고색이나 로고/상호 배치 아이디어는 "logo"를 google image 검색한 후 참고할것
 * 총 로고 갯수
 ** 간판용
 ** 1층/2층 전면 유리
@@ -32,6 +34,7 @@
 *** 독특한 폰트: Shomaru, Monton
 * 한글 폰트: 구입할것
 ** [[폰트 예|https://brunch.co.kr/@jade/203]]
+** 무료한글폰트: [[https://brunch.co.kr/@jade/203]]
 
 == 가게 명함 ==
 * 자유롭게 가져갈수 있도록
@@ -42,6 +45,7 @@
 == 포장 기법 ==
 * 빵을 개별 포장 해준다.
 * 비닐봉지/은박지 대신 재생 종이/봉투에 포장 (더 고급스런 이미지)
+* [[ULINE sipping/packaging supplies|https://www.uline.com/cls_shipping/]]
 
 
 == Web 홈페이지  제작 ==
