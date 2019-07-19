@@ -9,6 +9,9 @@
 ** [[Daily treasury yield curve rates|https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yieldYear&year=2018]]
 * [[Bloomberg Bond Rates|https://www.bloomberg.com/markets/rates-bonds]]
 
+== US Inflation 정보 ==
+* [[https://tradingeconomics.com/united-states/inflation-cpi]]
+
 = Bond Investing =
 == 채권이 바람직한지 판단하는 법 ==
 === 단계 1: 채권 기본 정보 파악 ===
