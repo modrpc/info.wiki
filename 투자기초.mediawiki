@@ -20,10 +20,6 @@
 * '''Schwab'''
 ** <u>[[Compare ETFs|https://www.schwab.com/public/schwab/investing/investment_help/investment_research/etf_research/etfs.html?&&path=%2FProspect%2FResearch%2Fetfs%2Foverview%2Fcompare.asp%3Fsymbol%3DQQQ]]</u>
 
-== Sector: Technology ==
-* <u>[[DXI Index|https://www.dramexchange.com/Market/market_activity]]</u>: DRAM 가격 지표
-** [[IT 관련주와 상관관계가 있음|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]]
-
 == 한국 시장 ==
 * '''금감원 DART 전자공시 시스템''': [[http://dart.fss.or.kr]]: 기업들이 공시하는 공식 정보 제공; 비상장된 기업정보까지 올라옴; 각 회사별 실적보고서, 주요 주주 주식현황, etc.
 * 한국거래소: KIND 전자공시 시스템: [[http://kind.krx.co.kr]]; [[KRX|http://krx.co.kr]]
@@ -39,10 +35,22 @@
 * [[Optimal momentum| http://www.optimalmomentum.com/]]
 * <u>[[ESI Money|https://esimoney.com/millionaire-interview-140/]]</u>: 백만장자 인터뷰 시리즈
 
-= 포트폴리오 구성 =
-* '''[[번스타인, 스웬슨, 브라운, 스웨드로 비교|https://www.wealthmanagement.com/equities/bernstein-swensen-browne-or-swedroe]]'''
+
+= Sectors =
+== Technology ==
+* <u>[[DXI Index|https://www.dramexchange.com/Market/market_activity]]</u>: DRAM 가격 지표
+** [[IT 관련주와 상관관계가 있음|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]]
+
+== Health Care ==
+
+
+
 
 = 투자 =
+== 포트폴리오 구성 ==
+* '''[[번스타인, 스웬슨, 브라운, 스웨드로 비교|https://www.wealthmanagement.com/equities/bernstein-swensen-browne-or-swedroe]]'''
+* RandomWalk book 참고
+
 == Bonds == 
 * [[treasurydirect|https://www.treasurydirect.gov/]]
 * [[Types of bonds|https://www.finra.org/investors/types-bonds]]
