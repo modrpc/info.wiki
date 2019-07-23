@@ -21,8 +21,8 @@
 ** <u>[[Compare ETFs|https://www.schwab.com/public/schwab/investing/investment_help/investment_research/etf_research/etfs.html?&&path=%2FProspect%2FResearch%2Fetfs%2Foverview%2Fcompare.asp%3Fsymbol%3DQQQ]]</u>
 
 == Sector: Technology ==
-* [[DXI Index|https://www.dramexchange.com/Market/market_activity]]: DRAM 가격 지표
-** IT 관련주와 상관관계가 있음
+* <u>[[DXI Index|https://www.dramexchange.com/Market/market_activity]]</u>: DRAM 가격 지표
+** [[IT 관련주와 상관관계가 있음|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]]
 
 == 한국 시장 ==
 * '''금감원 DART 전자공시 시스템''': [[http://dart.fss.or.kr]]: 기업들이 공시하는 공식 정보 제공; 비상장된 기업정보까지 올라옴; 각 회사별 실적보고서, 주요 주주 주식현황, etc.
