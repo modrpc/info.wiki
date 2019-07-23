@@ -32,16 +32,24 @@
 
 
 = Sectors =
-== Overview ==
+== 개요 ==
 ** 섹터: [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
 ** [[Top Sector ETFs|https://money.usnews.com/funds/etfs/sector]]
 
 == Technology ==
 * <u>[[DXI Index|https://www.dramexchange.com/Market/market_activity]]</u>: DRAM 가격 지표
 ** [[IT 관련주와 상관관계가 있음|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]]
-
 == Health Care ==
 
+== Financials ==
+== Materials ==
+== Consumer Discretionary ==
+== Consumer Staples ==
+== Industrials ==
+== Telecom ==
+== Real Estate ==
+== Energy ==
+== Utilities ==
 
 
 
