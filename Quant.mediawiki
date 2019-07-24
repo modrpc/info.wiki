@@ -29,6 +29,9 @@
 ** socket-io client (in Python): [[https://pypi.org/project/socketIO-client/]]
 
 = Python for Data Analysis =
+== Overview ==
+* <u>'''[[Finance libraries|https://financetrain.com/best-python-librariespackages-finance-financial-data-scientists/]]'''</u>
+
 == DX Analytics ==
 * Python Quant Library: [[https://dx-analytics.com/]]
 
