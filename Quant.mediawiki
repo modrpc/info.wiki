@@ -30,7 +30,7 @@
 
 = Python for Data Analysis =
 == Overview ==
-* <u>'''[[Finance libraries|https://financetrain.com/best-python-librariespackages-finance-financial-data-scientists/]]'''</u>
+* <u>'''[[Finance libraries|https://financetrain.com/best-python-librariespackages-finance-financial-data-scientists/]]'''</u>: good
 
 == DX Analytics ==
 * Python Quant Library: [[https://dx-analytics.com/]]
