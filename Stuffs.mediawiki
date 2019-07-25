@@ -16,8 +16,10 @@
 |-
 !colspan="3" | Watches
 |-
-| rowspan="3" style="width=30%; text-align:right;"| Mechanical
+| rowspan="4" style="width=30%; text-align:right;"| Mechanical
 | colspan="2" | '''[[Rolex DateJust 36|https://www.rolex.com/watches/datejust/m126200-0004.html]]'''
+|-
+| colspan="2" | '''[[Rolex Oyster Perpetual 36|https://www.rolex.com/watches/oyster-perpetual/m116000-0013.html]]'''
 |-
 | colspan="2" | '''[[IWC Pilot's Watch Automatic 36|https://www.iwc.com/us/en/watch-collections/pilot-watches/iw324008-pilot_s-watch-automatic-36.html]]'''
 |-
