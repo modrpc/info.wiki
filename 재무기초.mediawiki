@@ -40,10 +40,9 @@
 ** 회사가 어떻게 자금을 조달하고 있는가 (how it finances itself?)
 ** 회사가 현금을 얼마나 빨리 만들어 낼수 있는가 (유동성)
 
-== Balance Sheet ==
-=== Current Ratio ===
+== 유동성 (Liquidity)
 * current-ratio = current-assets/current-liabilities
-* 
+* quick-ratio = (Current-assets - inventory)/current-liabilities
 
 
 = 재무지표 =
