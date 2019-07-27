@@ -1,37 +1,39 @@
-= 자산 (Assets), 부채 (Liability), 자본 (Equity) =
-== 자산 ==
+= Finance 기초 =
+== 자산 (Assets) ==
 * 자산 (assets) = 부채 (liability) + 자본 (equity)
 ** [[Equity|https://www.investopedia.com/terms/e/equity.asp]] = Assets - Liability
-* 유동자산
-* 비유동자산
+** 유동자산
+** 비유동자산
 
-== 부채 ==
-
-== 자본 ==
+== 자본 (Equity) ==
 * [[나무위키|https://namu.wiki/w/%EC%9E%90%EB%B3%B8]]: 기업의 부를 이루고 있는 자산 중 주주에게 귀속되는 몫; 즉, 기업이 주주로부터 조달한 금액
 * 자본총계 = 자본금 + 자본잉여금 + 이익잉여금 + 그 외 다수 항목
 ** 자본금: 회사의 근본적인 자금 = 주식액면가 * 총주식수
 ** 자본잉여금: 주식발행 후 자본금을 초과한 잉여금
 ** 이익잉여금: 회사가 경영하면서 쌓아온 이익금의 합
 
-== 증자 ==
+=== 증자 ===
 * [[나무위키|https://namu.wiki/w/%EC%A6%9D%EC%9E%90(%EA%B2%BD%EC%A0%9C)]]
 * 증자: 기업이 일정 금액의 자본을 증가시키는 행위
 ** 방법1: 타인에게서 자금을 빌려오는 차입  ('''부채'''로 표시)
 ** 방법2: 주식을 발행해서 회사의 일정부분의 권리를 주고 투자를 받는 방식 ('''자본'''으로 표시)
-* 유상증자: 신주발행이 실질적인 자산의 증가로 연결
-* 무상증자: 실질자산 증가 없이 주식자본만 늘어남
 
-=== 유상증자 ===
-* Paid-in capital increase or seasoned equity offering (SEO)
-* 자본금을 늘릴때 (즉, 주식을 늘릴때), 현금이나 이에 상당하는 현물 (토지, 건물 등) 을 받고 증자하는 것
-* 재무상태표의 자산이 증가하기 때문에 실질적 증자라고 표현
+* '''유상증자''': 신주발행이 실질적인 자산의 증가로 연결
+** Paid-in capital increase or seasoned equity offering (SEO)
+** 자본금을 늘릴때 (즉, 주식을 늘릴때), 현금이나 이에 상당하는 현물 (토지, 건물 등) 을 받고 증자하는 것
+** 재무상태표의 자산이 증가하기 때문에 실질적 증자라고 표현
 
-=== 무상증자 ===
-* Bonus Issue
-* 형식적 증자라고 불린다
+* '''무상증자''': 실질자산 증가 없이 주식자본만 늘어남
+** Bonus Issue
+** 형식적 증자라고 불린다
 
-== 감자 ==
+=== 감자 ===
+
+
+
+== Finacial Ratios ==
+
+== 부채 ==
 
 = 재무지표 =
 == PER (주가수익비율) ==
@@ -53,11 +55,6 @@
 == POR ==
 == PCR ==
 == PSR ==
-
-= 투자 용어 =
-== 파생상품 (Derivatives) ==
-* Derivatives: securities that move in terms of one or more underlying assets (stock, bond, commodity, currency, index, interest rate)
-
 
 
 = 회사 =
