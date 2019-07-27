@@ -60,6 +60,9 @@
 * assets-to-shareholders-equity = assets/shareholders-equity
 * interest-coverage-ratio = EBIT/interest-expense
 
+== 생산성/효율성 (Productivity and Efficiency) ==
+*  
+
 = 재무지표 =
 == PER (주가수익비율) ==
 * P/E ratio; Price/Earnings Ratio
