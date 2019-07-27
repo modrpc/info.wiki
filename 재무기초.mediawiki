@@ -55,7 +55,10 @@
 *** amortization: intangible asset이 시간에 따라 가치를 잃는것
 
 == 자금조달 (Financing and Leverage) ==
-
+* debt-to-assets = total-debt/total-assets
+* debt-to-capitalization = debt/(debt+shareholders-equity)
+* assets-to-shareholders-equity = assets/shareholders-equity
+* interest-coverage-ratio = EBIT/interest-expense
 
 = 재무지표 =
 == PER (주가수익비율) ==
