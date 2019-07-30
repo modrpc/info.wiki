@@ -63,6 +63,7 @@
 === 포트폴리오 구성 ===
 * '''[[번스타인, 스웬슨, 브라운, 스웨드로 비교|https://www.wealthmanagement.com/equities/bernstein-swensen-browne-or-swedroe]]'''
 * RandomWalk book 참고
+* [[뱅가드 포트폴리오 모형 통계|https://personal.vanguard.com/us/insights/saving-investing/model-portfolio-allocations]]
 
 == Bonds == 
 * [[treasurydirect|https://www.treasurydirect.gov/]]
