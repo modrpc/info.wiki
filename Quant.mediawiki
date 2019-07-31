@@ -2,9 +2,10 @@
 == Jupyter Notebooks ==
 * <u>[[Gallery of interesting Jupyter notebooks|https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#statistics-machine-learning-and-data-science]]</u>
 
-= 퀀트 사이트 =
+= 퀀트 사이트/블로그 =
 * [[genport|http://genport.newsystock.com]]: 시뮬레이션
 *  <u>[[qbits]]</u>
+* [[signal plot|https://www.signalplot.com/scrape-data-1900-etfs/]]: R 코드
 
 == 퀀트 데이타: 한국 ==
 * [[네이버 퀀트킹|https://cafe.naver.com/quantking]]: 퀀트 재무데이타 제공
