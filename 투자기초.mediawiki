@@ -1,6 +1,7 @@
 = 기초 정보 =
 == 세계 시장 ==
-* [[MSCI|https://www.msci.com]]: Indices
+* [[MSCI|https://www.msci.com]]: MSCI Indices
+* [[S&P|https://us.spindices.com/]]: S&P Indices
 
 == 미국 시장 ==
 * '''DQYDJ'''
