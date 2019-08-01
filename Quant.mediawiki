@@ -13,6 +13,7 @@
 ** [[DART에서 재무제표 읽어오기|https://blog.naver.com/jaden-agent/221182213710]]
 ** [[DART에서 배당 관련 공시 읽어오기|https://blog.naver.com/jaden-agent/221165184133]]
 ** [[금감원 전자공시(DART) 크롤링|https://woosa7.github.io/fss_dart/]]
+* [[시스템 트레이딩 참고자료|https://iamaman.tistory.com/2124]]
 
 == 퀀트 데이타: 해외 ==
 * '''[[On-line data|https://quant.stackexchange.com/questions/141/what-data-sources-are-available-online]]'''
