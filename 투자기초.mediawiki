@@ -60,7 +60,10 @@
 
 
 = 투자 =
-== 투자 정보 ==
+== 투자 아이디어 ==
+* <u>Ray Dalio: [[Paradigm Shifts|https://economicprinciples.org/downloads/Paradigm-Shifts.pdf]]</u>
+
+== 투자 관련 사이트 ==
 * [[이성수 다음카페 | http://cafe.daum.net/wealthM]]: [[블로그| http://deathornot.tistory.com/2661]], [[Youtube|https://www.youtube.com/user/lovefundvalue]]
 * [[개리 안토나치 (Optimal Momentum)| http://www.optimalmomentum.com/]] 
 * [[퀀트킹|http://cafe.naver.com/quantking]]
