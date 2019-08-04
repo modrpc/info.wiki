@@ -14,7 +14,7 @@
 
 ** '''[[Mortgage-Backed Securities (MBS)|https://www.finra.org/investors/mortgage-backed-securities]]''': secured by home and other real estate loans; they are created when a number of these loans, usually with similar characteristics, are pooled together. 
 
-** '''[Agency Securities|https://www.finra.org/investors/agency-securities]]''': "Agencies" is a term used to describe bonds issued or guaranteed by U.S. federal government agencies and bonds issued by government-sponsored enterprises (GSEs)—corporations created by Congress to foster a public purpose.
+** '''[[Agency Securities|https://www.finra.org/investors/agency-securities]]''': "Agencies" is a term used to describe bonds issued or guaranteed by U.S. federal government agencies and bonds issued by government-sponsored enterprises (GSEs)—corporations created by Congress to foster a public purpose.
 
 ** '''[[Municipal Bonds|https://www.finra.org/investors/municipal-bonds]]''': Municipal securities, or "munis," are bonds issued by states, cities, counties and other governmental entities to raise money to build roads, schools and a host of other projects for the public good.
 
