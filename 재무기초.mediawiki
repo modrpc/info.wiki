@@ -43,9 +43,12 @@
 == 유동성 (Liquidity) ==
 === Current Ratio ===
 * current-ratio = current-assets/current-liabilities
+* 부도 위험에 대한 1차 판단자료
+* 지나치게 유동성이 많은 것도 바람직하지 않음 -- inefficient use of cash resources, shrinking operations, vulnerability to a takeover attempt by an outside party
 
 === Quick Ratio ===
 * quick-ratio = (Current-assets - inventory)/current-liabilities
+* aka '''acid-test ratio'''
 
 == 이익창출 (Profitability) ==
 === Profit Margin ===
