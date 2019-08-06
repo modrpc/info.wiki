@@ -41,23 +41,40 @@
 ** 회사가 현금을 얼마나 빨리 만들어 낼수 있는가 (유동성)
 
 == 유동성 (Liquidity) ==
+=== Current Ratio ===
 * current-ratio = current-assets/current-liabilities
+
+=== Quick Ratio ===
 * quick-ratio = (Current-assets - inventory)/current-liabilities
 
 == 이익창출 (Profitability) ==
+=== Profit Margin ===
 * profit-margin = net-profit/revenue
+
+=== Return on Equity ===
 * ROE (return-on-equity)= net-profit/shareholders-equity
+
+=== Return on Asset ===
 * return-on-asset = net-profit/total-assets
-* EBITA-margin = EBITDA/revenue
+
+=== EBITDA Margin ===
+* EBITDA-margin = EBITDA/revenue
 ** EBIT (earnings before interest/taxes) = operating-profit
 ** DA (depreciation and amortization; 감가상각)
 *** depreciation: physical asset (차량, 장비) 가 시간에 따라 가치를 잃는것
 *** amortization: intangible asset이 시간에 따라 가치를 잃는것
 
 == 자금조달 (Financing and Leverage) ==
+=== Debt-to-Assets ===
 * debt-to-assets = total-debt/total-assets
+
+=== Debt-to-Capitalization ===
 * debt-to-capitalization = debt/(debt+shareholders-equity)
+
+=== Assets-to-Equity ===
 * assets-to-shareholders-equity = assets/shareholders-equity
+
+=== Interest Coverage Ratio ===
 * interest-coverage-ratio = EBIT/interest-expense
 
 == 생산성/효율성 (Productivity and Efficiency) ==
