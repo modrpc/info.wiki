@@ -178,4 +178,3 @@
 
 == Tor ==
 * [[Tor|https://namu.wiki/w/Tor(%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4)]]
-* cf [[다크웹|https://namu.wiki/w/%EB%8B%A4%ED%81%AC%20%EC%9B%B9]]
