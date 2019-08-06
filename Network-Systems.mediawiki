@@ -1,4 +1,4 @@
-= Networks =
+= 네트웍 기초 =
 == '''Network protocols in OSI model''' ==
 * <u>[[https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)]]</u>
 
@@ -175,3 +175,7 @@
 = Tools =
 * [https://www.linux.com/learn/who-and-what-my-network-probing-your-network-linux nmap -sP 192.168.8.0/24]
 * [https://www.blackmoreops.com/2015/12/31/use-arp-scan-to-find-hidden-devices-in-your-network/ arp-scan]
+
+== Tor ==
+* [[Tor|https://namu.wiki/w/Tor(%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4)]]
+
