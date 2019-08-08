@@ -41,12 +41,12 @@
 ** 회사가 현금을 얼마나 빨리 만들어 낼수 있는가 (유동성)
 
 == 유동성 (Liquidity) ==
-=== Current Ratio ===
+=== 유동비율 (Current Ratio) ===
 * current-ratio = current-assets/current-liabilities
 * 부도 위험에 대한 1차 판단자료
 * 지나치게 유동성이 많은 것도 바람직하지 않음 -- inefficient use of cash resources, shrinking operations, vulnerability to a takeover attempt by an outside party
 
-=== Quick Ratio ===
+=== 당좌비율 (Quick Ratio) ===
 * quick-ratio = (Current-assets - inventory)/current-liabilities
 * aka '''acid-test ratio'''
 
@@ -81,7 +81,17 @@
 * interest-coverage-ratio = EBIT/interest-expense
 
 == 생산성/효율성 (Productivity and Efficiency) ==
-*  
+=== Asset Turnover ===
+* asset-turnover = revenue/total-assets
+
+=== Inventory Turnover ===
+* inventory-turnover = COGS/inventory
+
+=== Days Inventory ===
+* days-inventory = 365/inventory-turnover
+
+=== Receivables Collection Period ===
+* receivables-collection-period = 365/(sales/receivables)
 
 = 재무지표 =
 == PER (주가수익비율) ==
