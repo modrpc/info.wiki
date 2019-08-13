@@ -93,6 +93,10 @@ wget ftp://ftp.adobe.com/pub/adobe/reader/unix/9.x/9.5.5/enu/AdbeRdr9.5.5-1_i386
 ```
 
 = Linux =
+== System Info ==
+* '''[[sudo dmidecode|https://www.ostechnix.com/how-to-find-out-maximum-supported-ram-in-linux/]]''': determine max installable RAM size
+
+
 == Shell scripting ==
 === Periodical commands ===
 ```bash
