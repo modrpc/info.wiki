@@ -19,6 +19,10 @@
 | '''[[Wireless Protocols]]'''
 | [[Bluetooth]], [[ZigBee]], [[Wi-Fi]], [[Zwave]], [[NFC]], [[RFID]]
 |-
+|-
+| '''Communication Theory'''
+| [[Modulation|https://en.wikipedia.org/wiki/Modulation]]
+|-
 !colspan="2"| Device Platforms
 |-
 | <u>'''[[BOARD LIST|https://www.postscapes.com/internet-of-things-hardware/]]'''</u>
