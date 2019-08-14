@@ -39,37 +39,37 @@
 
 
 
-= Sectors =
-== 개요 ==
+== Sectors ==
 ** 섹터: [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
 ** [[Top Sector ETFs|https://money.usnews.com/funds/etfs/sector]]
 
-== Technology ==
-* <u>[[DXI Index|https://www.dramexchange.com/Market/market_activity]]</u>: DRAM 가격 지표
-** [[IT 관련주와 상관관계가 있음|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]]
-== Health Care ==
+* Technology:
+** <u>[[DXI Index|https://www.dramexchange.com/Market/market_activity]]</u>: DRAM 가격 지표
+*** [[IT 관련주와 상관관계가 있음|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]]
+* Health Care:
 
-== Financials ==
-== Materials ==
-== Consumer Discretionary ==
-== Consumer Staples ==
-== Industrials ==
-== Telecom ==
-== Real Estate ==
-== Energy ==
-== Utilities ==
-
+* Financials:
+* Materials:
+* Consumer Discretionary:
+* Consumer Staples:
+* Industrials:
+* Telecom:
+* Real Estate:
+* Energy:
+* Utilities:
 
 
 = 투자 =
-== 투자 아이디어 ==
+== 투자 가이드 ==
 * <u>Ray Dalio: [[Paradigm Shifts|https://economicprinciples.org/downloads/Paradigm-Shifts.pdf]]</u>
-
-== 투자 관련 사이트 ==
-* [[이성수 다음카페 | http://cafe.daum.net/wealthM]]: [[블로그| http://deathornot.tistory.com/2661]], [[Youtube|https://www.youtube.com/user/lovefundvalue]]
+* <u>[[Howard Marks' Memo|https://www.oaktreecapital.com/insights/howard-marks-memos]]</u>
 * [[개리 안토나치 (Optimal Momentum)| http://www.optimalmomentum.com/]] 
-* [[퀀트킹|http://cafe.naver.com/quantking]]
 * <u>[[ESI Money|https://esimoney.com/millionaire-interview-140/]]</u>: 백만장자 인터뷰 시리즈
+
+
+== 국내 투자 가이드 ==
+* [[이성수 다음카페 | http://cafe.daum.net/wealthM]]: [[블로그| http://deathornot.tistory.com/2661]], [[Youtube|https://www.youtube.com/user/lovefundvalue]]
+* [[퀀트킹|http://cafe.naver.com/quantking]]
 
 === 포트폴리오 구성 ===
 * '''[[번스타인, 스웬슨, 브라운, 스웨드로 비교|https://www.wealthmanagement.com/equities/bernstein-swensen-browne-or-swedroe]]'''
