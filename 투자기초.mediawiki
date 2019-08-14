@@ -39,8 +39,8 @@
 
 
 == Sectors ==
-** 섹터: [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
-** [[Top Sector ETFs|https://money.usnews.com/funds/etfs/sector]]
+* 섹터: [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
+* [[Top Sector ETFs|https://money.usnews.com/funds/etfs/sector]]
 
 * Technology:
 ** <u>[[DXI Index|https://www.dramexchange.com/Market/market_activity]]</u>: DRAM 가격 지표
