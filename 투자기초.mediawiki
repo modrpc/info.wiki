@@ -70,21 +70,19 @@
 * [[이성수 다음카페 | http://cafe.daum.net/wealthM]]: [[블로그| http://deathornot.tistory.com/2661]], [[Youtube|https://www.youtube.com/user/lovefundvalue]]
 * [[퀀트킹|http://cafe.naver.com/quantking]]
 
-=== 포트폴리오 구성 ===
+== 포트폴리오 구성 ===
 * '''[[번스타인, 스웬슨, 브라운, 스웨드로 비교|https://www.wealthmanagement.com/equities/bernstein-swensen-browne-or-swedroe]]'''
 * RandomWalk book 참고
-
-== Vanguard ==
-* [[Vanguard ETF/MutualFund LIST|https://investor.vanguard.com/mutual-funds/list#/mutual-funds/asset-class/month-end-returns]]
 * [[뱅가드 포트폴리오 모형 통계|https://personal.vanguard.com/us/insights/saving-investing/model-portfolio-allocations]]
 
-== Info ==
+== 투자 종류 ==
 === Bonds ===
 * [[treasurydirect|https://www.treasurydirect.gov/]]
 * [[Bond's price vs interest rates|https://www.accountingcoach.com/blog/bonds-price-interest-rates]]
 
 === ETF ===
 * [[Tax in ETFs|https://www.schwab.com/active-trader/insights/content/etfs-and-taxes-what-you-need-to-know]]
+* [[Vanguard ETF/MutualFund LIST|https://investor.vanguard.com/mutual-funds/list#/mutual-funds/asset-class/month-end-returns]]
 
 === Real Estate ===
 * [[내 돈 충분한데…왜 대출받아 투자하죠?|http://realty.chosun.com/site/data/html_dir/2018/11/28/2018112801140.html]]
