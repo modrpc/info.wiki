@@ -57,6 +57,11 @@
 * Energy:
 * Utilities:
 
+
+= 경제정보 =
+== 미국 ==
+* [[NY Fed|https://www.newyorkfed.org/research]]
+
 = Risk Management =
 == Recession Detection ==
 * FRB New York의 RPM (Recession Probabailty Model): (see [[]Liz Sonders' Recession Watch|https://www.schwab.com/resource-center/insights/content/recession-watch-or-distant-early-warning]])
