@@ -57,6 +57,10 @@
 * Energy:
 * Utilities:
 
+= Risk Management =
+== Recession Detection ==
+* FRB New York의 RPM (Recession Probabailty Model): (see [[]Liz Sonders' Recession Watch|https://www.schwab.com/resource-center/insights/content/recession-watch-or-distant-early-warning]])
+
 
 = 투자 =
 == 투자 가이드 ==
