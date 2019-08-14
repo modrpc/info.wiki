@@ -4,7 +4,6 @@
 * [[S&P|https://us.spindices.com/]]: S&P Indices (pass: J.!)
 
 == 미국 시장 ==
-=== Basic Info ===
 * '''DQYDJ'''
 ** [[S&P 500 Return Calculator|https://dqydj.com/sp-500-return-calculator/]]
 ** [[S&P 500 Periodic Reinvestment Calculator|https://dqydj.com/sp-500-periodic-reinvestment-calculator-dividends/]]
