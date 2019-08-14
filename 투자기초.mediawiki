@@ -70,27 +70,27 @@
 * [[이성수 다음카페 | http://cafe.daum.net/wealthM]]: [[블로그| http://deathornot.tistory.com/2661]], [[Youtube|https://www.youtube.com/user/lovefundvalue]]
 * [[퀀트킹|http://cafe.naver.com/quantking]]
 
-== 포트폴리오 구성 ===
+== 포트폴리오 구성 ==
 * '''[[번스타인, 스웬슨, 브라운, 스웨드로 비교|https://www.wealthmanagement.com/equities/bernstein-swensen-browne-or-swedroe]]'''
 * RandomWalk book 참고
 * [[뱅가드 포트폴리오 모형 통계|https://personal.vanguard.com/us/insights/saving-investing/model-portfolio-allocations]]
 
-== 투자 종류 ==
-=== Bonds ===
+= 투자 종류 =
+== Bonds ==
 * [[treasurydirect|https://www.treasurydirect.gov/]]
 * [[Bond's price vs interest rates|https://www.accountingcoach.com/blog/bonds-price-interest-rates]]
 
-=== ETF ===
+== ETF ==
 * [[Tax in ETFs|https://www.schwab.com/active-trader/insights/content/etfs-and-taxes-what-you-need-to-know]]
 * [[Vanguard ETF/MutualFund LIST|https://investor.vanguard.com/mutual-funds/list#/mutual-funds/asset-class/month-end-returns]]
 
-=== Real Estate ===
+== Real Estate ==
 * [[내 돈 충분한데…왜 대출받아 투자하죠?|http://realty.chosun.com/site/data/html_dir/2018/11/28/2018112801140.html]]
 ** '''투자 이익이 6.3%이 보장되는데 반해서 대출 금리가 3%라 하자.''' 그렇다면 적당한 돈을 대출받으면 그 받은 돈으로 6.3%만큼의 이득을 내도록 할수 있다. 따라서 대출은 이익이 된다. 어느정도 대출을 받아야 하는지는 계산해볼것
 
-=== 보험 ===
+== 보험 ==
 * 보장, 저축, 돈 세탁, 상속/증여 등의 기능을 함
 * 부의 축적보다는 리스크 헤지 또는 부의 유지를 위한 수단
 
-=== Tax Efficiency ===
+== Tax Efficiency ==
 * [[Tax loss harvesting|https://www.thebalance.com/tax-loss-harvesting-2466541]]
