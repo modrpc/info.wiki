@@ -66,6 +66,11 @@
 == Recession Detection ==
 * FRB New York의 RPM (Recession Probabailty Model): (see [[]Liz Sonders' Recession Watch|https://www.schwab.com/resource-center/insights/content/recession-watch-or-distant-early-warning]])
 
+== Market Volatility ==
+* [[Vanguard on Market Volatility|https://investor.vanguard.com/investing/market-volatility]]: Oct 2019
+* [[Schwab on Market Volatility|https://www.schwab.com/resource-center/insights/content/volatile-markets-heres-what-you-should-know]]: Oct 2019
+
+
 
 = 투자 =
 == 투자 가이드 ==
