@@ -61,6 +61,7 @@
 = 경제정보 =
 == 미국 ==
 * [[NY Fed|https://www.newyorkfed.org/research]]
+** <u>'''[[US Economy in a Snapshot|https://www.newyorkfed.org/research/snapshot]]'''</u>
 
 = Risk Management =
 == Recession Detection ==
