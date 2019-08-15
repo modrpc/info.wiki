@@ -15,7 +15,7 @@
 
 == 부채 (Liabilities) ==
 
-== 자본 (Equity) ==
+== 자본 (Shareholders' quity) ==
 * [[나무위키|https://namu.wiki/w/%EC%9E%90%EB%B3%B8]]: 기업의 부를 이루고 있는 자산 중 주주에게 귀속되는 몫; 즉, 기업이 주주로부터 조달한 금액
 ** [[Equity|https://www.investopedia.com/terms/e/equity.asp]] = Assets - Liability
 
