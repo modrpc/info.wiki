@@ -1,4 +1,5 @@
 = 대차대조표 (Balance Sheets) =
+* aka [[재무상태표|https://ko.wikipedia.org/wiki/%EC%9E%AC%EB%AC%B4%EC%83%81%ED%83%9C%ED%91%9C]] ([[Statement of Financial Position|https://www.investopedia.com/terms/b/balancesheet.asp]])
 == 자산 (Assets) ==
 * 자산 (assets) = 부채 (liability) + 자본 (equity)
 === 유동자산 (Current Assets) ===
