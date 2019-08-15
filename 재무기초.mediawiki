@@ -1,9 +1,9 @@
-= Finance 기초 =
+= 대차대조표 (Balance Sheets) =
 == 자산 (Assets) ==
 * 자산 (assets) = 부채 (liability) + 자본 (equity)
 ** [[Equity|https://www.investopedia.com/terms/e/equity.asp]] = Assets - Liability
-** 유동자산
-** 비유동자산
+
+== 부채 (Liabilities) ==
 
 == 자본 (Equity) ==
 * [[나무위키|https://namu.wiki/w/%EC%9E%90%EB%B3%B8]]: 기업의 부를 이루고 있는 자산 중 주주에게 귀속되는 몫; 즉, 기업이 주주로부터 조달한 금액
@@ -30,10 +30,10 @@
 === 감자 ===
 
 
-== 부채 ==
 
+= 손익계산서 (Income Statements) =
 
-= Finacial Ratios =
+= Financial Ratios =
 * Financial ratio를 통해, 회사가 재정적으로 어떻게 잘 해나가고 있는지의 판단이 가능하다. 개개의 숫자 하나로는 특별한 의미를 찾을수 없음
 ** 회사가 profit을 내고 있는가?
 ** 회사가 얼마나 효율적이고 생산적으로 운영되고 있는가?
