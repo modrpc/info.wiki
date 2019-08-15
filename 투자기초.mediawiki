@@ -112,3 +112,5 @@
 == Dollar-Cost Averaging ==
 == Tax Loss Harvesting == 
 * [[Tax loss harvesting|https://www.thebalance.com/tax-loss-harvesting-2466541]]
+== Rebalancing ==
+* Tax saving을 위해서는 파는 것보다, 새로운 cash를 투입해서 부족분을 새로 구입해서 비율을 맞추는 것이 더 낫다.
