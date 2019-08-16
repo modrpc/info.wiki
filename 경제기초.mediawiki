@@ -45,6 +45,9 @@
 *** 따라서 원화가치 상승, 환율 하락
 *** 외국인 자금은 환차익 (환율 하락; 원화가치 상승) 까지 노릴수 있으므로 주가 상승
 
+= 산업조직론 =
+* [[위키|https://namu.wiki/w/산업조직론]]
+* [[한계비용 계산|https://corporatefinanceinstitute.com/resources/knowledge/accounting/marginal-cost-formula/]]
 
 = 맨큐의 경제학 =
 == 경제학의 10대 기본 원리 ==
