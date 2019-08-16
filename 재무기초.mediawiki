@@ -91,21 +91,25 @@
 === Assets-to-Equity ===
 * assets-to-shareholders-equity = assets/shareholders-equity
 
-=== Interest Coverage Ratio ===
+=== 이자 보상 비율 (Interest Coverage Ratio) ===
 * interest-coverage-ratio = EBIT/interest-expense
 
 == 생산성/효율성 (Productivity and Efficiency) ==
-=== Asset Turnover ===
+=== 자산 회전율 (Asset Turnover) ===
 * asset-turnover = revenue/total-assets
+* 회사가 얼마나 효율적으로 자산을 이용해서 revenue를 발생시키는지
 
-=== Inventory Turnover ===
+=== 재고 회전율 (Inventory Turnover) ===
 * inventory-turnover = COGS/inventory
+* 주어진 해에, 회사가 재고를 몇번이나 완전히 판매하는지
 
-=== Days Inventory ===
+=== 재고자산 회전일 (Days Inventory) ===
 * days-inventory = 365/inventory-turnover
+* 재고자산이 창고에 팔리기 전까지 저장되어있는 기간; 짧을 수록 회전율이 높음
 
 === Receivables Collection Period ===
 * receivables-collection-period = 365/(sales/receivables)
+* 회사가 sales한 물품/서비스에 대해 cash를 얼마나 빨리 받는지
 
 = 재무지표 =
 == PER (주가수익비율) ==
