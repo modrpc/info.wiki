@@ -1,7 +1,3 @@
-= Python etc =
-== Jupyter Notebooks ==
-* <u>[[Gallery of interesting Jupyter notebooks|https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#statistics-machine-learning-and-data-science]]</u>
-
 = 퀀트 사이트/블로그 =
 * [[genport|http://genport.newsystock.com]]: 시뮬레이션
 *  <u>[[qbits]]</u>
@@ -75,6 +71,10 @@
 * '''scipy.sparse''': sparse matrices and sparse linear system solvers
 * '''scipy.special''': wrapper around SPECFUN, a Fortran library implementing many common mathematical functions, such as the gamma function
 * '''scipy.stats''':  standard continuous and discrete probability distributions (density functions, samplers, continuous distribution functions), various statistical tests, and more descriptive statistics
+
+== Jupyter Notebooks ==
+* <u>[[Gallery of interesting Jupyter notebooks|https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#statistics-machine-learning-and-data-science]]</u>
+
 
 = R for Data Science =
 == R packages ==
