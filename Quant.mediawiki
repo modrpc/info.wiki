@@ -51,6 +51,7 @@
 * Pandas (Python Data Access Library): [[https://pandas.pydata.org]]
 ** builds on top of '''NumPy''' and provides richer classes for analysis of time series and tabular data
 * '''DataFrame''': [[https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html]]
+** [[Anatomy of DataFrame|https://medium.com/dunder-data/selecting-subsets-of-data-in-pandas-6fcd0170be9c]]
 * '''Pandas datareader''': [[https://pandas-datareader.readthedocs.io/en/latest]]
 ** data sources: [[http://pandas-datareader.readthedocs.io/en/latest/remote_data.html]]
 ** 네이버 금융에서 data 가져오기 [[http://excelsior-cjh.tistory.com/109]]
