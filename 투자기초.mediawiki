@@ -9,13 +9,18 @@
 ** [[S&P 500 Periodic Reinvestment Calculator|https://dqydj.com/sp-500-periodic-reinvestment-calculator-dividends/]]
 ** <u>[[10yr treasury return calculator|https://dqydj.com/treasury-return-calculator/]]</u>
 * <u>[[US inflation rate|http://www.in2013dollars.com/inflation-rate-in-2018]]</u>
-* [[US News Best Funds/ETFs Ranking|https://money.usnews.com/funds/search?category=long-term-bond&etfs=true]]
 * [[Investment calculator|https://www.calculator.net/investment-calculator.html]]
 
-* '''Vanguard''':
-** [[Top commission-Free ETFs on Vanguard|https://etfdb.com/type/commission-free/vanguard/#etfs&sort_name=ytd_percent_return&sort_order=desc&page=1]]
-*** [[PDF list of all commission-free ETFs|https://personal.vanguard.com/pdf/etfcfl.pdf]]
-** '''<u>[[Compare Funds|https://advisors.vanguard.com/web/c1/compare-products/]]</u>'''
+=== ETF Ranking ===
+* [[US News Best Funds/ETFs Ranking|https://money.usnews.com/funds/search?category=long-term-bond&etfs=true]]
+
+=== SPDR ===
+* [[SPRD Sector ETFs|http://www.sectorspdr.com/sectorspdr/?utm_source=investors&utm_medium=dailysectorupdate&utm_campaign=maincampaign]]
+
+=== Vanguard ===
+* [[Top commission-Free ETFs on Vanguard|https://etfdb.com/type/commission-free/vanguard/#etfs&sort_name=ytd_percent_return&sort_order=desc&page=1]]
+** [[PDF list of all commission-free ETFs|https://personal.vanguard.com/pdf/etfcfl.pdf]]
+* '''<u>[[Compare Funds|https://advisors.vanguard.com/web/c1/compare-products/]]</u>'''
 
 
 * '''Fidelity''':
