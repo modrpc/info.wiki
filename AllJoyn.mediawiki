@@ -1,4 +1,5 @@
 == Overview ==
+* '''OCF DOCS: [[https://openconnectivity.org/developer/specifications]]'''
 * Website: [https://allseenalliance.org/]
 ** Architecture: [https://allseenalliance.org/developers/learn/architecture]
 ** Downloading (REPO): [https://wiki.allseenalliance.org/develop/downloading_the_source]
