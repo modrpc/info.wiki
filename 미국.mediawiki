@@ -215,6 +215,7 @@
 * $1M 투자
 ** IT, 500 Index Fund, REIT ETF, US Treasury Fund, Long Term Bond Index Fund 에 분산
 * [[해외금융계좌 신고제도|http://www.nts.go.kr/tax/tax_13.asp?cinfo_key=MINF6820110317170006]]
+* [[401K calculator|https://www.calcxml.com/do/qua09]]
 
 == 자동차 ==
 * [[교통사고처리|http://www.koreadaily.com/news/read.asp?art_id=1474649]]
