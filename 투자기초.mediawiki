@@ -114,6 +114,7 @@
 * 부의 축적보다는 리스크 헤지 또는 부의 유지를 위한 수단
 
 = 투자 기법 =
+* [[Best ETF trading strategies|https://www.investopedia.com/articles/investing/090115/7-best-etf-trading-strategies-beginners.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=17917809&utm_medium=email]]
 == Dollar-Cost Averaging ==
 == Tax Loss Harvesting == 
 * [[Tax loss harvesting|https://www.thebalance.com/tax-loss-harvesting-2466541]]
@@ -121,3 +122,8 @@
 * Tax saving을 위해서는 파는 것보다, 새로운 cash를 투입해서 부족분을 새로 구입해서 비율을 맞추는 것이 더 낫다.
 == Smart Beta ==
 == Contrarian Investing ==
+== Asset Allocation ==
+== Swing Trading ==
+== Sector Rotation ==
+== Betting on Seasonal Trends ==
+== Hedging ==
