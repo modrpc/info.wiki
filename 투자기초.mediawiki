@@ -130,3 +130,5 @@
 == Sector Rotation ==
 == Betting on Seasonal Trends ==
 == Hedging ==
+== VIX Trading ==
+* [[VIX Trading Tools|https://www.nasdaq.com/article/vix-trading-tools-cm666772]]
