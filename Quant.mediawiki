@@ -75,6 +75,18 @@
 == Jupyter Notebooks ==
 * <u>[[Gallery of interesting Jupyter notebooks|https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#statistics-machine-learning-and-data-science]]</u>
 
+== f.fn() package ==
+* Built on top of Pandas, etc.
+=== Data retrieval ===
+* Get it from external service (by default, Yahoo! Finance)
+<code>
+  data = ffn('spy,efa', start='2010-01-01', end='2014-01-01')
+</code>
+
+
+=== Data Manipulation ===
+=== Performance measurement ===
+=== Numerical routines and financial functions ===
 
 = R for Data Science =
 == R packages ==
