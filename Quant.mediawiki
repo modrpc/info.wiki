@@ -77,12 +77,12 @@
 
 == f.fn() package ==
 * Built on top of Pandas, etc.
+* [[https://pmorissette.github.io/ffn]]
 === Data retrieval ===
 * Get it from external service (by default, Yahoo! Finance)
 <code>
   data = ffn('spy,efa', start='2010-01-01', end='2014-01-01')
 </code>
-
 
 === Data Manipulation ===
 === Performance measurement ===
