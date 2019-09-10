@@ -1,7 +1,7 @@
 = 경리 =
 == 일일업무 ==
 === 거래 기록 ===
-* 전표 (Voucher) 작성
+* [[전표 (Voucher) 작성|https://m.blog.naver.com/PostView.nhn?blogId=bubkiss&logNo=90010159084&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]
 
 [[https://github.com/modrpc/info/blob/master/pics/voucher.jpg]]
 ** 분개내용을 전표에 기재
