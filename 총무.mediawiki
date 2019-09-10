@@ -1,6 +1,6 @@
 = 경리 =
 == 일일업무 ==
-=== 거래 기록 ===
+=== 전표 작성 ===
 
 [[https://github.com/modrpc/info/blob/master/pics/voucher.jpg]]
 
