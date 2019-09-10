@@ -3,7 +3,7 @@
 === 거래 기록 ===
 * 전표 (Voucher) 작성
 
-[[https://github.com/modrpc/info/blob/master/pics/voucher.png]]
+[[https://github.com/modrpc/info/blob/master/pics/voucher.jpg]]
 
 * 분개: 거래 내용을 대변고하 차변에 나누어 적음
 
