@@ -326,7 +326,7 @@ module serial_tx(); ... endmodule
 * These days, video displays are connected through PCIe
 
 == USB ==
-=== USB OTG ===
+* [[wiki: USB 3.0|https://en.wikipedia.org/wiki/USB_3.0]]
 * [[wiki: USB On-The-Go|https://en.wikipedia.org/wiki/USB_On-The-Go]]
 
 == Infiniband ==
