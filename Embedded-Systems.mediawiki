@@ -325,6 +325,10 @@ module serial_tx(); ... endmodule
 ** This means "not time-multiplexed" (e.g. bus arbitrated)
 * These days, video displays are connected through PCIe
 
+== USB ==
+=== USB OTG ===
+* [[wiki: USB On-The-Go|https://en.wikipedia.org/wiki/USB_On-The-Go]]
+
 == Infiniband ==
 * IB for end users: [[http://www.mellanox.com/pdf/whitepapers/Intro_to_IB_for_End_Users.pdf]]
 
