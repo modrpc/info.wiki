@@ -1,6 +1,6 @@
 = 세무 일정 =
 * [[네이버 자모|https://cafe.naver.com/jamo2017/1012]]
-[[https://github.com/modrpc/info/blob/master/pics/biz-tax-sched.jpg]]
+[[https://github.com/modrpc/info/blob/master/pics/biz-tax-sched.png]]
 
 
 = 기초 정보 =
