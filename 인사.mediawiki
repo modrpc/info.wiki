@@ -1,15 +1,13 @@
-= 노무 기초 =
 
-== 피고용인 유형 ==
-[[https://github.com/modrpc/info/blob/master/pics/biz-hr-emp-types.png]]
-
-
-= 근로시간 관리 =
+= 근로시간 =
 * <u>[[근로시간 판단기준 및 주52시간 계산방법|https://mbanote2.tistory.com/356]]</u>
 
 
-= 인사 관리 =
+= 인사 =
 == 채용 ==
+== 피고용인 유형 ==
+[[https://github.com/modrpc/info/blob/master/pics/biz-hr-emp-types.png]]
+
 === 구인 공고 ===
 * 제출 서류
 ** 이력서
