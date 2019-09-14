@@ -1,3 +1,5 @@
+= 노무지식 기초 =
+* [[담덕의 노트 노무지식|https://mbanote2.tistory.com/category/%EC%9E%AC%EC%84%B8%EA%B2%BD%28%E8%B2%A1%E7%A8%85%E7%B6%93%29/%EB%85%B8%EB%AC%B4%EC%A7%80%EC%8B%9D]]
 
 = 근로시간 =
 * <u>[[근로시간 판단기준 및 주52시간 계산방법|https://mbanote2.tistory.com/356]]</u>
