@@ -81,6 +81,7 @@
 == 퇴직소득세 ==
 
 = 4대 보험 =
+[[https://github.com/modrpc/info/blob/master/pics/biz-hr-4insu.png]]
 == 건강보험 ==
 == 국민연금 ==
 == 고용보험 ==
