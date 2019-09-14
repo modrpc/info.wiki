@@ -1,4 +1,11 @@
 = 기초 =
+
+== 피고용인 유형 ==
+
+[[https://github.com/modrpc/info/blob/master/pics/biz-hr-emp-types.png]]
+
+
+
 == 고용인 현황파악 ==
 * 신상정보 (가족 사항), 성격, 연봉정보, 보너스, 음주, 흡연, 종교
 * key member: 여행 (서울, 외국); 여권 확인; 외국어
