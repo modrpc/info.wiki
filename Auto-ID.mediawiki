@@ -1,4 +1,4 @@
 = Overview =
 * Auto-ID comparison
 
-[[https://github.com/modrpc/info/blob/master/pics/autoid-compare.PNG]]
+[[https://github.com/modrpc/info/blob/master/pics/auto-id-compare.PNG]]
