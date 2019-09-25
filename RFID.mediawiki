@@ -4,3 +4,13 @@
 
 = Companies =
 * [[HID Global|https://www.hidglobal.com/products/rfid-tags/identification-technologies/in-tag]]
+
+= UPC vs EPC =
+* UPC:Barcode = EPC:RFID
+* UPC
+[[https://github.com/modrpc/info/blob/master/pics/upc.PNG]]
+* EPC
+[[https://github.com/modrpc/info/blob/master/pics/epc.PNG]]
+
+= RFID Interface Protocols =
+[[https://github.com/modrpc/info/blob/master/pics/rfid-interface-protocols.PNG]]
