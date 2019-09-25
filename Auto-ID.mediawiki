@@ -1,4 +1,7 @@
 = Overview =
-* Auto-ID comparison
+* Examples:
+** [[교통카드|https://m.blog.naver.com/PostView.nhn?blogId=jennyanydots&logNo=220542927106&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]: 카드 (RFID-based), 스마트폰 (NFC)
+** [[FastTrak|https://en.wikipedia.org/wiki/FasTrak]], [[E-ZPass|https://en.wikipedia.org/wiki/E-ZPass]]
 
+* Auto-ID comparison
 [[https://github.com/modrpc/info/blob/master/pics/auto-id-compare.PNG]]
