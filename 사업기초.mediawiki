@@ -1,4 +1,7 @@
 = 기초 정보 =
+== 창업 ==
+* [[음식점 창업|http://easylaw.go.kr/CSP/CsmMain.laf?csmSeq=839]]
+
 == 세금 ==
 * <u>'''[[홈택스|https://www.hometax.go.kr/ui/pp/agitx_index.html]]'''</u>
 
