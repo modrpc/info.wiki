@@ -1,12 +1,13 @@
 = 기초 정보 =
 == 창업 ==
 * [[음식점 창업|http://easylaw.go.kr/CSP/CsmMain.laf?csmSeq=839]]
+* '''[[자영업 나무위키|https://namu.wiki/w/%EC%9E%90%EC%98%81%EC%97%85]]'''
+
+=== 상권 분석 ===
+* [[상권분석 시스템|http://sg.smba.go.kr/main.sg#/main]]
 
 == 세금 ==
 * <u>'''[[홈택스|https://www.hometax.go.kr/ui/pp/agitx_index.html]]'''</u>
-
-== 자영업 ==
-* '''[[자영업 나무위키|https://namu.wiki/w/%EC%9E%90%EC%98%81%EC%97%85]]'''
 
 == 회사법 ==
 * [[회사의 종류|http://blog.naver.com/PostView.nhn?blogId=kcgs2002&logNo=120203757457]]
