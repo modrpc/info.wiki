@@ -8,7 +8,7 @@
 == 경제 정책 ==
 * [[통화정책 (monetary policy)|https://namu.wiki/w/%ED%86%B5%ED%99%94%20%EC%A0%95%EC%B1%85]]: 돈의 공급을 통해 금리 조절
 * [[재정정책 (fiscal policy)|https://namu.wiki/w/%EC%9E%AC%EC%A0%95%20%EC%A0%95%EC%B1%85]]: 정부 지출이나 세금을 조절하여 경제 관리
-* [[Fed 성공과 실패의 역사|http://www.hani.co.kr/arti/economy/finance/893441.html]]
+* <u>[[Fed 성공과 실패의 역사|http://www.hani.co.kr/arti/economy/finance/893441.html]]</u>
 
 == 금리 ==
 * '''기준금리''' (aka 정책금리): 금통위에서 결정; 한국은행에서 시중은행들에게 공급하는 자금에 대한 금리
