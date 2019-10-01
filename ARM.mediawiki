@@ -1,4 +1,13 @@
 = Overview =
+* <u>'''[[ARM Info Center|http://infocenter.arm.com/help/index.jsp]]'''</u>
+
+== Reference Manuals ==
+* [[ARM Architecture Reference Manual (ARMv7-A and ARMv7-R edition)|https://static.docs.arm.com/ddi0406/c/DDI0406C_C_arm_architecture_reference_manual.pdf]]
+* [[CORTEX-A15 MPCore Technical Refernce Manual|http://infocenter.arm.com/help/topic/com.arm.doc.ddi0438g/DDI0438G_cortex_a15_r3p2_trm.pdf]]
+
+== ARM Debugger ==
+* [[Lauterbach ARM Debugger|http://www2.lauterbach.com/pdf/debugger_arm.pdf]]
+
 == ARM7TDMI ==
 * ARM7TDMI: ARM7 + 16bit Thumb + JTAG debug + fast Multiplier + enhanced ICE
 ** 7 = ARM7 family.
