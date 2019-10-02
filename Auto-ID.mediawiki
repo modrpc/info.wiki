@@ -8,3 +8,8 @@
 
 = Auto-ID Comparison =
 [[https://github.com/modrpc/info/blob/master/pics/auto-id-compare.PNG]]
+ 
+
+= Applications =
+* [[Anti-Theft Devices|https://www.vendhq.com/blog/anti-theft-devices/]]
+** 1-bit transponder (cheap) can be used to detect unpaid goods at store exit
