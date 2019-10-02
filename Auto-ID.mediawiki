@@ -12,4 +12,4 @@
 
 = Applications =
 * [[Anti-Theft Devices|https://www.vendhq.com/blog/anti-theft-devices/]]
-** 1-bit transponder (cheap) can be used to detect unpaid goods at store exit
+** EAS (Electronic Article Surveillance): 1-bit transponder (cheap) can be used to detect unpaid goods at store exit
