@@ -4,3 +4,5 @@
 
 = 창업 아이디어 =
 == SW-DEFINED RFID (SDR) 시스템 == 
+* [[Complete Software Defined RFID System Using
+GNU Radio|https://pdfs.semanticscholar.org/1aaf/a49e502f1658fa93dc60bb77e56726bd790c.pdf]]
