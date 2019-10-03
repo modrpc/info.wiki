@@ -4,5 +4,5 @@
 
 = 창업 아이디어 =
 == SW-DEFINED RFID (SDR) 시스템 == 
-* [[Complete Software Defined RFID System Using GNU Radio|https://pdfs.semanticscholar.org/1aaf/a49e502f1658fa93dc60bb77e56726bd790c.pdf]]
+* [[Complete Software Defined RFID System Using GNU Radio|https://pdfs.semanticscholar.org/1aaf/a49e502f1658fa93dc60bb77e56726bd790c.pdf]] ([[paper|https://www.researchgate.net/publication/261380671_Complete_software_defined_RFID_system_using_GNU_radio]])
 * [[RFIDler - A Software Defined RFID Reader/Writer/Emulator|https://www.kickstarter.com/projects/1708444109/rfidler-a-software-defined-rfid-reader-writer-emul]]
