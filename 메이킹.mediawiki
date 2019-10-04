@@ -2,6 +2,10 @@
 == 자금 마련 ==
 * 정부지원금 신청 (정부지원사업계획서 작성)
 
+== 비즈니스 모델 ==
+* [[비즈니스모델 분석방법 10가지|https://brunch.co.kr/@lhilosophy/43]]
+* Osterwalder's book: Business Model Generation 읽을것
+
 = 창업 아이디어 =
 == SW-DEFINED RFID (SDR) 시스템 == 
 * [[Complete Software Defined RFID System Using GNU Radio|https://pdfs.semanticscholar.org/1aaf/a49e502f1658fa93dc60bb77e56726bd790c.pdf]] ([[paper|https://www.researchgate.net/publication/261380671_Complete_software_defined_RFID_system_using_GNU_radio]])
