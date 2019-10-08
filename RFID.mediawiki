@@ -1,7 +1,9 @@
 = Overview =
 * [[wiki|https://en.wikipedia.org/wiki/Radio-frequency_identification]]
-* [[How does RFID work?|https://www.abr.com/what-is-rfid-how-does-rfid-work/]]
-* [[FastTrak uses RFID|https://en.wikipedia.org/wiki/FasTrak]]
+** [[How does RFID work?|https://www.abr.com/what-is-rfid-how-does-rfid-work/]]
+** [[FastTrak uses RFID|https://en.wikipedia.org/wiki/FasTrak]]
+* <u>[[RFID Journal|https://www.rfidjournal.com/]]</u>
+
 
 = Companies =
 * [[HID Global|https://www.hidglobal.com/products/rfid-tags/identification-technologies/in-tag]]
