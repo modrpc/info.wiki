@@ -27,7 +27,7 @@
 |-
 !colspan="3" | 기타
 |-
-| rowspan="3" | Life
+| rowspan="2" | Life
 | style="text-align:right;color:green;" | [[미국]]
 | [[미국주택|주택]], [[B2K]], [[KSETUP]], [[KBOOST]]
 |-
