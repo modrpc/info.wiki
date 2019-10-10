@@ -5,6 +5,7 @@
 * <u>[[RFID Journal|https://www.rfidjournal.com/]]</u>
 
 == Radio ==
+* [[antenna|https://en.wikipedia.org/wiki/Antenna_(radio)]]
 * [[Near and far field|https://en.wikipedia.org/wiki/Near_and_far_field]]
 
 = Companies =
