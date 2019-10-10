@@ -4,6 +4,8 @@
 ** [[FastTrak uses RFID|https://en.wikipedia.org/wiki/FasTrak]]
 * <u>[[RFID Journal|https://www.rfidjournal.com/]]</u>
 
+== Radio ==
+* [[Near and far field|https://en.wikipedia.org/wiki/Near_and_far_field]]
 
 = Companies =
 * [[HID Global|https://www.hidglobal.com/products/rfid-tags/identification-technologies/in-tag]]
