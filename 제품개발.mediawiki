@@ -21,6 +21,7 @@
 
 == 커피 ==
 * [[커피|커피 기초지식]]
+* 커피 원가 계산: [[커피원가1|https://wangca8.tistory.com/49]], [[커피원가2|https://brunch.co.kr/@adbada/95]], [[커피원가3|https://brunch.co.kr/@adbada/96]], [[직접 로스팅 비용|https://gundek.tistory.com/entry/카페에서-로스팅을-직접-한다면-얼마나-더-절약을-할-수-있을까]]
 
 = 제품 라인업 =
 == 기존 제품 ==
