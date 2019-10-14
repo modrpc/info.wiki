@@ -1,8 +1,17 @@
 = Overview =
+* [[btessentials.com|http://www.btessentials.com]]
+
+== Lectures ==
+
 * Sparkfun Bluetooth Basics: [[https://learn.sparkfun.com/tutorials/bluetooth-basics]]
 * Bluetooth slides: [[http://www.althos.com/tutorial/Bluetooth-tutorial-title-slide.html]]
 * '''Bluetooth Meshing''': [https://ilumi.co/blogs/pulse/how-will-bluetooth-5-impact-bluetooth-mesh-networks]
 * BLE API for Linux: [https://stackoverflow.com/questions/35389894/bluetooth-low-enery-on-linux-api]
+* [[ellisys Bluetooth lectures|https://www.youtube.com/watch?v=eZGixQzBo7Y&list=PLYj4Cw17Aw7ypuXt7mDFWAyy6P661TD48]]
+
+== Bluetooth Programming  ==
+* <U<[[Intro to Bluetooth Programming
+https://people.csail.mit.edu/albert/bluez-intro/]]</u>
 
 = Basics =
 * Good for wirelessly tramitting small amounts of data over a short range (<100m)
