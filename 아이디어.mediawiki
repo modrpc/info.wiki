@@ -7,6 +7,8 @@
 
 
 == RFID Location Service ==
+* RFID blocking이 가능하다
+* 즉, n개의 RFID tag과 n개의 blocker가 있다면, 이들의 조합으로 2^n 의 다른 정보를 나타낼수 있음
 
 == 쇼핑 대행 서비스 ==
 * 정해진 가맹점에 대해 쇼핑을 신청하면, 대신 쇼핑해줌
