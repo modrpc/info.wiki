@@ -17,7 +17,7 @@
 
 
 === Printable RFID Tags ===
-* Already there are RFID printers: [[https://www.zebra.com/us/en/products/printers/rfid.html#mainpar-productseries_7d99]]
+* There are already [[RFID printers|https://www.zebra.com/us/en/products/printers/rfid.html#mainpar-productseries_7d99]]
 
 === RFID Location Service ===
 * RFID blocking이 가능하다
