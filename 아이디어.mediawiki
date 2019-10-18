@@ -11,6 +11,10 @@
 * RFID tag에 대해서, 들어간 정보를 QR code로 mapping하고 이를 main server에 연결시켜, tag가 포함한 특정한 정보를 보여줌
 * 96-bit 는 key로 사용되고, payload는 arbitrary 정보가 된다.
 
+=== RFID Mesh Networking ===
+* n개의 passive RFID tag
+* 하나의 considerable power를 가진 gateway
+
 === RFID Location Service ===
 * RFID blocking이 가능하다
 * 즉, n개의 RFID tag과 n개의 blocker가 있다면, 이들의 조합으로 2^n 의 다른 정보를 나타낼수 있음
