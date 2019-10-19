@@ -24,3 +24,5 @@
 * RFID blocking이 가능하다
 * 즉, n개의 RFID tag과 n개의 blocker가 있다면, 이들의 조합으로 2^n 의 다른 정보를 나타낼수 있음
 
+= STEP #1: 사업계획서 작성 =
+* [[사업계획서 작성|http://m.blog.daum.net/tksdndls/1002?tp_nil_a=2]]
