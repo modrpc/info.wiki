@@ -1,9 +1,12 @@
 
 
 = 정보 =
+== 정부기관 ==
 * [[중소벤처기업부 창업지원센터|https://www.k-startup.go.kr/]]
 ** [[중장년 창업지원|https://www.k-startup.go.kr/homepage/businessManage/businessManageFunction.do?mid=1532&sid=118&itemSeq=1072]]
 * [[목포벤처지원센터|http://www.jnscc.or.kr/]]
+== 동향분석 ==
+* <u>[[전자통신동향분석|https://ettrends.etri.re.kr/ettrends]]</u>
 
 = 창업 아이디어 =
 == RFID ==
