@@ -6,8 +6,8 @@
 * [[ETRI: RFID 기술수준과 도입 사례 (2006)|https://ettrends.etri.re.kr/ettrends/99/0905000695/21-3_137_146.pdf]]
 
 == RFID Stores ==
-** [[Atlas RFID Store|https://www.atlasrfidstore.com]]
-** '''[[SparkFun RFID Tutorials|https://www.sparkfun.com/search/results?term=RFID]]'''
+* [[Atlas RFID Store|https://www.atlasrfidstore.com]]
+* '''[[SparkFun RFID Tutorials|https://www.sparkfun.com/search/results?term=RFID]]'''
 
 
 == Radio ==
