@@ -1,6 +1,4 @@
-
-
-= 정보 =
+= Overview =
 == 정부기관 ==
 * [[중소벤처기업부 창업지원센터|https://www.k-startup.go.kr/]]
 ** [[중장년 창업지원|https://www.k-startup.go.kr/homepage/businessManage/businessManageFunction.do?mid=1532&sid=118&itemSeq=1072]]
