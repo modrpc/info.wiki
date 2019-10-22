@@ -3,7 +3,10 @@
 ** [[How does RFID work?|https://www.abr.com/what-is-rfid-how-does-rfid-work/]]
 ** [[FastTrak uses RFID|https://en.wikipedia.org/wiki/FasTrak]]
 * <u>[[RFID Journal|https://www.rfidjournal.com/]]</u>
+
+== Survey ==
 * [[ETRI: RFID 기술수준과 도입 사례 (2006)|https://ettrends.etri.re.kr/ettrends/99/0905000695/21-3_137_146.pdf]]
+* [[RFID의 과제와 전망|https://www.itfind.or.kr/WZIN/jugidong/1164/116402.htm]]
 
 == RFID Stores ==
 * [[Atlas RFID Store|https://www.atlasrfidstore.com]]
@@ -18,6 +21,8 @@
 * [[HID Global|https://www.hidglobal.com/products/rfid-tags/identification-technologies/in-tag]]
 * [[두손 씨앤아이|http://doosoun-cni.com/%ec%a0%9c%ed%92%88%ea%b3%bc-%ec%84%9c%eb%b9%84%ec%8a%a4/rfid/]]
 * [[에니아소프트|http://www.eniasoft.com/sub.php?menukey=16]]
+* [[아이디로 Visible RFID 시스템|http://idro.co.kr/?ckattempt=1]]
+
 
 = UPC vs EPC =
 * UPC:Barcode = EPC:RFID
