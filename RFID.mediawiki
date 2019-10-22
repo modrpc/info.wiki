@@ -14,6 +14,7 @@
 
 = Companies =
 * [[HID Global|https://www.hidglobal.com/products/rfid-tags/identification-technologies/in-tag]]
+* [[두손 씨앤아이|http://doosoun-cni.com/%ec%a0%9c%ed%92%88%ea%b3%bc-%ec%84%9c%eb%b9%84%ec%8a%a4/rfid/]]
 
 = UPC vs EPC =
 * UPC:Barcode = EPC:RFID
