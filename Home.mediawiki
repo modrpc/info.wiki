@@ -23,7 +23,7 @@
 !colspan="2" | Hardware Systems
 |-
 | <u>'''[[Embedded Systems]]'''</u>
-| [[Xtensa]], [[ARM]], [[Embedded Linux]], <u>'''''[[IoT|IoT Platforms]]'''''</u>
+| [[Xtensa]], [[ARM]], [[Embedded Linux]], <u>'''''[[IoT|IoT Platforms]]'''''</u>. '''[[메이킹]]'''
 |-
 | <u>'''[[SOC Design]]'''</u>
 | <u>'''[[Digital Systems]]'''</u>, '''[[SystemC]]''', [[TLM]], [[UVM]], [[SystemVerilog]], [[PXP]]
