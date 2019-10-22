@@ -5,10 +5,8 @@
 ** [[중장년 창업지원|https://www.k-startup.go.kr/homepage/businessManage/businessManageFunction.do?mid=1532&sid=118&itemSeq=1072]]
 * [[목포벤처지원센터|http://www.jnscc.or.kr/]]
 
-= 사업 아이디어 =
-
+= 창업 아이디어 =
 == RFID ==
-
 === RFID Mapping Service ===
 * RFID tag에 대해서, 들어간 정보를 QR code로 mapping하고 이를 main server에 연결시켜, tag가 포함한 특정한 정보를 보여줌
 * 96-bit 는 key로 사용되고, payload는 arbitrary 정보가 된다.
