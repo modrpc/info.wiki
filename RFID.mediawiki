@@ -7,6 +7,7 @@
 == Survey ==
 * [[ETRI: RFID 기술수준과 도입 사례 (2006)|https://ettrends.etri.re.kr/ettrends/99/0905000695/21-3_137_146.pdf]]
 * [[RFID의 과제와 전망|https://www.itfind.or.kr/WZIN/jugidong/1164/116402.htm]]
+* [[RFID 프린터 시장|https://www.itfind.or.kr/COMIN/file42103-%ea%b5%ad%eb%82%b4%20RFID%20%ed%94%84%eb%a6%b0%ed%84%b0%20%ec%8b%9c%ec%9e%a5%20%eb%86%93%ea%b3%a0%20%ea%b5%ad%ec%82%b0%ea%b3%bc%20%ec%99%b8%ec%82%b0%e2%80%98%eb%b9%85%eb%b1%85%e2%80%99.pdf]]
 
 == RFID Stores ==
 * [[Atlas RFID Store|https://www.atlasrfidstore.com]]
