@@ -1,0 +1,6 @@
+= Overview =
+* [[NFC and RFID?|https://electronics.howstuffworks.com/difference-between-rfid-and-nfc.htm]]
+
+= APIs =
+== Apple API ==
+* [[Core NFC API|https://developer.apple.com/documentation/corenfc]]
