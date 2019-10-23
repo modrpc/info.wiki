@@ -13,7 +13,12 @@
 * '''forwarding''': packets are moved through '''intermiediate nodes'''
 * '''routing''': it's about building forwarding table -- i.e. determines which next node  to forward
 
-= Network Programming =
+= Special Topics =
+== Ad Hoc 네트워크 ==
+* [[Ad Hoc 네트워크 소개|https://blog.acronym.co.kr/128]]
+
+
+= 네트웍 프로그래밍 =
 == Asynchornous Network Programming ==
 * '''A very nice article''': [http://www.nightmare.com/medusa/async_sockets.html]
 
