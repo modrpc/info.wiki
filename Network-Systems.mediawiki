@@ -14,8 +14,11 @@
 * '''routing''': it's about building forwarding table -- i.e. determines which next node  to forward
 
 = Special Topics =
-== Ad Hoc 네트워크 ==
+== Wireless Ad Hoc 네트워크 ==
+* [[Wikipedia|https://en.wikipedia.org/wiki/Wireless_ad_hoc_network]]
 * [[Ad Hoc 네트워크 소개|https://blog.acronym.co.kr/128]]
+** Tree-based protocol
+** Mesh-based protocol
 
 
 = 네트웍 프로그래밍 =
