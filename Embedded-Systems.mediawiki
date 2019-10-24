@@ -1,5 +1,5 @@
 = Overview =
-* 임베디드 Recipe: [http://recipes.egloos.com/]
+* <u>임베디드 Recipe: [http://recipes.egloos.com/]</u>
 
 = Software Layer =
 == BIOS vs BSP vs Firmware ==
