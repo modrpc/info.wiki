@@ -124,6 +124,7 @@
 * (+) Can accommodate a wide variety of devices
 * (+) No clock skew or synchronization problems
 * '''UART good intro''': [[https://learn.sparkfun.com/tutorials/serial-communication/uarts]]
+** [[RS-232 vs TTL serial communication|https://www.sparkfun.com/tutorials/215]]
 * '''Lower-level great article''': [[http://www.simplyembedded.org/tutorials/msp430-uart/]]
 
 [[https://github.com/modrpc/info/blob/master/pics/ttl-uart-pinout.jpg]]
