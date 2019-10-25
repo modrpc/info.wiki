@@ -1,7 +1,6 @@
 = 일상 =
-* [[여행]], [[저술]]
-== 매일 할 일 ==
 
+== 매일 할 일 ==
 * 외국어 공부
 ** 영어/[[일본어]]/프랑스어/이탈리아어 공부
 
@@ -9,9 +8,6 @@
 ** Mankiw의 책 읽을것
 ** Vanguard/Fidelity/Schwab 검토
 ** CNBC 볼것
-
-
-
 
 = 영화 =
 * [[시네필 안내서|https://namu.wiki/w/%EC%8B%9C%EB%84%A4%ED%95%84%20%EC%95%88%EB%82%B4%EC%84%9C]]
@@ -26,13 +22,17 @@
 * [[이노우에 요스이|https://m.blog.naver.com/magicsoup79/221287325743]]
 * [[요시다 타쿠로|http://blog.daum.net/_blog/BlogTypeView.do?blogid=0VZTl&articleno=485&categoryId=2&regdt=20170829103248]]
 
-= 오디오 =
+== 오디오 ==
 * [[풀레인지|http://www.fullrange.kr]]
 * [[Audiophile Resource Guide|http://www.reviewlab.com/audiophile-guide/]]
 
 = 운동 =
 * 유달산 등반
 * Gym/Sauna
+
+
+= 여행 =
+* [[여행]]
 
 = 항해 =
 * [[블루마린 요트|http://blue-marine.co.kr/main/bbs/board.php?bo_table=used_yacht]]
@@ -50,6 +50,6 @@
 
 = 목표 =
 == CS 책 집필 ==
-* CS principles
+* [[저술]]: CS principles
 
 == iPhone/Android App ==
