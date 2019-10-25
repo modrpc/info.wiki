@@ -1,25 +1,54 @@
 = 일상 =
-* [[여행]], [[항해]], [[음악]], [[저술]]
-
-== 영화 ==
-* [[시네필 안내서|https://namu.wiki/w/%EC%8B%9C%EB%84%A4%ED%95%84%20%EC%95%88%EB%82%B4%EC%84%9C]]
-* [[죽기 전에 꼭 봐야할 1001개의 영화 |https://namu.wiki/w/%EC%A3%BD%EA%B8%B0%20%EC%A0%84%EC%97%90%20%EA%BC%AD%20%EB%B4%90%EC%95%BC%20%ED%95%A0%20%EC%98%81%ED%99%94%201001]]
-
+* [[여행]], [[저술]]
 == 매일 할 일 ==
 
-=== 외국어 공부 ===
+== 외국어 공부 ==
 * 영어/[[일본어]]/프랑스어/이탈리아어 공부
 
-=== 경제공부 ===
+== 경제공부 ==
 * Vanguard/Fidelity/Schwab 검토
 * CNBC 볼것
 
-=== 운동 ===
+
+
+
+= 영화 =
+* [[시네필 안내서|https://namu.wiki/w/%EC%8B%9C%EB%84%A4%ED%95%84%20%EC%95%88%EB%82%B4%EC%84%9C]]
+* [[죽기 전에 꼭 봐야할 1001개의 영화 |https://namu.wiki/w/%EC%A3%BD%EA%B8%B0%20%EC%A0%84%EC%97%90%20%EA%BC%AD%20%EB%B4%90%EC%95%BC%20%ED%95%A0%20%EC%98%81%ED%99%94%201001]]
+
+= 음악 =
+* [[재즈와 고전음악 blog| http://blog.daum.net/01193744757/91]]
+* [[까칠한 클리식|http://www.kkacl.com]]
+* <u>'''[[쇼난 비치 FM|https://www.beachfm.co.jp/]]'''</u>
+* <u>'''[[KCSM|https://kcsm.org/]]'''</u>: Bay Area Jazz 91.1Mhz
+* <u>'''[[KDFC|https://www.kdfc.com/]]'''</u>: Bay Area Classical Music 104.9Mhz
+* [[이노우에 요스이|https://m.blog.naver.com/magicsoup79/221287325743]]
+* [[요시다 타쿠로|http://blog.daum.net/_blog/BlogTypeView.do?blogid=0VZTl&articleno=485&categoryId=2&regdt=20170829103248]]
+
+= 오디오 =
+* [[풀레인지|http://www.fullrange.kr]]
+* [[Audiophile Resource Guide|http://www.reviewlab.com/audiophile-guide/]]
+
+= 운동 =
 * 유달산 등반
 * Gym/Sauna
 
-== 목표 ==
-=== CS 책 집필 ===
+= 항해 =
+* [[블루마린 요트|http://blue-marine.co.kr/main/bbs/board.php?bo_table=used_yacht]]
+* [[우리선박매매|http://www.wooriboat.com]]
+* Google-search "yacht sale"
+
+== 요트 ==
+* 한국
+** [[요트여행 기사|http://www.koreadaily.com/news/read.asp?art_id=3611613]]
+** [[목포 요트 마리나|http://www.mokpo-marina.com/]]
+** [[입문|http://www.myseastory.com/home/c1be1.htm]]
+
+* California
+** [[CA boating law & regulation|https://www.boat-ed.com/california/boating_law.html]]
+
+= 목표 =
+== CS 책 집필 ==
 * CS principles
 
-=== iPhone/Android App ===
+== iPhone/Android App ==
