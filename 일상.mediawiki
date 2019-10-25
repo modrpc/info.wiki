@@ -27,7 +27,10 @@
 * [[Audiophile Resource Guide|http://www.reviewlab.com/audiophile-guide/]]
 
 = 사진 =
-* Food Photography
+== Basics ==
+* [[aperture|https://www.nikonusa.com/en/learn-and-explore/a/tips-and-techniques/understanding-maximum-aperture.html#]]
+
+== Food Photography ==
 ** [[Lighting Products|https://fujilove.com/food-photography-on-fujifilm-x-lighting-instant-noodles/]]
 ** [[Adorama xe-1 w/ 35mm lens|https://www.adorama.com/alc/0014319/article/New-Tools-At-Work-Fantastic-Food-Photography-with-the-Fujifilm-XE-1]]
 
