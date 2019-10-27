@@ -28,7 +28,15 @@
 
 = 사진 =
 == Basics ==
-* [[aperture|https://www.nikonusa.com/en/learn-and-explore/a/tips-and-techniques/understanding-maximum-aperture.html#]]
+* [[노출을 조절하는 세가지 요소|https://it.donga.com/13706/]]: 조리개 크기 (aperture size), 셔터 속도 (shutter speed), ISO 감도 (ISO film speed)
+* [[조리개 크기|https://namu.wiki/w/%EC%A1%B0%EB%A6%AC%EA%B0%9C]]
+** [[aperture|https://www.nikonusa.com/en/learn-and-explore/a/tips-and-techniques/understanding-maximum-aperture.html#]]
+* [[셔터 속도|https://namu.wiki/w/%EC%85%94%ED%84%B0%20%EC%86%8D%EB%8F%84]]
+** [[위키|https://ko.wikipedia.org/wiki/%EC%85%94%ED%84%B0_%EC%86%8D%EB%8F%84]]
+** [[Sony: 셔터 속도|https://www.sony.co.kr/electronics/support/articles/S500079625]]
+* [[ISO 감도|https://namu.wiki/w/%EA%B0%90%EB%8F%84(%EC%82%AC%EC%A7%84)]]
+
+
 
 == Food Photography ==
 ** [[Lighting Products|https://fujilove.com/food-photography-on-fujifilm-x-lighting-instant-noodles/]]
