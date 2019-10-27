@@ -28,7 +28,8 @@
 
 = 사진 =
 == Basics ==
-* [[노출을 조절하는 세가지 요소|https://it.donga.com/13706/]]: 조리개 크기 (aperture size), 셔터 속도 (shutter speed), ISO 감도 (ISO film speed)
+[[https://github.com/modrpc/info/blob/master/pics/camera-exposure.jpg]]
+* [[노출을 조절하는 세가지 요소|https://namu.wiki/w/%EB%85%B8%EC%B6%9C(%EC%82%AC%EC%A7%84)]]: 조리개 크기 (aperture size), 셔터 속도 (shutter speed), ISO 감도 (ISO film speed) [[https://it.donga.com/13706/]]
 * [[조리개 크기|https://namu.wiki/w/%EC%A1%B0%EB%A6%AC%EA%B0%9C]]: 렌즈를 통해 들어오는 빛의 양을 조절
 ** [[aperture|https://www.nikonusa.com/en/learn-and-explore/a/tips-and-techniques/understanding-maximum-aperture.html#]]
 ** aka F-stop; f/1.4 또는 F1.4 또는 1:1.4 등으로 표기
