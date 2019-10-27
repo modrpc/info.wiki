@@ -36,7 +36,7 @@
 * [[셔터 속도|https://namu.wiki/w/%EC%85%94%ED%84%B0%20%EC%86%8D%EB%8F%84]]
 ** [[위키|https://ko.wikipedia.org/wiki/%EC%85%94%ED%84%B0_%EC%86%8D%EB%8F%84]]
 ** [[Sony: 셔터 속도|https://www.sony.co.kr/electronics/support/articles/S500079625]]
-* [[ISO 감도|https://namu.wiki/w/%EA%B0%90%EB%8F%84(%EC%82%AC%EC%A7%84)]]
+* [[ISO 감도|https://namu.wiki/w/%EA%B0%90%EB%8F%84(%EC%82%AC%EC%A7%84)]]: 감광면의 빛에 대한 민감성; '''낮을수록 노이즈가 적고, 높을수록 흔들림에 강하다'''
 
 == Food Photography ==
 ** [[Lighting Products|https://fujilove.com/food-photography-on-fujifilm-x-lighting-instant-noodles/]]
