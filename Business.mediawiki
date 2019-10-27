@@ -32,7 +32,7 @@
 | [[미국주택|주택]], [[B2K]], [[KSETUP]]
 |-
 | style="text-align:right;color:green;" | 한국
-| [[일상]], [[음식]], [[건강]], <u>[[Stuffs]]</u>
+| [[일상]], [[음식]], [[건강]], [[여행]], <u>[[Stuffs]]</u>
 |-
 | rowspan="3" | Laws
 | style="text-align:right;color:green;" | 공법 
