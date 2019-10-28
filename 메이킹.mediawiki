@@ -44,7 +44,8 @@
 
 = 창업 아이디어 =
 == 포인트 카드 앱 ==
-* 업소들이 등록해서 사용할수 있도록
+* 소규모 업소들이 등록해서 사용할수 있도록
+* [[멤버쉽 관리 앱들|http://news.appstory.co.kr/apps9183]]
 
 == RFID ==
 === RFID Mapping Service ===
