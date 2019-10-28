@@ -2,10 +2,6 @@
 * [[담덕의 노트 노무지식|https://mbanote2.tistory.com/category/%EC%9E%AC%EC%84%B8%EA%B2%BD%28%E8%B2%A1%E7%A8%85%E7%B6%93%29/%EB%85%B8%EB%AC%B4%EC%A7%80%EC%8B%9D]]
 * [[백종원: 싸가지없는 아르바이트생이 생기는 이유|https://m.post.naver.com/viewer/postView.nhn?volumeNo=17133439&memberNo=44054241]]
 
-= 근로시간 =
-* <u>[[근로시간 판단기준 및 주52시간 계산방법|https://mbanote2.tistory.com/356]]</u>
-
-
 = 인사 =
 == 채용 ==
 == 피고용인 유형 ==
@@ -60,6 +56,10 @@
 == 연장근로수당 ==
 == 야간근로수당 ==
 * 야간근로: 오후 10시부터 다음날 오전 6시까지
+
+= 근로시간 =
+* <u>[[근로시간 판단기준 및 주52시간 계산방법|https://mbanote2.tistory.com/356]]</u>
+
 
 = 휴일 관리 =
 == 법정휴일 ==
