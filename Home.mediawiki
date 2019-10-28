@@ -26,7 +26,7 @@
 | [[Xtensa]], [[ARM]], [[Embedded Linux]], <u>'''''[[IoT|IoT Platforms]]'''''</u>. '''[[메이킹]]'''
 |-
 | <u>'''[[SOC Design]]'''</u>
-| <u>'''[[Digital Systems]]'''</u>, '''[[SystemC]]''', [[TLM]], [[UVM]], [[SystemVerilog]], [[PXP]]
+| <u>'''[[Digital Systems]]'''</u>, '''[[SystemC]]''', [[TLM]], [[UVM]], [[SystemVerilog]]
 |-
 !colspan="2" | Programming Systems
 |-
