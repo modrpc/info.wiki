@@ -27,6 +27,7 @@
 
 === 계약/근로계약서 작성 ===
 * [[고용노동부 근로계약서 가이드|https://www.moel.go.kr/mainpop2.do]]
+** '''[[전자근로계약서|https://www.work.go.kr/useInfo/workContract/workContractInfo.do]]'''
 ** [[근로계약서 작성|https://mbanote2.tistory.com/354]]
 ** 추가로, '''비밀유지서약''', '''전직금지약정''', '''개인정보동의''' 등의 추가 동의서에 사인을 받는 것도 좋음
 ** 단, '''손해배상약정'''에 대한 계약은 법에의해 체결이 금지됨
