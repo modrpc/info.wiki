@@ -3,7 +3,7 @@
 !colspan="2"|Systems General
 |-
 |  
-| '''[[Principles]]''', '''[[Numbers]]''',  <u>[[Tools]]</u>, '''[[Ideas]]''',   '''[[etc|https://github.com/modrpc/info/wiki/Business]]'''  
+| '''[[Principles]]''', '''[[Numbers]]''',  <u>[[Tools]]</u>,  '''[[etc|https://github.com/modrpc/info/wiki/Business]]'''  
 |-
 !colspan="2" | Software Systems
 |- 
