@@ -11,11 +11,11 @@
 ** <u>[[위택스|http://www.wetax.go.kr]]</u>: 지방세 납부
 ** <u>[[세금카드납부서비스|http://www.cardrotax.or.kr]]<u>
 
+== 세금 계산기 ==
+* <u>[[셀리몬 세금계산기|https://www.sellymon.com/]]</u>
+
 == 세금의 이해 ==
 * [[종합과세 vs 분리과세|https://brunch.co.kr/@crpark/89]]
-
-== 세금 관련 정보 ==
-* <u>[[셀리몬 세금계산기|https://www.sellymon.com/]]</u>
 
 == 세무 일정 ==
 * [[네이버 자모|https://cafe.naver.com/jamo2017/1012]]
