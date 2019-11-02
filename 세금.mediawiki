@@ -21,6 +21,7 @@
 * [[네이버 자모|https://cafe.naver.com/jamo2017/1012]]
 [[https://github.com/modrpc/info/blob/master/pics/biz-tax-sched.png]]
 
+
 == 세테크 요령 ==
 * 세무증빙에 필요한 서류들을 작성/보관한다
 ** 회계장부: 사업자가 작성한 거래 기록
@@ -36,6 +37,9 @@
 
 * 기부금
 ** 남은 제품 기부 (매일)
+
+== 법인사업자 전환 ==
+* [[https://www.hankyung.com/news/article/2019091272165]]
 
 = 소득세 =
 * 크게 셋으로 나뉨
