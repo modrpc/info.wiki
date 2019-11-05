@@ -42,6 +42,7 @@
 ** [https://www.sw-eng.kr/member/customer/Webzine/BoardView.do?boardId=00000000000000045080&currPage=&searchPrefaceId=&titOrder=&writeOrder=&regDtOrder=&searchCondition=TOT&searchKeyword= IOT 아키텍쳐]
 ** [https://www.sw-eng.kr/member/customer/Webzine/BoardView.do?boardId=00000000000000045192&currPage=&searchPrefaceId=&titOrder=&writeOrder=&regDtOrder=&searchCondition=TOT&searchKeyword= IOT 보안]
 
+
 = 창업 아이디어 =
 == 포인트 카드 앱 ==
 * 소규모 업소들이 등록해서 사용할수 있도록
