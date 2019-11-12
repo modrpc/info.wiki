@@ -7,6 +7,7 @@
 == 동향분석 ==
 * <u>[[전자통신동향분석|https://ettrends.etri.re.kr/ettrends]]</u>
 * [[구독생활자 3인의 구독 리스트|http://finance.daum.net/news/NDM8QgQWJE]]
+* [[간편결제 시스템|https://namu.wiki/w/%EA%B0%84%ED%8E%B8%20%EA%B2%B0%EC%A0%9C%20%EC%84%9C%EB%B9%84%EC%8A%A4]]
 
 
 == Sensors ==
