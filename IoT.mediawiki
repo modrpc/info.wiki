@@ -15,7 +15,7 @@
 | '''[[Meadow]]''', [[Mongoose OS (esp32)]], [[GoCircuit]],  '''[[Inferno]]''', [[OpenDOF]], [[IIC]], [[SmartThings]], [[Google Nest]], [[Zonoff]], [[Nogs | http://nogs.cc]], [[Blynk | http://www.blynk.cc]], [[TinyOS]], [[Contiki OS]], [[The Thread Group]], [[Ocean Mobius Platform]], '''[[D-Bus | https://dbus.freedesktop.org/doc/dbus-tutorial.html]]''', [[Alexa API | https://developer.amazon.com/public/solutions/alexa/alexa-voice-service/content/avs-api-overview]]
 |-
 | '''[[Wireless/Wired Protocols]]'''
-| [[Bluetooth]], [[ZigBee]], [[Wi-Fi]], [[Zwave]], [[LoRa]], [[NFC]], <u>[[Auto-ID]]</u> ('''[[RFID]]''', [[Touch Memory]], [[Smart Card]]), [[Amazon Sidewalk]], [[Wireless Sensor Network]]
+| [[Bluetooth]], [[ZigBee]], [[Wi-Fi]], [[Zwave]], [[LoRa]], '''<u>[[NFC]]</u>''', <u>[[Auto-ID]]</u> ('''[[RFID]]''', [[Touch Memory]], [[Smart Card]]), [[Amazon Sidewalk]], [[Wireless Sensor Network]]
 |-
 |-
 | '''Communication Theory'''
