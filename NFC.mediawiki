@@ -4,3 +4,6 @@
 = APIs =
 == Apple API ==
 * [[Core NFC API|https://developer.apple.com/documentation/corenfc]]
+
+== Android API ==
+* [[Android NFC|https://developer.android.com/guide/topics/connectivity/nfc?authuser=1]]
