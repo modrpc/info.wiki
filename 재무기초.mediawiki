@@ -67,6 +67,8 @@
 == 이익창출 (Profitability) ==
 === Profit Margin ===
 * profit-margin = net-profit/revenue
+* profit margin이 우지 또는 개선된다는 것은 재조원가/operating expense등이 줄어들었다는 것 (경영진의 능력발휘 또는 제조분야가 효율성 개선을 하고 있다는 의미)
+* 또는 gross profit margin도 의미가 있음
 
 === Return on Equity ===
 * ROE (return-on-equity)= net-profit/shareholders-equity
