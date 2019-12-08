@@ -2,7 +2,7 @@
 !colspan="3" | 사업
 |-
 | style="width=30%; text-align:right;"| Strategy/R&D
-| colspan="2" | [[사업기초]], [[경영전략]], [[제품개발]] ([[벤치마킹]])  '''[[ :factory: |https://github.com/modrpc/info/wiki]]'''
+| colspan="3" | [[사업기초]], [[경영전략]], [[제품개발]] ([[벤치마킹]])  '''[[ :factory: |https://github.com/modrpc/info/wiki]]'''
 |-
 | style="text-align:right;" | 판매관리
 | [[마케팅]], [[판매관리]], [[서비스관리]]
@@ -11,21 +11,11 @@
 |  [[인사]], [[건물관리]], [[안전관리]], [[위생관리]]
 |-
 | style="text-align:right;"|[[회계]]
-| colspan="2" | [[재무회계]], [[관리회계]], [[원가회계]], [[세무회계]] ('''[[세금]]''')
+| colspan="3" | [[재무회계]], [[관리회계]], [[원가회계]], [[세무회계]] ('''[[세금]]''')
 |-
 !colspan="3" | 투자
-|- 
-| style="text-align:right;" | Background
-| colspan="2" | [[수학기초]], '''[[재무기초]]''', <u>'''[[투자기초]]'''</u>
-|-
 | style="text-align:right;" | Investing 
-| colspan="2" |  '''[[Quant]]''', '''[[주식]]''', [[채권]] 
-|-
-!colspan="3" | 기타
-|-
-| rowspan="2" | Life
-| style="text-align:right;color:green;" | [[미국]]
-| [[미국주택|주택]], [[B2K]], [[KSETUP]]
+| colspan="2" |  '''[[Quant]]''', '''[[주식]]''', [[채권]], [[미국]]
 |-
 |}
 
