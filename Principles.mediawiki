@@ -94,7 +94,20 @@
 ** EDA example: resource을 duplicate함으로써 시간을 줄일수 있다 (fanin cone copy)
 ** Backend scheduling을 예로
 
+== Self-added constraints ==
+* clocks vs async circuits
+* clock을 통해 constraint를 줌으로써 문제를 단순화
 
 == 기타 (from Wunderlist) ==
 * interpreter vs compied lang; 어디서부터가 "runtime"인지 어디부터가 lower-level인지
 * environment/context/etc.
+* myth hand-written assembly vs compiler : baduk; 완력 vs 이론;
+* Coroutine vs Threads
+* reflective tower. UVM example -- what's native and what is on top of that?
+* class Monitor vs class Monitor : pub Component (UVM extra layer)
+* 변수와 상수; 왜 functional programming에서 side-effect store를 표시하는게 힘든가
+** 수학은 주어진 특정 시간에서의 props; programming은 시간을 따라 변화하는 상황
+* who is the master; two peers; one master the other slave -- run vs tbrun where to put the master? (faster one)
+
+* polling vs interrupts
+** 그러나 underneath에서는 모두 polling 뿐이다.
