@@ -24,6 +24,10 @@
 * SPACIAL vs TEMPORAL
 
 = Performance =
+== Metrics ==
+* Latency
+* Bandwidth
+
 == Cache ==
 * WHY: Use faster technology to hide latency of slower technology
 * TODO: Maintain consistency between cache and disk
@@ -81,3 +85,7 @@
 
 == Level of abstractions ==
 == Tables, tables, tables ==
+
+== Locality ==
+== Synchronization ==
+== Cache behavior ==
