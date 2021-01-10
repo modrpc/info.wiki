@@ -1,0 +1,5 @@
+= 행동경제학: 투자자의 심리 ==
+== 투자를 망치는 편향들 ==
+=== 과잉확신 편향 (Overconfidence Bias) ===
+=== 사후확신 편향 (Hindsight Bias) ===
+=== 확증 편향 (Confirmation Bias) ===
