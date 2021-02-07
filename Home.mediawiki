@@ -41,4 +41,16 @@
 |-
 !colspan="2" | Finance
 |-
+| </u>'''[[Stocks]]'''</u>
+|
+|- 
+| <u>'''[[Bonds]]'''</u>
+|
+|-
+| <u>'''[[Commodities]]'''</u>
+| 
+|-
+| <u>'''[[Currencies]]'''</u>
+| 
+|-
 |}
