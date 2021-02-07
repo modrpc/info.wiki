@@ -1,6 +1,5 @@
 = Systems =
 {| class="wikitable"
-!style='text-align;right;"
 !colspan="2"|Systems General
 |-
 |  
@@ -42,7 +41,7 @@
 |-
 !colspan="2" | Finance
 |-
-| <u>'''[[Stocks]]'''</u>
+! style='text-align;right;" | <u>'''[[Stocks]]'''</u>
 |
 |- 
 | <u>'''[[Bonds]]'''</u>
