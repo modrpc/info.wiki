@@ -41,7 +41,7 @@
 |-
 !colspan="2" | Finance
 |-
-| </u>'''[[Stocks]]'''</u>
+| <u>'''[[Stocks]]'''</u>
 |
 |- 
 | <u>'''[[Bonds]]'''</u>
@@ -52,5 +52,8 @@
 |-
 | <u>'''[[Currencies]]'''</u>
 | 
+|-
+|-
+!colspan="2" | Quantitative Finance
 |-
 |}
