@@ -38,4 +38,7 @@
 |-
 | '''Compilers'''
 | '''[[LLVM]]''', '''[[CUDA]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]'''
+|-
+!colspan="2" | Finance
+|-
 |}
