@@ -37,7 +37,7 @@
 | '''[[Go]]''', '''[[Python]]''' ([[Jupyter]]), [[Lua]], [[Erlang/OTP/Elixir]], [[Scala/Akka]], [http://docs.oracle.com/javase/8/docs/ Java], [[JavaScript/Node.js]],  [[SMLNJ/CPS]], [[Swift]]
 |-
 | '''Compilers'''
-| '''[[LLVM]]''', '''[[CUDA]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]'''
+| '''[[LLVM]]''', '''[[CUDA]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]
 |-
 !colspan="2" | Finance
 |-
