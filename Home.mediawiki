@@ -41,7 +41,7 @@
 |-
 !colspan="2" | Finance
 |-
-! style='text-align;right;" | <u>'''[[Stocks]]'''</u>
+! style='text-align:right;" | <u>'''[[Stocks]]'''</u>
 |
 |- 
 | <u>'''[[Bonds]]'''</u>
