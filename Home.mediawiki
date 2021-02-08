@@ -11,35 +11,35 @@
 | '''[[6.824 | https://pdos.csail.mit.edu/6.824]]''' ([[notes | notes]]), '''[[network systems]]''' ([[TCP]]), [[security]], <u>'''[[platforms]]'''</u>, [[blockchain]] 
 |-
 | [[concurrent systems]]
-| [[Scheduling]], [[Coroutines]] ([[QuickThreads-Internals|qt]]), [[Parallel Systems]], [[Performance]]
+| [[scheduling]], [[coroutines]] ([[QuickThreads-Internals|qt]]), [[parallel systems]], [[performance]]
 |-
-| [[Workflow Systems]]
-| [[Choreography|https://en.wikipedia.org/wiki/Service_choreography]], [[goFlow|https://github.com/mindhash/goFlow]], [[Machinery|https://github.com/RichardKnop/machinery]], [[Goauto|https://github.com/dshills/goauto]], '''<u>[[ModPy]]</u>''', [[ModGo]] ([[todo]]), [[MV]]
+| [[workflow systems]]
+| [[choreography|https://en.wikipedia.org/wiki/Service_choreography]], [[goflow|https://github.com/mindhash/goFlow]], [[Machinery|https://github.com/RichardKnop/machinery]], [[goauto|https://github.com/dshills/goauto]], '''<u>[[modpy]]</u>''', [[modgo]] ([[todo]]), [[mv]]
 |-
 | [[embedded systems]]
-| [[Xtensa]], [[ARM]], [[Embedded Linux]], <u>'''[[IoT|IoT Platforms]]'''</u>.  [[메이킹]], [[스마트 시티]]
+| [[xtensa]], [[arm]], [[embedded linux]], <u>'''[[IoT|iot platforms]]'''</u>.  [[메이킹]], [[스마트 시티]]
 |-
-|  [[SOC Design]] 
-|  '''[[Digital Systems]]''' , [[SystemC]], [[TLM]], [[UVM]], [[SystemVerilog]]
+|  [[soc Design]] 
+|  '''[[digital systems]]''' , [[systemc]], [[tlm]], [[uvm]], [[systemverilog]]
 |-
-| Languages
-| [[Go]], '''[[Python]]''', [[Lua]], [[Erlang/OTP/Elixir]], [[Scala/Akka]], [[JavaScript/Node.js]],  [[SMLNJ/CPS]] 
+| languages
+| [[go]], '''[[python]]''', [[lua]], [[erlang/otp/elixir]], [[scala/akka]], [[javaScript/node.js]],  [[smlnj/cps]] 
 |-
 | etc
-| [[Machine Learning]], [[LLVM]], [[CUDA]], [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]
+| [[machine learning]], [[llvm]], '''[[cuda]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]
 |-
-!colspan="2" | Finance
+!colspan="2" | finance
 |-
-| [[Stocks]]
+| [[stocks]]
 |
 |- 
-| [[Bonds]]
-| [[US Yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[US Inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[FRED T10Y3M|https://fred.stlouisfed.org/series/T10Y3M]]
+| [[bonds]]
+| [[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[us-inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[fred-T10Y3M|https://fred.stlouisfed.org/series/T10Y3M]]
 |-
-| [[Commodities]]
+| [[commodities]]
 | 
 |-
-| more Economics
-| '''[[FRED|https://fred.stlouisfed.org/]]'''
+| more econ
+| '''[[fred|https://fred.stlouisfed.org/]]'''
 |-
 |}
