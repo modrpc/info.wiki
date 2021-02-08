@@ -28,7 +28,7 @@
 | etc
 | [[machine learning]], [[llvm]], '''[[cuda]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]
 |-
-!colspan="2" | finance/investing
+!colspan="2" | finance
 |-
 | [[stocks]]
 | [[dart|http://dart.fss.or.kr/]], [[krx|http://data.krx.co.kr/contents/MDC/MAIN/main/index.cmd]]
