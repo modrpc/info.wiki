@@ -37,7 +37,7 @@
 | [[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[us-inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]
 |-
 | [[commodities]]
-| 
+| [[rici|http://www.rogersrawmaterials.com/home.asp]]
 |-
 | more econ
 | '''[[nyfed|https://www.newyorkfed.org/research]]''', '''[[fred|https://fred.stlouisfed.org/]]''', [[한국은행|http://ecos.bok.or.kr/]], [[kosis|https://kosis.kr/index/index.do]]
