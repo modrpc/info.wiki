@@ -8,7 +8,7 @@
 | '''[[6.828 | http://pdos.csail.mit.edu/6.828/ ]]''' ([[OS-note | notes]], [[linker-loader]], [[xv6-note | https://github.com/modrpc/info/blob/master/docs/system-xv6.pdf]]), [[linux kernel]], [[virtualization]]
 |-
 | [[distributed systems]]
-| '''[[6.824 | https://pdos.csail.mit.edu/6.824]]''' ([[dist note | notes]]), '''[[network systems]]''' ([[tcp]]), [[security]], <u>'''[[platforms]]'''</u>, [[blockchain]] 
+| '''[[6.824 | https://pdos.csail.mit.edu/6.824]]''' ([[dist note | notes]]), '''[[networks]]''' ([[tcp]]), [[security]], <u>'''[[platforms]]'''</u>, [[blockchain]] 
 |-
 | [[concurrent systems]]
 | [[scheduling]], [[coroutines]] ([[QuickThreads-Internals|qt]]), [[parallel systems]], [[performance]]
