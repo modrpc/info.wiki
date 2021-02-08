@@ -40,6 +40,6 @@
 | 
 |-
 | more econ
-| '''[[nyfed|https://www.newyorkfed.org/research]]''', '''[[fred|https://fred.stlouisfed.org/]]''', [[한국은행통계|http://ecos.bok.or.kr/]], [[kosis통계|https://kosis.kr/index/index.do]]
+| '''[[nyfed|https://www.newyorkfed.org/research]]''', '''[[fred|https://fred.stlouisfed.org/]]''', [[한국은행|http://ecos.bok.or.kr/]], [[kosis|https://kosis.kr/index/index.do]]
 |-
 |}
