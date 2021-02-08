@@ -28,7 +28,7 @@
 | etc
 | [[machine learning]], [[llvm]], '''[[cuda]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]
 |-
-!colspan="2" | finance
+!colspan="2" | finance/investing
 |-
 | [[stocks]]
 | [[dart|http://dart.fss.or.kr/]], [[krx|http://data.krx.co.kr/contents/MDC/MAIN/main/index.cmd]], 
@@ -39,7 +39,10 @@
 | [[commodities]]
 | [[rici|http://www.rogersrawmaterials.com/home.asp]]
 |-
-| more econ
+| [[quant]]
+|
+|-
+| econ
 | '''[[nyfed|https://www.newyorkfed.org/research]]''', '''[[fred|https://fred.stlouisfed.org/]]''', [[한국은행|http://ecos.bok.or.kr/]], [[kosis|https://kosis.kr/index/index.do]]
 |-
 |}
