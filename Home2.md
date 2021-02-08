@@ -5,5 +5,11 @@
 | Concurrent Systems | |
 | Workflow Systems |  |
 | Embedded Systems | | 
+
 | Finance ||
+| ---:         |          :--- |
+| Stocks | |
+| Bonds | |
+| Commodities | |
+| Currencies | |
 
