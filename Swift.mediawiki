@@ -1,4 +1,0 @@
-= Overview =
-* '''Garbage collection'''
-** [https://en.wikipedia.org/wiki/Garbage_collection_%28computer_science%29 Garbarge collection]
-** [https://en.wikipedia.org/wiki/Automatic_Reference_Counting '''ARC (automatic reference counting)''']
