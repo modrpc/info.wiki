@@ -34,7 +34,7 @@
 |
 |- 
 | [[bonds]]
-| [[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[us-inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[fred-T10Y3M|https://fred.stlouisfed.org/series/T10Y3M]]
+| [[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[us-inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]
 |-
 | [[commodities]]
 | 
