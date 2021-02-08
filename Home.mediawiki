@@ -40,7 +40,7 @@
 | [[reuters|https://www.reuters.com/markets/commodities]], [[rici|http://www.rogersrawmaterials.com/home.asp]]
 |-
 | [[quant]]
-|
+| [[eikon|https://amers1.apps.cp.thomsonreuters.com/web/Apps/Homepage]]
 |-
 | econ
 | [[nyfed|https://www.newyorkfed.org/research]], '''[[fred|https://fred.stlouisfed.org/]]''', [[bok|http://ecos.bok.or.kr/]], [[kosis|https://kosis.kr/index/index.do]]
