@@ -34,7 +34,7 @@
 |
 |- 
 | [[Bonds]]
-|
+| [[https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yieldYear&year=2018|US Yield Rate]]
 |-
 | [[Commodities]]
 | 
