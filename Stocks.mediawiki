@@ -1,1 +1,4 @@
 = General =
+
+= ETF/MUTF =
+* [[vdigx|https://www.morningstar.com/funds/xnas/vdigx/performance]], [[voo|https://www.morningstar.com/etfs/arcx/voo/performance]], [[vtv|https://www.morningstar.com/etfs/arcx/vtv/performance]], [[vbr|https://www.morningstar.com/etfs/arcx/vbr/performance]], [[vnq|https://www.morningstar.com/etfs/arcx/vnq/performance]], [[iwn|https://www.morningstar.com/etfs/arcx/vbr/performance]]
