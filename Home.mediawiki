@@ -40,6 +40,6 @@
 | 
 |-
 | more Economics
-| [[FRED|https://fred.stlouisfed.org/]]
+| '''[[FRED|https://fred.stlouisfed.org/]]'''
 |-
 |}
