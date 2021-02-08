@@ -34,7 +34,8 @@
 |
 |- 
 | [[Bonds]]
-| [[US Yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]]
+| [[US Yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]],
+  [[US Inflation| https://tradingeconomics.com/united-states/inflation-cpi]]
 |-
 | [[Commodities]]
 | 
