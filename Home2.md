@@ -1,6 +1,6 @@
 # Systems
 
-| Systems | |
+| Systems ||
 | ---:         |          :--- |
 | Operating Systems | Linux Kernel |
 | Distributed Systems | Linux Kernel |
