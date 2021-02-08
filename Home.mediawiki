@@ -14,7 +14,7 @@
 | [[scheduling]], [[coroutines]] ([[QuickThreads-Internals|qt]]), [[parallel systems]], [[performance]]
 |-
 | [[workflow systems]]
-| [[choreography|https://en.wikipedia.org/wiki/Service_choreography]], [[goflow|https://github.com/mindhash/goFlow]], [[Machinery|https://github.com/RichardKnop/machinery]], [[goauto|https://github.com/dshills/goauto]], '''<u>[[modpy]]</u>''', [[modgo]] ([[todo]]), [[mv]]
+| [[choreography|https://en.wikipedia.org/wiki/Service_choreography]], [[goflow|https://github.com/mindhash/goFlow]], [[machinery|https://github.com/RichardKnop/machinery]], [[goauto|https://github.com/dshills/goauto]], '''<u>[[modpy]]</u>''', [[modgo]] ([[todo]]), [[mv]]
 |-
 | [[embedded systems]]
 | [[xtensa]], [[arm]], [[embedded linux]], <u>'''[[IoT|iot platforms]]'''</u>.  [[메이킹]], [[스마트 시티]]
@@ -31,7 +31,7 @@
 !colspan="2" | finance
 |-
 | [[stocks]]
-|
+| [[dart|http://dart.fss.or.kr/]], [[krx|http://data.krx.co.kr/contents/MDC/MAIN/main/index.cmd]], 
 |- 
 | [[bonds]]
 | [[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[us-inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]
@@ -40,6 +40,6 @@
 | 
 |-
 | more econ
-| '''[[fred|https://fred.stlouisfed.org/]]'''
+| '''[[nyfed|https://www.newyorkfed.org/research]]''', '''[[fred|https://fred.stlouisfed.org/]]''', [[한국은행통계|http://ecos.bok.or.kr/]], [[kosis통계|https://kosis.kr/index/index.do]]
 |-
 |}
