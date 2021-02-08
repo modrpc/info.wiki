@@ -30,13 +30,13 @@
 |-
 !colspan="2" | finance/investing
 |-
-| [[stocks]]
+| stocks
 | [[dart|http://dart.fss.or.kr/]], [[krx|http://data.krx.co.kr/contents/MDC/MAIN/main/index.cmd]], 
 |- 
 | [[bonds]]
 | [[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[us-inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]
 |-
-| [[commodities]]
+| commodities
 | [[reuters|https://www.reuters.com/markets/commodities]], [[rici|http://www.rogersrawmaterials.com/home.asp]]
 |-
 | [[quant]]
