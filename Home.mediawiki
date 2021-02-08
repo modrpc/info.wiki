@@ -34,12 +34,12 @@
 |
 |- 
 | [[Bonds]]
-| [[US Yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[US Inflation| https://tradingeconomics.com/united-states/inflation-cpi]]
+| [[US Yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[US Inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[FRED T10Y3M|https://fred.stlouisfed.org/series/T10Y3M]]
 |-
 | [[Commodities]]
 | 
 |-
-| [[Currencies]]
-| 
+| more Economics
+| [[FRED|https://fred.stlouisfed.org/]]
 |-
 |}
