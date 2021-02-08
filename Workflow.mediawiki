@@ -1,0 +1,15 @@
+= Overview =
+* Wikipage: [https://en.wikipedia.org/wiki/Workflow_management_system]
+* [[choreography|https://en.wikipedia.org/wiki/Service_choreography]]
+
+= Workflow Systems =
+* [[goflow|https://github.com/mindhash/goFlow]]
+* [[machinery|https://github.com/RichardKnop/machinery]]
+* [[goauto|https://github.com/dshills/goauto]],
+
+= Workflow Patterns =
+* [http://www.workflowpatterns.com Workflow Patterns webpage]
+
+== Basic Control Flow Patterns ==
+=== Sequence ===
+* e.g. Activity send_bill is executed after the execution of the activity send_goods
