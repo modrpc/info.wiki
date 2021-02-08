@@ -4,23 +4,23 @@
 | Basics
 | '''[[Principles]]''', '''[[Numbers]]''',  <u>[[Tools]]</u> 
 |- 
-| <u>[[Operating Systems]]</u>
+| [[Operating Systems]]
 | '''[[6.828 | http://pdos.csail.mit.edu/6.828/ ]]''' ([[OS-note | notes]], [[linker-loader]], [[xv6-note | https://github.com/modrpc/info/blob/master/docs/system-xv6.pdf]]), [[Linux Kernel]], [[Virtualization]]
 |-
-| <u>[[Distributed Systems]]</u>
+| [[Distributed Systems]]
 | '''[[6.824 | https://pdos.csail.mit.edu/6.824]]''' ([[Distributed Systems Note | notes]]), '''[[Network Systems]]''' ([[TCP]]), [[Security]], <u>'''[[Platforms]]'''</u>, <u>[[Blockchain]]</u>
 |-
-| <u>[[Concurrent Systems]]</u>
+| [[Concurrent Systems]]
 | [[Scheduling]], [[Coroutines]] ([[QuickThreads-Internals|qt]]), [[Parallel Systems]], [[Performance]]
 |-
-| <u>[[Workflow Systems]]</u>
+| [[Workflow Systems]]
 | [[Choreography|https://en.wikipedia.org/wiki/Service_choreography]], [[goFlow|https://github.com/mindhash/goFlow]], [[Machinery|https://github.com/RichardKnop/machinery]], [[Goauto|https://github.com/dshills/goauto]], '''<u>[[ModPy]]</u>''', '''<u>[[ModGo]]</u>''' (<u>[[todo]]</u>), '''<u>[[MV]]</u>'''
 |-
 |  Technologies 
 | [[Machine Learning]]
 |-
 | <u>[[Embedded Systems]]</u>
-| [[Xtensa]], [[ARM]], [[Embedded Linux]], <u>'''''[[IoT|IoT Platforms]]'''''</u>. '''[[메이킹]]''', <u>'''[[스마트 시티]]'''</u>
+| [[Xtensa]], [[ARM]], [[Embedded Linux]], <u>'''[[IoT|IoT Platforms]]'''</u>. '''[[메이킹]]''', [[스마트 시티]]
 |-
 | <u>[[SOC Design]] </u>
 | <u>'''[[Digital Systems]]'''</u>, [[SystemC]], [[TLM]], [[UVM]], [[SystemVerilog]]
