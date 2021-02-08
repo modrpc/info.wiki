@@ -29,20 +29,20 @@
 | [[Go]], '''[[Python]]''', [[Lua]], [[Erlang/OTP/Elixir]], [[Scala/Akka]], [[JavaScript/Node.js]],  [[SMLNJ/CPS]] 
 |-
 | '''Compilers'''
-| '''[[LLVM]]''', '''[[CUDA]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]
+| [[LLVM]], [[CUDA]], [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]
 |-
 !colspan="2" | Finance
 |-
-| <u>'''[[Stocks]]'''</u>
+| [[Stocks]]
 |
 |- 
-| <u>'''[[Bonds]]'''</u>
+| [[Bonds]]
 |
 |-
-| <u>'''[[Commodities]]'''</u>
+| [[Commodities]]
 | 
 |-
-| <u>'''[[Currencies]]'''</u>
+| [[Currencies]]
 | 
 |-
 |}
