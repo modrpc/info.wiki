@@ -19,7 +19,7 @@
 | [[embedded systems]]
 | [[xtensa]], [[arm]], [[embedded linux]], <u>'''[[IoT|iot platforms]]'''</u>.  [[메이킹]], [[스마트 시티]]
 |-
-|  [[soc Design]] 
+|  [[soc design]] 
 |  '''[[digital systems]]''' , [[systemc]], [[tlm]], [[uvm]], [[systemverilog]]
 |-
 | languages
