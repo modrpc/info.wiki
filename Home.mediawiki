@@ -1,22 +1,22 @@
 {| class="wikitable" style="text-align: right; color: green;"
-!colspan="2"|Systems 
+!colspan="2"|systems 
 |-
 | basics
 | '''[[principles]]''',  [[numbers]] ,  <u>[[tools]]</u> 
 |- 
-| [[Operating Systems]]
-| '''[[6.828 | http://pdos.csail.mit.edu/6.828/ ]]''' ([[OS-note | notes]], [[linker-loader]], [[xv6-note | https://github.com/modrpc/info/blob/master/docs/system-xv6.pdf]]), [[Linux Kernel]], [[Virtualization]]
+| [[operating systems]]
+| '''[[6.828 | http://pdos.csail.mit.edu/6.828/ ]]''' ([[OS-note | notes]], [[linker-loader]], [[xv6-note | https://github.com/modrpc/info/blob/master/docs/system-xv6.pdf]]), [[linux kernel]], [[virtualization]]
 |-
-| [[Distributed Systems]]
-| '''[[6.824 | https://pdos.csail.mit.edu/6.824]]''' ([[Distributed Systems Note | notes]]), '''[[Network Systems]]''' ([[TCP]]), [[Security]], <u>'''[[Platforms]]'''</u>, [[Blockchain]] 
+| [[distributed systems]]
+| '''[[6.824 | https://pdos.csail.mit.edu/6.824]]''' ([[notes | notes]]), '''[[network systems]]''' ([[TCP]]), [[security]], <u>'''[[platforms]]'''</u>, [[blockchain]] 
 |-
-| [[Concurrent Systems]]
+| [[concurrent systems]]
 | [[Scheduling]], [[Coroutines]] ([[QuickThreads-Internals|qt]]), [[Parallel Systems]], [[Performance]]
 |-
 | [[Workflow Systems]]
 | [[Choreography|https://en.wikipedia.org/wiki/Service_choreography]], [[goFlow|https://github.com/mindhash/goFlow]], [[Machinery|https://github.com/RichardKnop/machinery]], [[Goauto|https://github.com/dshills/goauto]], '''<u>[[ModPy]]</u>''', [[ModGo]] ([[todo]]), [[MV]]
 |-
-| [[Embedded Systems]]
+| [[embedded systems]]
 | [[Xtensa]], [[ARM]], [[Embedded Linux]], <u>'''[[IoT|IoT Platforms]]'''</u>.  [[메이킹]], [[스마트 시티]]
 |-
 |  [[SOC Design]] 
