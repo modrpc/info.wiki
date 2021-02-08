@@ -1,5 +1,5 @@
 = Systems =
-{| class="wikitable"
+{| class="wikitable" style="text-align: right; color: green"
 !colspan="2"|Systems General
 |-
 |  
