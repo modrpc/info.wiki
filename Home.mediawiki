@@ -1,8 +1,8 @@
 {| class="wikitable" style="text-align: right; color: green;"
 !colspan="2"|Systems 
 |-
-| Basics
-| '''[[Principles]]''', '''[[Numbers]]''',  <u>[[Tools]]</u> 
+| basics
+| '''[[principles]]''',  [[numbers]] ,  <u>[[tools]]</u> 
 |- 
 | [[Operating Systems]]
 | '''[[6.828 | http://pdos.csail.mit.edu/6.828/ ]]''' ([[OS-note | notes]], [[linker-loader]], [[xv6-note | https://github.com/modrpc/info/blob/master/docs/system-xv6.pdf]]), [[Linux Kernel]], [[Virtualization]]
