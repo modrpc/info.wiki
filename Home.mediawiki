@@ -16,9 +16,6 @@
 | [[Workflow Systems]]
 | [[Choreography|https://en.wikipedia.org/wiki/Service_choreography]], [[goFlow|https://github.com/mindhash/goFlow]], [[Machinery|https://github.com/RichardKnop/machinery]], [[Goauto|https://github.com/dshills/goauto]], '''<u>[[ModPy]]</u>''', [[ModGo]] ([[todo]]), [[MV]]
 |-
-|  Technologies 
-| [[Machine Learning]]
-|-
 | [[Embedded Systems]]
 | [[Xtensa]], [[ARM]], [[Embedded Linux]], <u>'''[[IoT|IoT Platforms]]'''</u>.  [[메이킹]], [[스마트 시티]]
 |-
@@ -28,8 +25,8 @@
 | Languages
 | [[Go]], '''[[Python]]''', [[Lua]], [[Erlang/OTP/Elixir]], [[Scala/Akka]], [[JavaScript/Node.js]],  [[SMLNJ/CPS]] 
 |-
-| '''Compilers'''
-| [[LLVM]], [[CUDA]], [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]
+| etc
+| [[Machine Learning]], [[LLVM]], [[CUDA]], [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]
 |-
 !colspan="2" | Finance
 |-
