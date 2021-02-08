@@ -37,7 +37,7 @@
 | [[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[us-inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]
 |-
 | [[commodities]]
-| [[rici|http://www.rogersrawmaterials.com/home.asp]]
+| [[reuters|https://www.reuters.com/markets/commodities]], [[rici|http://www.rogersrawmaterials.com/home.asp]]
 |-
 | [[quant]]
 |
