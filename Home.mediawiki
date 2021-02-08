@@ -17,7 +17,7 @@
 | [[choreography|https://en.wikipedia.org/wiki/Service_choreography]], [[goflow|https://github.com/mindhash/goFlow]], [[machinery|https://github.com/RichardKnop/machinery]], [[goauto|https://github.com/dshills/goauto]], '''<u>[[modpy]]</u>''', [[modgo]] ([[todo]]), [[mv]]
 |-
 | [[embedded systems]]
-| [[xtensa]], [[arm]], [[embedded linux]], <u>'''[[IoT|iot platforms]]'''</u>.  <u>[[maker]]</u>, 
+| [[xtensa]], [[arm]], [[embedded linux]], <u>'''[[IoT|iot platforms]]'''</u>.  <u>[[maker]]</u>
 |-
 |  [[soc design]] 
 |  '''[[digital systems]]''' , [[systemc]], [[tlm]], [[uvm]], [[systemverilog]]
