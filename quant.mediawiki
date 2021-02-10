@@ -1,4 +1,8 @@
 = General =
+== Python ==
+* [[Python packaging|https://packaging.python.org/tutorials/packaging-projects/]], [[modules|https://docs.python.org/3/tutorial/modules.html#packages]]
 
-= Libraries =
+
+== Libraries ==
 * [[pandas DataFrame|https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.html]]
+* [[pandas Visualization|https://pandas.pydata.org/pandas-docs/stable/user_guide/visualization.html]]
