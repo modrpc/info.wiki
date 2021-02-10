@@ -1,7 +1,7 @@
 = General =
 == Python ==
 * [[Python packaging|https://packaging.python.org/tutorials/packaging-projects/]], [[modules|https://docs.python.org/3/tutorial/modules.html#packages]]
-
+* [[AST in Python:https://www.mattlayman.com/blog/2018/decipher-python-ast/]]
 
 == Libraries ==
 * [[pandas DataFrame|https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.html]]
