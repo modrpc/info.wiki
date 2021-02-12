@@ -6,5 +6,8 @@
 * [[pandas DataFrame|https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.html]]
 * [[pandas Visualization|https://pandas.pydata.org/pandas-docs/stable/user_guide/visualization.html]]
 
+* [[yfinance|https://pypi.org/project/yfinance/]]
+
+
 == Getting Stock Data ==
 * [[Comprehensive guide to downloading stock prices in Python|https://towardsdatascience.com/a-comprehensive-guide-to-downloading-stock-prices-in-python-2cd93ff821d4?gi=57dedfa46fb2]]
