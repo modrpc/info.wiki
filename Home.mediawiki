@@ -28,7 +28,7 @@
 !colspan="2" | finance
 |-
 | [[stocks]], [[options]]
-| [[wsj|https://www.wsj.com/]], [[nyt|https://www.nytimes.com/section/business]], [[barrons|https://www.barrons.com/]], [[morningstar|https://www.morningstar.com/]], [[dart|http://dart.fss.or.kr/]], [[krx|http://data.krx.co.kr/contents/MDC/MAIN/main/index.cmd]]
+| '''[[wsj|https://www.wsj.com/]]''', [[nyt|https://www.nytimes.com/section/business]], [[barrons|https://www.barrons.com/]], [[morningstar|https://www.morningstar.com/]], [[dart|http://dart.fss.or.kr/]], [[krx|http://data.krx.co.kr/contents/MDC/MAIN/main/index.cmd]]
 |- 
 | [[bonds]]
 | [[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[us-inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]
