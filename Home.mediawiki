@@ -42,4 +42,7 @@
 | [[econ]]
 | [[nyfed|https://www.newyorkfed.org/research]] ([[us-econ|https://www.newyorkfed.org/research/snapshot]]), '''[[fred|https://fred.stlouisfed.org/categories]]''', [[bok|http://ecos.bok.or.kr/]], [[kosis|https://kosis.kr/index/index.do]]
 |- 
+| etc
+| [[real-estate]]
+|- 
 |}
