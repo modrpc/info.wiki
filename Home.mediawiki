@@ -41,5 +41,5 @@
 |-
 | econ
 | [[nyfed|https://www.newyorkfed.org/research]], '''[[fred|https://fred.stlouisfed.org/categories]]''', [[bok|http://ecos.bok.or.kr/]], [[kosis|https://kosis.kr/index/index.do]]
-|-
+|- 
 |}
