@@ -13,7 +13,7 @@
 * AQRd Data library
 * portfolio visualizer: 자산배분, 듀얼 모멘텀 등 전력의 백테스트
 * [[시스템 트레이딩 사이트|https://iamaman.tistory.com/2124]]
-* [[Comprehensive guide to downloading stock prices in Python|https://towardsdatascience.com/a-comprehensive-guide-to-downloading-stock-prices-in-python-2cd93ff821d4?gi=57dedfa46fb2]]
+* <u>[[comprehensive guide to downloading stock prices in Python|https://towardsdatascience.com/a-comprehensive-guide-to-downloading-stock-prices-in-python-2cd93ff821d4?gi=57dedfa46fb2]]</u>
 
 == quant data: KR ==
 * [[네이버 퀀트킹|https://cafe.naver.com/quantking]]: 퀀트 재무데이타 제공
@@ -81,7 +81,7 @@
 * '''scipy.special''': wrapper around SPECFUN, a Fortran library implementing many common mathematical functions, such as the gamma function
 * '''scipy.stats''':  standard continuous and discrete probability distributions (density functions, samplers, continuous distribution functions), various statistical tests, and more descriptive statistics
 
-=== Jupyter Notebooks ===
+=== jupyter notebooks ===
 * <u>[[Gallery of interesting Jupyter notebooks|https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks#statistics-machine-learning-and-data-science]]</u>
 
 === f.fn() package ===
@@ -91,10 +91,6 @@
 <code>
   data = ffn('spy,efa', start='2010-01-01', end='2014-01-01')
 </code>
-
-=== Data Manipulation ===
-=== Performance measurement ===
-=== Numerical routines and financial functions ===
 
 == r packages ==
 * [[Emacs ESS mode|http://ess.r-project.org/Manual/ess.html]]
