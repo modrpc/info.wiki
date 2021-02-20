@@ -5,7 +5,7 @@
 
 
 
-== Bond Types ==
+== bnd Types ==
 * [[Types of bonds|https://www.finra.org/investors/types-bonds]]
 ** '''[[U.S. Treasury Securities|https://www.finra.org/investors/us-treasury-securities]]''' (T-bills, T-notes, T-bonds): U.S. Treasury securities ("Treasuries") are issued by the federal government and are considered to be among the safest investments you can make, because all Treasury securities are backed by the "full faith and credit" of the U.S. government
 
