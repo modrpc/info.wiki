@@ -1,14 +1,37 @@
-== Python ==
+== sites =
+* [[genport|http://genport.newsystock.com]]: 시뮬레이션
+*  <u>[[qbits]]</u>
+* [[signal plot|https://www.signalplot.com/scrape-data-1900-etfs/]]: R 코드
+
+== python ==
 * [[Python packaging|https://packaging.python.org/tutorials/packaging-projects/]], [[modules|https://docs.python.org/3/tutorial/modules.html#packages]]
 * [[AST in Python|https://www.mattlayman.com/blog/2018/decipher-python-ast/]]
 
-== Data Analysis Libraries ==
+=== data Analysis Libraries ===
 * [[pandas DataFrame|https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.html]]
 * [[pandas Visualization|https://pandas.pydata.org/pandas-docs/stable/user_guide/visualization.html]]
 
-== Finance Libraries ==
+=== finance libraries ===
 * [[yfinance|https://pypi.org/project/yfinance/]]
 * [[yahoofinancials|https://pypi.org/project/yahoofinancials/]]
 
-== Getting Stock Data ==
+== quant date: US ==
+* '''[[On-line data|https://quant.stackexchange.com/questions/141/what-data-sources-are-available-online]]'''
+** [[http://www.quandl.com]]
+** [[https://intrinio.com/]]
+** [[https://www.alphavantage.co/]]: API key: 7PD21081NWJZS8A5
+* Kenneth French Data Library
+* AQRd Data library
+* portfolio visualizer: 자산배분, 듀얼 모멘텀 등 전력의 백테스트
+* [[시스템 트레이딩 사이트|https://iamaman.tistory.com/2124]]
 * [[Comprehensive guide to downloading stock prices in Python|https://towardsdatascience.com/a-comprehensive-guide-to-downloading-stock-prices-in-python-2cd93ff821d4?gi=57dedfa46fb2]]
+
+== quant data: KR ==
+* [[네이버 퀀트킹|https://cafe.naver.com/quantking]]: 퀀트 재무데이타 제공
+* Jaden-agent blog:
+** [[DART에서 재무제표 읽어오기|https://blog.naver.com/jaden-agent/221182213710]]
+** [[DART에서 배당 관련 공시 읽어오기|https://blog.naver.com/jaden-agent/221165184133]]
+** [[금감원 전자공시(DART) 크롤링|https://woosa7.github.io/fss_dart/]]
+* [[시스템 트레이딩 참고자료|https://iamaman.tistory.com/2124]]
+* [[퀀티랩 블로그|http://blog.quantylab.com/]]
+* [[https://cybosplus.github.io/|Cyboplus 대신증권]]
