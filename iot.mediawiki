@@ -1,9 +1,9 @@
-= Websites =
+= websites =
 * '''<u>[[Instructables|http://www.instructables.com]]</u>''', '''<u>[[Makezine|https://makezine.com]]</u>''', '''<u>[[Kickstarter|http://www.kickstarter.com]]</u>''',  [[UCB Internet of Things|http://inst.eecs.berkeley.edu/~cs194-5/]]
 
-= Platforms =
+= platforms =
 {| class="wikitable"
-!colspan="2"| Software Platforms
+!colspan="2"| software platforms
 |-
 | <u>'''[[PLATFORM LIST| https://dzone.com/articles/iot-software-platform-comparison]]'''</u>
 |  [[Google Home | https://madeby.google.com/home/]], [[Apple HomeKit]], [[Amazon Echo]], [[Weave/Brillo]], '''[[Amazon GreenGrass|https://aws.amazon.com/greengrass]]''', [[Android Things | https://developer.android.com/things/index.html]], [[SAP Leonardo]], [[Home Assistant]],   [[Zetta]], [[SiteWhere]],  '''[[Polymer]]''', '''[[Mangos]]'''
@@ -21,12 +21,12 @@
 | '''Communication Theory'''
 | [[Modulation|https://en.wikipedia.org/wiki/Modulation]]
 |-
-!colspan="2"| Device Platforms
+!colspan="2"| device platforms
 |-
 | <u>'''[[BOARD LIST|https://www.postscapes.com/internet-of-things-hardware/]]'''</u>
 | '''[[Raspberry Pi]]''', [[Arduino]], [[ARTIK]], '''[[Esp8266 | Esp8266/Esp32]]''', [[Node9]], [[Intel Edison]], '''[[CHIP | http://docs.getchip.com/chip.html]]''', [[Particle | https://www.particle.io]], [[Chromecast]], '''[[Mojo]]'''
 |-
-!colspan="2"| Cloud Platforms
+!colspan="2"| cloud platforms
 |-
 | '''Clouds'''
 | [[Amazon AWS]], [[Microsoft Azure]], '''[[Google App Engine]]''', [[Google Pub/Sub | https://cloud.google.com/pubsub]]
