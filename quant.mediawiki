@@ -39,7 +39,7 @@
 * [[pandas Visualization|https://pandas.pydata.org/pandas-docs/stable/user_guide/visualization.html]]
 
 === finance libraries ===
-* [[yfinance|https://pypi.org/project/yfinance/]] ([[ranaroussi webinar|https://aroussi.com/tag/webinar]]
+* [[yfinance|https://pypi.org/project/yfinance/]] ([[ranaroussi webinar|https://aroussi.com/tag/webinar]])
 * [[yahoofinancials|https://pypi.org/project/yahoofinancials/]]
 * <u>'''[[Finance libraries|https://financetrain.com/best-python-librariespackages-finance-financial-data-scientists/]]'''</u>: good
 
