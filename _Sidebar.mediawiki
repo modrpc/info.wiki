@@ -1,2 +1,2 @@
 == Links ==
-[[http://www.nyt.com|NYT]]
+[[NYT|http://www.nyt.com]]
