@@ -1,1 +1,21 @@
-== CLI (Composite Leading Indicator; 경기선행지수) ==
+{| class="wikitable" style="text-align: right; color: green;"
+!colspan="2"| CLI (Composite Leading Indicator; 경기선행지수)
+|-
+| 한국 7개 지표
+| '''[[재고순환지표|]]''',  [[math]], [[numbers]],  <u>[[tools]]</u> 
+|- 
+| 미국 TCB (10개 지표)
+| '''[[6.828 | http://pdos.csail.mit.edu/6.828/ ]]''' ([[OS-note | notes]], [[linker-loader]], [[xv6-note | https://github.com/modrpc/info/blob/master/docs/system-xv6.pdf]]), [[linux kernel]], [[virtualization]]
+|-
+| 일본 11개 지표
+| '''[[6.824 | https://pdos.csail.mit.edu/6.824]]''' ([[dist note | notes]]), '''[[networks]]''' ([[tcp]]), [[security]], <u>'''[[platforms]]'''</u>, [[blockchain]] 
+|-
+!colspan="2" | 경제사이클
+|-
+| [[stocks]], [[options]]
+| '''[[wsj|https://www.wsj.com/]]''', [[nyt|https://www.nytimes.com/section/business]], [[barrons|https://www.barrons.com/]], [[morningstar|https://www.morningstar.com/]], [[dart|http://dart.fss.or.kr/]], [[krx|http://data.krx.co.kr/contents/MDC/MAIN/main/index.cmd]]
+|- 
+| [[bonds]]
+| [[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[us-inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]
+|-
+|}
