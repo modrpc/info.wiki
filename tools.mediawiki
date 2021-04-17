@@ -298,3 +298,13 @@ sudo apt-get install lcdf-typetools
     \usepackage[minionint,mathlf]{MinionPro}
     \renewcommand{\sfdefault}{Myriad-LF}
 ```
+
+= 한글 인코딩 문제 -
+```tex
+for f in *.py
+do
+  echo "$f"
+  iconv -f CP949 -t UTF-8 $f -o tmp/$f
+  echo "$(tail -n + 3 $f)" > $f
+done
+```
