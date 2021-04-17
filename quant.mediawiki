@@ -4,7 +4,7 @@
 * [[signal plot|https://www.signalplot.com/scrape-data-1900-etfs/]]: R 코드
 
 
-== quant date: US ==
+== quant data: US ==
 * '''[[On-line data|https://quant.stackexchange.com/questions/141/what-data-sources-are-available-online]]'''
 ** [[http://www.quandl.com]]
 ** [[https://intrinio.com/]]
@@ -95,3 +95,6 @@
 == r packages ==
 * [[Emacs ESS mode|http://ess.r-project.org/Manual/ess.html]]
 * [[quantmod|https://cran.r-project.org/web/packages/quantmod/quantmod.pdf]]
+
+== ExtQnt package =
+* [[extqnt]]
