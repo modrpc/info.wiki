@@ -43,6 +43,6 @@
 | [[terms]], [[nyfed|https://www.newyorkfed.org/research]] ([[us-econ|https://www.newyorkfed.org/research/snapshot]]), '''[[fred|https://fred.stlouisfed.org/categories]]''' ([[m2sl|https://fred.stlouisfed.org/series/M2SL]]), [[bok|http://ecos.bok.or.kr/]] ([[kr-econ|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), [[kosis|https://kosis.kr/index/index.do]] 
 |- 
 | etc
-| [[real-estate]], [[tax]]
+| [[real-estate]], [[tax]], [[trip]]
 |- 
 |}
