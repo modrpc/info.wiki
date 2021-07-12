@@ -1,8 +1,8 @@
 {| class="wikitable" style="text-align: right; color: green;"
 !colspan="2"|basics 
 |-
-| indices
-| [[MSCI|https://www.msci.com]], [[S&P500|https://us.spindices.com/]], [[PMI|https://www.investopedia.com/terms/p/pmi.asp]], [[상하이운임지수|https://www.kcla.kr/web/inc/html/4-1_3.asp]]
+| numbers/indices
+| [[us-inflation|https://ko.tradingeconomics.com/united-states/inflation-cpi]] [[msci|https://www.msci.com]], [[sp500|https://us.spindices.com/]], [[pmi|https://www.investopedia.com/terms/p/pmi.asp]], [[상하이운임지수|https://www.kcla.kr/web/inc/html/4-1_3.asp]]
 |- 
 | etf/mutf
 |  [[us-news-rankg|https://money.usnews.com/funds/search?category=long-term-bond&etfs=true]]
