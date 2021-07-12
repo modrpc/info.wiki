@@ -13,7 +13,8 @@
 | [[fidelity-sector-perf|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]], 
 [[spdr-sector-etfs|http://www.sectorspdr.com/sectorspdr/?utm_source=investors&utm_medium=dailysectorupdate&utm_campaign=maincampaign]]
 |-
-| technology |
+| technology 
+|
 |-
 | healthcare |
 |-
