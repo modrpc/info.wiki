@@ -2,7 +2,7 @@
 !colspan="2"|basics 
 |-
 | indices
-| [[MSCI|https://www.msci.com]], [[S&P (pass: J.!)|https://us.spindices.com/]], [[PMI|https://www.investopedia.com/terms/p/pmi.asp]]
+| [[MSCI|https://www.msci.com]], [[S&P|https://us.spindices.com/]]  (pass:J.!), [[PMI|https://www.investopedia.com/terms/p/pmi.asp]]
 |- 
 | [[operating systems]]
 | '''[[6.828 | http://pdos.csail.mit.edu/6.828/ ]]''' ([[OS-note | notes]], [[linker-loader]], [[xv6-note | https://github.com/modrpc/info/blob/master/docs/system-xv6.pdf]]), [[linux kernel]], [[virtualization]]
