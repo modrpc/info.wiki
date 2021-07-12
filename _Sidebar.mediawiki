@@ -1,6 +1,6 @@
 == Links ==
-* [[wsj|https://www.wsj.com/]]
-* [[nyt|https://www.nytimes.com/section/business]]
-* [[barrons|https://www.barrons.com/]]
-* [[morningstar|https://www.morningstar.com/]] 
+* [[WSJ|https://www.wsj.com/]]
+* [[NYT|https://www.nytimes.com/section/business]]
+* [[Barron's|https://www.barrons.com/]]
+* [[MorningStar|https://www.morningstar.com/]] 
 * [[ExtQnt]]
