@@ -1,6 +1,4 @@
 {| class="wikitable" style="text-align: right; color: green;"
-!colspan="2"|systems 
-|-
 !colspan="2" | finance
 |-
 | [[stocks]], [[options]]
@@ -21,6 +19,8 @@
 | etc
 | [[real-estate]], [[tax]], [[life]]
 |- 
+!colspan="2"|systems 
+|-
 | basics
 | '''[[principles]]''',  [[math]], [[numbers]],  <u>[[tools]]</u> 
 |- 
