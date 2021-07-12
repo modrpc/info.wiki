@@ -14,27 +14,37 @@
 [[spdr-sector-etfs|http://www.sectorspdr.com/sectorspdr/?utm_source=investors&utm_medium=dailysectorupdate&utm_campaign=maincampaign]]
 |-
 | technology 
+| <u>[[DXI Index|https://www.dramexchange.com/Market/market_activity]]</u>: (DRAM 가격 지표)
+|-
+| healthcare 
 |
 |-
-| healthcare |
+| financials 
+|
 |-
-| financials |
+| materials 
+|
 |-
-| materials |
+| consumer discretionary 
+|
 |-
-| consumer discretionary |
+| consumer staples 
+|
 |-
-| consumer staples |
+| industrials 
+|
 |-
-| industrials |
+| telecom 
+|
 |-
-| telecom |
+| real estate 
+|
 |-
-| real estate |
+| energy 
+|
 |-
-| energy |
-|-
-| utilities |
+| utilities 
+|
 |-
 | [[commodities]]
 | [[reuters|https://www.reuters.com/markets/commodities]], [[rici|http://www.rogersrawmaterials.com/home.asp]],, [[krgold|http://www.goldgold.co.kr/]]
@@ -105,19 +115,8 @@
 * [[Top Sector ETFs|https://money.usnews.com/funds/etfs/sector]]
 
 * Technology:
-** <u>[[DXI Index|https://www.dramexchange.com/Market/market_activity]]</u>: DRAM 가격 지표
+** 
 *** [[IT 관련주와 상관관계가 있음|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]]
-* Health Care:
-
-* Financials:
-* Materials:
-* Consumer Discretionary:
-* Consumer Staples:
-* Industrials:
-* Telecom:
-* Real Estate:
-* Energy:
-* Utilities:
 
 
 = Risk Management =
