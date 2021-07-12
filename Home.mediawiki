@@ -2,13 +2,15 @@
 !colspan="2" | finance
 |-
 | [[econ]]
-| [[terms]], [[nyfed|https://www.newyorkfed.org/research]] ([[us-econ|https://www.newyorkfed.org/research/snapshot]]), '''[[fred|https://fred.stlouisfed.org/categories]]''' ([[m2sl|https://fred.stlouisfed.org/series/M2SL]]), [[bok|http://ecos.bok.or.kr/]] ([[kr-econ|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), [[kosis|https://kosis.kr/index/index.do]] 
+| [[terms]], [[nyfed|https://www.newyorkfed.org/research]] ([[us-econ|https://www.newyorkfed.org/research/snapshot]]), '''[[fred|https://fred.stlouisfed.org/categories]]''' ([[m2sl|https://fred.stlouisfed.org/series/M2SL]]), [[bok|http://ecos.bok.or.kr/]] ([[kr-econ|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), [[kosis|https://kosis.kr/index/index.do]]
+|
+| [[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[us-inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]
 |-
-| [[stocks]], [[options]]
+| [[stocks]], [[options]], [[bonds]]
 | '''[[wsj|https://www.wsj.com/]]''', [[nyt|https://www.nytimes.com/section/business]], [[barrons|https://www.barrons.com/]], [[morningstar|https://www.morningstar.com/]], [[dart|http://dart.fss.or.kr/]], [[krx|http://data.krx.co.kr/contents/MDC/MAIN/main/index.cmd]]
 |- 
-| [[bonds]]
-| [[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[us-inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]
+| 
+| 
 |-
 | [[commodities]]
 | [[reuters|https://www.reuters.com/markets/commodities]], [[rici|http://www.rogersrawmaterials.com/home.asp]], [[krgold|http://www.goldgold.co.kr/]]
