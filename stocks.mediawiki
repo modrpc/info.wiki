@@ -14,7 +14,7 @@
 [[spdr-sector-etfs|http://www.sectorspdr.com/sectorspdr/?utm_source=investors&utm_medium=dailysectorupdate&utm_campaign=maincampaign]]
 |-
 | technology 
-| <u>[[DXI Index|https://www.dramexchange.com/Market/market_activity]] (DRAM 가격 지표)</u> 
+| <u>[[dxi-index|https://www.dramexchange.com/Market/market_activity]] (DRAM 가격 지표)</u> 
 |-
 | healthcare 
 |
