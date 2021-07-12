@@ -4,24 +4,6 @@
 | indices
 | [[MSCI|https://www.msci.com]], [[S&P500|https://us.spindices.com/]], [[PMI|https://www.investopedia.com/terms/p/pmi.asp]]
 |- 
-| [[operating systems]]
-| '''[[6.828 | http://pdos.csail.mit.edu/6.828/ ]]''' ([[OS-note | notes]], [[linker-loader]], [[xv6-note | https://github.com/modrpc/info/blob/master/docs/system-xv6.pdf]]), [[linux kernel]], [[virtualization]]
-|-
-| [[distributed systems]]
-| '''[[6.824 | https://pdos.csail.mit.edu/6.824]]''' ([[dist note | notes]]), '''[[networks]]''' ([[tcp]]), [[security]], <u>'''[[platforms]]'''</u>, [[blockchain]] 
-|-
-| [[concurrent systems]]
-| [[sched]], [[coroutines]] ([[QuickThreads-Internals|qt]]), '''[[parallel]]''', [[performance]], [[workflow]]
-|-
-| [[embedded systems]]
-| [[xtensa]], [[arm]], [[embedded linux]], <u>'''[[IoT|iot platforms]]'''</u>.  <u>[[maker]]</u>, '''<u>[[modpy]]/[[modgo]]</u>''' ([[todo]], [[mv]])
-|-
-|  [[soc design]] 
-|  '''[[digital systems]]''' , [[systemc]], [[tlm]], [[uvm]], [[systemverilog]]
-|-
-| languages
-| [[go]], '''[[python]]''', [[lua]], [[erlang/otp/elixir]], [[scala/akka]], [[javaScript/node.js]],  [[smlnj/cps]] 
-|-
 | etc
 | [[machine learning]], [[llvm]], '''[[cuda]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]
 |-
