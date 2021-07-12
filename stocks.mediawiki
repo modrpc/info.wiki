@@ -150,7 +150,7 @@
 
 = 투자 종류 =
 == Bonds ==
-* [[treasurydirect|https://www.treasurydirect.gov/]]
+* 
 * [[Bond's price vs interest rates|https://www.accountingcoach.com/blog/bonds-price-interest-rates]]
 
 == ETF ==
