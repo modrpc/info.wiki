@@ -2,7 +2,7 @@
 !colspan="2"|basics 
 |-
 | indices
-| [[MSCI|https://www.msci.com]], [[S&P500|https://us.spindices.com/]], [[PMI|https://www.investopedia.com/terms/p/pmi.asp]]
+| [[MSCI|https://www.msci.com]], [[S&P500|https://us.spindices.com/]], [[PMI|https://www.investopedia.com/terms/p/pmi.asp]], [[상하이운임지수|https://www.kcla.kr/web/inc/html/4-1_3.asp]]
 |- 
 | etc
 | [[machine learning]], [[llvm]], '''[[cuda]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]]
@@ -12,6 +12,28 @@
 | general 
 | [[fidelity-sector-perf|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]], 
 [[spdr-sector-etfs|http://www.sectorspdr.com/sectorspdr/?utm_source=investors&utm_medium=dailysectorupdate&utm_campaign=maincampaign]]
+|-
+| technology |
+|-
+| healthcare |
+|-
+| financials |
+|-
+| materials |
+|-
+| consumer discretionary |
+|-
+| consumer staples |
+|-
+| industrials |
+|-
+| telecom |
+|-
+| real estate |
+|-
+| energy |
+|-
+| utilities |
 |-
 | [[commodities]]
 | [[reuters|https://www.reuters.com/markets/commodities]], [[rici|http://www.rogersrawmaterials.com/home.asp]],, [[krgold|http://www.goldgold.co.kr/]]
