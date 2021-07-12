@@ -9,8 +9,9 @@
 |-
 !colspan="2" | sectors
 |- 
-| [[bonds]]
-| [[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]], [[us-inflation| https://tradingeconomics.com/united-states/inflation-cpi]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]
+| general 
+| [[fidelity sector-perf|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]], 
+[[spdr-sector-etfs|http://www.sectorspdr.com/sectorspdr/?utm_source=investors&utm_medium=dailysectorupdate&utm_campaign=maincampaign]]
 |-
 | [[commodities]]
 | [[reuters|https://www.reuters.com/markets/commodities]], [[rici|http://www.rogersrawmaterials.com/home.asp]],, [[krgold|http://www.goldgold.co.kr/]]
@@ -18,7 +19,7 @@
 !colspan="2" | stock investing
 |-
 | [[econ]]
-| [[terms]], [[nyfed|https://www.newyorkfed.org/research]] ([[us-econ|https://www.newyorkfed.org/research/snapshot]]), '''[[fred|https://fred.stlouisfed.org/categories]]''' ([[m2sl|https://fred.stlouisfed.org/series/M2SL]]), [[bok|http://ecos.bok.or.kr/]] ([[kr-econ|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), [[kosis|https://kosis.kr/index/index.do]] 
+| [[terms]]
 |- 
 | etc
 | [[real-estate]], [[tax]], [[life]]
@@ -51,8 +52,7 @@
 * [[US News Best Funds/ETFs Ranking|https://money.usnews.com/funds/search?category=long-term-bond&etfs=true]]
 
 === SPDR ===
-* [[SPRD Sector ETFs|http://www.sectorspdr.com/sectorspdr/?utm_source=investors&utm_medium=dailysectorupdate&utm_campaign=maincampaign]]
-
+* 
 === Vanguard ===
 * [[Top commission-Free ETFs on Vanguard|https://etfdb.com/type/commission-free/vanguard/#etfs&sort_name=ytd_percent_return&sort_order=desc&page=1]]
 ** [[PDF list of all commission-free ETFs|https://personal.vanguard.com/pdf/etfcfl.pdf]]
@@ -78,7 +78,7 @@
 * 네이버 ETF 정보: [[https://finance.naver.com/sise/etf.nhn]]
 
 == Sectors ==
-* 섹터: [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
+* 섹터: 
 * [[Top Sector ETFs|https://money.usnews.com/funds/etfs/sector]]
 
 * Technology:
