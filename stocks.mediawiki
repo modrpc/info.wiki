@@ -4,8 +4,8 @@
 | indices
 | [[MSCI|https://www.msci.com]], [[S&P500|https://us.spindices.com/]], [[PMI|https://www.investopedia.com/terms/p/pmi.asp]], [[상하이운임지수|https://www.kcla.kr/web/inc/html/4-1_3.asp]]
 |- 
-| etf/fund
-|  [[us-news-etf/fund ranking|https://money.usnews.com/funds/search?category=long-term-bond&etfs=true]]
+| etf/mutf
+|  [[us-news-rankg|https://money.usnews.com/funds/search?category=long-term-bond&etfs=true]]
 |-
 !colspan="2" | sectors
 |- 
