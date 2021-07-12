@@ -48,12 +48,9 @@
 |}
 
 
+= notes =
+
 = basics =
-== indices ==
-* : MSCI Indices
-* : S&P Indices (pass: J.!)
-* : ISM (Institute for Supply Management) 에서 매달 발표하는 제조업 지수;  New orders, inventory levels, production, supplier deliveries, and employment 의 다섯개 항목에 대한 설문 (400+개 회사) 에 기반, 동일가중치로 산출
-** 0부터 100까지의 수; 50 초과 -> expansion; 50 미만 -> contraction; 50 -> no change
 
 == us markets ==
 * '''DQYDJ'''
