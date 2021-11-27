@@ -5,16 +5,16 @@
 * Distance table
 ** Driver (9 deg S): 230m+
 ** 3 Wood (15 deg SR): 210m
-** 5 Wood:
-** 4 Hybrid (22 deg SR):
-** 4 iron
-** 5 iron
-** 6 iron
-** 7 iron
-** 8 iron
-** 9 iron
-** pitching wedge
-** 52 deg wedge
-** 56 deg wedge
+** 5 Wood: 190m
+** 4 Hybrid (22 deg SR): 180m
+** 4 iron: 170m
+** 5 iron: 160m
+** 6 iron: 150m
+** 7 iron: 140m
+** 8 iron: 130m
+** 9 iron: 120m
+** pitching wedge: 110m
+** 52 deg wedge: 100m
+** 56 deg wedge: 90m
 
 = 요트 =
