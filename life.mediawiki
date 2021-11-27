@@ -2,6 +2,19 @@
 * 이탈리아 해안가들: [http://gasengi.com/main/board.php?bo_table=humor04&wr_id=777209&page=2| Porto Flavia]
  
 = 골프 =
-* Miura Baby Blade
+* Distance table
+** Driver (9 deg S): 230m+
+** 3 Wood (15 deg SR): 210m
+** 5 Wood:
+** 4 Hybrid (22 deg SR):
+** 4 iron
+** 5 iron
+** 6 iron
+** 7 iron
+** 8 iron
+** 9 iron
+** pitching wedge
+** 52 deg wedge
+** 56 deg wedge
 
 = 요트 =
