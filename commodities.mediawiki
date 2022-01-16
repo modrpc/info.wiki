@@ -1,1 +1,5 @@
 = General =
+* commodity indices: [[비교|https://www.iruda.io/blog/267]]
+** DBIQ index
+** S&P GSCI index
+** BCI bloomberg commodity index
