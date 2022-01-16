@@ -1,5 +1,5 @@
 = General =
 * commodity indices: [[비교|https://www.iruda.io/blog/267]]
-** DBIQ index
-** S&P GSCI index
-** BCI bloomberg commodity index
+** BCI bloomberg commodity index: [[BCI|https://www.morningstar.com/etfs/arcx/bci/quote]]
+** S&P GSCI index: [[GSG|https://www.morningstar.com/etfs/arcx/gsg/quote]]
+** DBIQ index: [[PDBC|https://www.morningstar.com/etfs/xnas/pdbc/quote]], [[DBC|https://www.morningstar.com/etfs/arcx/dbc/quote]]
