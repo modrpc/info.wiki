@@ -6,7 +6,7 @@
 !colspan="2"| software platforms
 |-
 | <u>'''[[PLATFORM LIST| https://dzone.com/articles/iot-software-platform-comparison]]'''</u>
-|  [[Google Home | https://madeby.google.com/home/]], [[Apple HomeKit]], [[Amazon Echo]], [[Weave/Brillo]], '''[[Amazon GreenGrass|https://aws.amazon.com/greengrass]]''', [[Android Things | https://developer.android.com/things/index.html]], [[SAP Leonardo]], [[Home Assistant]],   [[Zetta]], [[SiteWhere]],  '''[[Polymer]]''', '''[[Mangos]]'''
+|  [[Google Home | https://madeby.google.com/home/]], [[Apple HomeKit]], [[Amazon Echo]], [[Weave/Brillo]], '''[[Amazon GreenGrass|https://aws.amazon.com/greengrass]]''', [[Android Things | https://developer.android.com/things/index.html]], [[SAP Leonardo]], [[Home Assistant]],   [[Zetta]], [[SiteWhere]],  '''[[Polymer]]''', '''[[Mangos]]''', [[카카오i|https://docs.kakaoi.ai/]], [[누구SDK|https://developers.nugu.co.kr/#/]], [[네이버API|https://api-fin.ncloud-docs.com/docs]]
 |-
 | '''standards consortium'''
 | [[AllJoyn]], [[IoTivity]], [[ThreadGroup|https://www.threadgroup.org]], [[GE Predix|https://www.ge.com/digital/iiot-platform]]
