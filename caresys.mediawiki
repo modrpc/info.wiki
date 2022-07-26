@@ -1,0 +1,10 @@
+= Flowerpot =
+== Hardware ==
+* [[raspberry-pi|https://en.wikipedia.org/wiki/Raspberry_Pi]]
+
+== Software ==
+* [[네이버 개발자 센터|https://developers.naver.com/main/]]
+* [[SK open API|https://openapi.sk.com/]]
+* [[카카오 developers|https://developers.kakao.com/]]
+
+= Wearable =
