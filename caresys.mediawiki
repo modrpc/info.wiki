@@ -1,6 +1,7 @@
 = Flowerpot =
 == Hardware ==
 * [[raspberry-pi|https://en.wikipedia.org/wiki/Raspberry_Pi]]
+* [[espressif|https://www.espressif.com/en/products/socs]]
 
 == Software ==
 * [[Google developers|https://developers.google.com/]]
