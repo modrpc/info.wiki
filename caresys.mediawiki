@@ -10,4 +10,5 @@
 * [[SK open API|https://openapi.sk.com/]]
 
 = Wearable =
-* TTGO T-Wristband DIY Programmable Smart Bracelet: [[git|https://github.com/Xinyuan-LilyGO/LilyGo-T-Wristband.git]]
+* [[LilyGO|https://www.aliexpress.com/store/2090076?spm=a2g0o.detail.1000061.1.2e4f631eApYCCD&aff_fcid=6ad5a53121ba4dad86db31c1ec9dd803-1658930343433-04856-_dXtVmBF&aff_fsk=_dXtVmBF&aff_platform=link-c-tool&sk=_dXtVmBF&aff_trace_key=6ad5a53121ba4dad86db31c1ec9dd803-1658930343433-04856-_dXtVmBF&terminal_id=5a199e291dad4eedbed74f4cbd3ab283]]
+** [[TTGO T-Wristband DIY Programmable Smart Bracelet|https://github.com/Xinyuan-LilyGO/LilyGo-T-Wristband.git]]
