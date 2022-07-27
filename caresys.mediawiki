@@ -3,9 +3,10 @@
 * [[raspberry-pi|https://en.wikipedia.org/wiki/Raspberry_Pi]]
 
 == Software ==
+* [[Google developers|https://developers.google.com/]]
+* [[카카오 developers|https://developers.kakao.com/]]
 * [[네이버 개발자 센터|https://developers.naver.com/main/]]
 * [[SK open API|https://openapi.sk.com/]]
-* [[카카오 developers|https://developers.kakao.com/]]
 
 = Wearable =
 * TTGO T-Wristband DIY Programmable Smart Bracelet: [[git|https://github.com/Xinyuan-LilyGO/LilyGo-T-Wristband.git]]
