@@ -9,7 +9,7 @@
 
 == Software ==
 * [[Google developers|https://developers.google.com/]]
-* [[카카오 developers|https://developers.kakao.com/]]
+* [[카카오 developers|https://developers.kakao.com/]], [[카카오i|https://docs.kakaoi.ai/]]
 * [[네이버 개발자 센터|https://developers.naver.com/main/]]
 * [[SK open API|https://openapi.sk.com/]], [[NUGU developers|https://developers.nugu.co.kr/]]
 
