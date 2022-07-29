@@ -34,7 +34,7 @@
 | [[go]], '''[[python]]''', [[lua]], [[erlang/otp/elixir]], [[scala/akka]], [[javaScript/node.js]],  [[smlnj/cps]] 
 |-
 | etc
-| [[machine learning]], [[llvm]], '''[[cuda]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]], [[care]]
+| [[machine learning]], [[llvm]], '''[[cuda]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]], <u>[[planter|https://github.com/modrpc/planter/wiki]]</u>
 |-
 
 |}
