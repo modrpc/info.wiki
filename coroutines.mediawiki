@@ -8,11 +8,11 @@
 * asyncio: [https://docs.python.org/3/library/asyncio.html]
 * coroutines: [https://docs.python.org/3/library/asyncio-task.html]
 ** '''[[original coroutine proposal]]'''
-* slides
-** asyncio internals: [[https://www.slideshare.net/saghul/asyncio-internals]]
+* internals
+** <u>[[asyncio internals|https://www.slideshare.net/saghul/asyncio-internals]]</u>
 * tutorials
-** asyncio for the working programmers: [[https://hackernoon.com/asyncio-for-the-working-python-developer-5c468e6e2e8e]]
-* [[asyncio walk-throughs|https://realpython.com/async-io-python/]]
+** [[asyncio for the working programmers|https://hackernoon.com/asyncio-for-the-working-python-developer-5c468e6e2e8e]]
+** [[asyncio walk-throughs|https://realpython.com/async-io-python/]]
 
 === 3.7 asyncio basics ===
 * three ways to run a couroutine
