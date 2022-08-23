@@ -2,7 +2,7 @@
 !colspan="2" | life
 |-
 | 투자
-| [[KRX|http://www.krx.co.kr/main/main.jsp]], [[krx금시장|http://open.krx.co.kr/contents/OPN/01/01050201/OPN01050201.jsp]], [[땅야|http://www.ddangya.com/home/map]], <u>[[부동산]]</u>, [[금감원 통합연금포털|https://100lifeplan.fss.or.kr/main/main.do]], <u>[[wishlist]]</u>
+| [[KRX|http://www.krx.co.kr/main/main.jsp]], [[krx금시장|http://open.krx.co.kr/contents/OPN/01/01050201/OPN01050201.jsp]], [[땅야|http://www.ddangya.com/home/map]], [[금감원 통합연금포털|https://100lifeplan.fss.or.kr/main/main.do]] 
 |-
 !colspan="2" | wishlist
 |-
