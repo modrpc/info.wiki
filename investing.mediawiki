@@ -1,9 +1,8 @@
-== 재무 안정도 ==
-=== 부채비율 ===
-* 총부채/자기자본(순자본)
-* 100% 이하일때 안정적
-=== 유동비율 ===
-* 유동자산/유동부채
-=== 당좌비율 ===
-* 당좌자산/유동부채
-* 당좌자산: 유동자산 중 판매과정을 거치지 않고 1년이내에 현금화 가능한 자산 (재고자산 제외; Blackberry 예)
+{| class="wikitable"
+!colspan="2" | life
+|-
+| 투자
+| [[KRX|http://www.krx.co.kr/main/main.jsp]], [[krx금시장|http://open.krx.co.kr/contents/OPN/01/01050201/OPN01050201.jsp]], [[땅야|http://www.ddangya.com/home/map]], <u>[[부동산]]</u>, [[금감원 통합연금포털|https://100lifeplan.fss.or.kr/main/main.do]], <u>[[wishlist]]</u>
+|-
+|}
+
