@@ -15,11 +15,8 @@
 | [[reading]]
 | [[amazon-kindle|https://read.amazon.com/kindle-library]], [[ridibooks|https://select.ridibooks.com/home]], [[yes24|http://www.yes24.com]]
 |-
-| [[music]]
-| [[kdfc|https://www.kdfc.com/]], [[kcsm|https://kcsm.org/playlist/]], [[shonan-beach-fm|https://www.beachfm.co.jp/]], [[tunein|https://www.tunein.com]], [[kkacl|http://www.kkacl.com/]], [[amp|https://content.v.kakao.com/v/5c525059ed94d2000159c197]], [[full-range|http://www.fullrange.kr/html/main_new.php]], [[audiophile-resource-guide|http://www.reviewlab.com/audiophile-guide/]]
-|-
-| [[movies]]
-| [[imdb|https://www.imdb.com]], [[dorama-kr|https://www.dorama.kr]], [[시네필|https://namu.wiki/w/%EC%8B%9C%EB%84%A4%ED%95%84%20%EC%95%88%EB%82%B4%EC%84%9C]], [[영화1001|https://namu.wiki/w/%EC%A3%BD%EA%B8%B0%20%EC%A0%84%EC%97%90%20%EA%BC%AD%20%EB%B4%90%EC%95%BC%20%ED%95%A0%20%EC%98%81%ED%99%94%201001]]
+| [[music]], [[movies]]
+| [[kdfc|https://www.kdfc.com/]], [[kcsm|https://kcsm.org/playlist/]], [[shonan-beach-fm|https://www.beachfm.co.jp/]], [[tunein|https://www.tunein.com]], [[kkacl|http://www.kkacl.com/]], [[amp|https://content.v.kakao.com/v/5c525059ed94d2000159c197]], [[full-range|http://www.fullrange.kr/html/main_new.php]], [[audiophile-resource-guide|http://www.reviewlab.com/audiophile-guide/]],  [[imdb|https://www.imdb.com]], [[dorama-kr|https://www.dorama.kr]], [[cinephile|https://namu.wiki/w/%EC%8B%9C%EB%84%A4%ED%95%84%20%EC%95%88%EB%82%B4%EC%84%9C]]
 |-
 !colspan="2"|systems 
 |-
