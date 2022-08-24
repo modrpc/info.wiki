@@ -4,4 +4,4 @@
 ** S&P GSCI index: [[GSG|https://www.morningstar.com/etfs/arcx/gsg/quote]]
 ** DBIQ index: [[PDBC|https://www.morningstar.com/etfs/xnas/pdbc/quote]], [[DBC|https://www.morningstar.com/etfs/arcx/dbc/quote]]
 
-*  [[reuters|https://www.reuters.com/markets/commodities]], [[rici|http://www.rogersrawmaterials.com/home.asp]], [[krgold|http://www.goldgold.co.kr/]])
+*  [[reuters|https://www.reuters.com/markets/commodities]], [[rici|http://www.rogersrawmaterials.com/home.asp]], [[krgold|http://www.goldgold.co.kr/]] 
