@@ -2,7 +2,7 @@
 |- 
 !colspan="2" | life
 |-
-| [[reading]]
+| [[reading]], [[travel]]
 | [[amazon-kindle|https://read.amazon.com/kindle-library]], [[ridibooks|https://select.ridibooks.com/home]], [[yes24|http://www.yes24.com]]
 |-
 | [[music]], [[movies]]
