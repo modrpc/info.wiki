@@ -3,7 +3,7 @@
 !colspan="2" | life
 |-
 | [[reading]], [[travel]]
-| [[amazon-kindle|https://read.amazon.com/kindle-library]], [[ridibooks|https://select.ridibooks.com/home]], [[yes24|http://www.yes24.com]], [[google-earth|https://earth.google.com/web/]]
+| [[amazon-kindle|https://read.amazon.com/kindle-library]], [[ridibooks|https://select.ridibooks.com/home]], [[yes24|http://www.yes24.com]], [[google-earth|https://earth.google.com/web/]], [[photo]]
 |-
 | [[music]], [[movies]]
 | [[kdfc|https://www.kdfc.com/]], [[kcsm|https://kcsm.org/playlist/]], [[shonan-beach-fm|https://www.beachfm.co.jp/]], [[tunein|https://www.tunein.com]], [[kkacl|http://www.kkacl.com/]], [[amp|https://content.v.kakao.com/v/5c525059ed94d2000159c197]], [[full-range|http://www.fullrange.kr/html/main_new.php]], [[imdb|https://www.imdb.com]], [[dorama-kr|https://www.dorama.kr]]
