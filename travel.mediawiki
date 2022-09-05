@@ -6,48 +6,6 @@
 ** 프랑스, 이탈리아: 기본 회화 배울것
 * 서울: 1년에 6번 정도
 
-== Gear (Overseas) ==
-* '''Osprey Stratos 34L'''
-** Eagle Creek Shoe Bag: OluKai Sandal
-** Eagle Creek Clean/Dirty Pack: Underwear/Socks
-** Eagle Creek Toiletry Kit:
-*** Marvis Toothpaste, Tweezerman, Soap, Gillette Razor, Oral-B Toothbrush, Small perfume
-*** Squadron sanding stick
-** Laundry Bags: Clean bags
-
-* '''Osprey Daylite'''
-** Anker Portable Battery + Charging Cables
-** Sun Screen, Medical Kit
-** City Map
-** Moleskine Cahier + Pilot Falcon FP, Parker Jotter Red BP
-* Thule Organizer Medium
-* '''Marmot Minimalist Windbreaker Jacket'''
-* '''Datejust 36'''
-* '''Under Armour Bucket Hat'''
-* Sneaker. Coach Belt, 손수건
-
-== Gear (Domestic) ==
-* '''Osprey Daylite'''
-** Anker Portable Battery + Charging Cables
-** Sun Screen, Medical Kit, Napkins
-** Moleskine Cahier + Pilot Falcon FP, Parker Jotter Red BP
-** Laptop: x390 or MacBook Pro
-* Thule Organizer Small
-* Fujifilm X-E3 + XF 35mm F2 (Lowepro GearUp Pouch Mini)
-* '''Marmot Minimalist Waterproof Jacket'''
-* '''Datejust 36'''
-* Oxford. Coach Belt, 손수건
-
-== Gear (Auto) ==
-* Maxpedition Fatboy Verisipak (Outdoor)
-** Car Medical kit
-** LED Flashlight
-** Portable Battery, Charging Cables
-* '''Cornell Windbreaker Jacket'''
-* Bucket Hats (Outdoor Research)
-* SnowPeak Foldable Chair
-* Moisture-wicking Towels
-
 = 한국 =
 * [[드라이브명소|http://www.gasengi.com/main/board.php?bo_table=humor04&wr_id=758751]], [[backpacking]]
 == 서울 ==
@@ -113,3 +71,48 @@
 == Iceland  ==
 * 오로라 보기
 * [[스투드라길 협곡|http://www.gezip.net/bbs/board.php?bo_table=horror&wr_id=96996]]
+
+
+
+= Gear = 
+== Overseas ==
+* '''Osprey Stratos 34L'''
+** Eagle Creek Shoe Bag: OluKai Sandal
+** Eagle Creek Clean/Dirty Pack: Underwear/Socks
+** Eagle Creek Toiletry Kit:
+*** Marvis Toothpaste, Tweezerman, Soap, Gillette Razor, Oral-B Toothbrush, Small perfume
+*** Squadron sanding stick
+** Laundry Bags: Clean bags
+
+* '''Osprey Daylite'''
+** Anker Portable Battery + Charging Cables
+** Sun Screen, Medical Kit
+** City Map
+** Moleskine Cahier + Pilot Falcon FP, Parker Jotter Red BP
+* Thule Organizer Medium
+* '''Marmot Minimalist Windbreaker Jacket'''
+* '''Datejust 36'''
+* '''Under Armour Bucket Hat'''
+* Sneaker. Coach Belt, 손수건
+
+== Domestic ==
+* '''Osprey Daylite'''
+** Anker Portable Battery + Charging Cables
+** Sun Screen, Medical Kit, Napkins
+** Moleskine Cahier + Pilot Falcon FP, Parker Jotter Red BP
+** Laptop: x390 or MacBook Pro
+* Thule Organizer Small
+* Fujifilm X-E3 + XF 35mm F2 (Lowepro GearUp Pouch Mini)
+* '''Marmot Minimalist Waterproof Jacket'''
+* '''Datejust 36'''
+* Oxford. Coach Belt, 손수건
+
+== Auto ==
+* Maxpedition Fatboy Verisipak (Outdoor)
+** Car Medical kit
+** LED Flashlight
+** Portable Battery, Charging Cables
+* '''Cornell Windbreaker Jacket'''
+* Bucket Hats (Outdoor Research)
+* SnowPeak Foldable Chair
+* Moisture-wicking Towels
