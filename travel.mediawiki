@@ -6,7 +6,7 @@
 ** 프랑스, 이탈리아: 기본 회화 배울것
 * 서울: 1년에 6번 정도
 
-== Gear ==
+== Gear (Overseas) ==
 * '''Osprey Stratos 34L'''
 ** Eagle Creek Shoe Bag: OluKai Sandal
 ** Eagle Creek Clean/Dirty Pack: Underwear/Socks
@@ -26,7 +26,7 @@
 * '''Under Armour Bucket Hat'''
 * Sneaker. Coach Belt, 손수건
 
-== 국내여행 장비 (도보) ==
+== Gear (Domestic) ==
 * '''Osprey Daylite'''
 ** Anker Portable Battery + Charging Cables
 ** Sun Screen, Medical Kit, Napkins
@@ -38,7 +38,7 @@
 * '''Datejust 36'''
 * Oxford. Coach Belt, 손수건
 
-== 국내여행 장비 (자동차) ==
+== Gear (Auto) ==
 * Maxpedition Fatboy Verisipak (Outdoor)
 ** Car Medical kit
 ** LED Flashlight
@@ -59,35 +59,33 @@
 == 경상도 ==
 
 
-= 미국 =
+= United States =
 * [[신현식 기자의 대륙 탐방|http://www.koreadaily.com/news/list.asp?page=1&branch=NEWS&source=&category=&sortDate=&region=&photonews=&movienews=&audionews=&rel_id=7183&searchtxt=]]
 
-= 일본 =
+= Japan =
 * [[나무위키:일본관광|https://namu.wiki/w/%EC%9D%BC%EB%B3%B8/%EA%B4%80%EA%B4%91]]
 * <u>일본에서 한달 살기</u>: 구글 검색해볼것
 * [[일본 관광 배울점|https://jsksoft.tistory.com/13680]]
 
-== 도쿄 ==
+== Tokyo ==
 * [[도쿄 숙소|https://uh.dcmys.kr/1129]]
 * [[GoTokyo 교통정보|https://www.gotokyo.org/kr/plan/getting-around/index.html]]
 ** [[도쿄 교통 완전정복|https://triple.guide/regions/23c5965b-01ad-486b-a694-a2ced15f245c/articles/d6e6b300-4fd1-4398-8843-7f37a1191039]]
 ** [[도쿄 여행 패스 정리|https://uh.dcmys.kr/494]]
 * [[도쿄 라멘 스트리트|https://likejp.com/2334]]
 
-== 오사카 ==
+== Osaka ==
 
-== 홋카이도 ==
+== Hokkaido ==
 
-== 규슈 ==
-
-
+== Kyushu ==
 * [[후쿠오카시|https://namu.wiki/w/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4%EC%8B%9C]]
 ** [[라멘 스타디움|https://www.google.com/search?q=%EB%9D%BC%EB%A9%98+%EC%8A%A4%ED%83%80%EB%94%94%EC%9B%80&rlz=1C1CHBD_en&oq=%EB%9D%BC%EB%A9%98+%EC%8A%A4%ED%83%80%EB%94%94%EC%9B%80&aqs=chrome..69i57&sourceid=chrome&ie=UTF-8]]
 
 == 온천 ==
 * 도고온천: 센과 치히로의 모험
 
-= 대만/중국 =
+= Taiwan/China =
 * 지우펀: 센과 치히로의 모험
 * [[호도협|https://m.blog.naver.com/PostView.nhn?blogId=poet99&logNo=221579524806&navType=tl]]
 
