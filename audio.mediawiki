@@ -1,7 +1,6 @@
 = general =
-* [[full-range|http://www.fullrange.kr/html/main_new.php]]
-* [[hifinet|http://www.hifinet.co.kr]]
-* [[wassada|http://www.wassada.com]]
+* [[full-range|http://www.fullrange.kr/html/main_new.php]], [[hifinet|http://www.hifinet.co.kr]]
+* [[wassada|http://www.wassada.com]], [[소리샵|http://www.sorishop.com/]]
 
 = amplifiers =
 * [[amp|https://content.v.kakao.com/v/5c525059ed94d2000159c197]]
