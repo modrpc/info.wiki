@@ -17,9 +17,6 @@
 | cars
 | porsche-panamera, porsche-911 
 |-
-| golf
-| talyor-made driver/wood/hybrid, mizuno 221 iron, vokey-wedge 50/54/58, scotty-cameron new-port-2, callaway-cart-bag
-|-
 | tools
 | macbook-pro-13, thinkpad-x13, iphone-pro, ipad-mini, bose-earbud
 |-
