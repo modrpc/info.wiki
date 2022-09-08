@@ -5,7 +5,7 @@
 | [[KRX|http://www.krx.co.kr/main/main.jsp]], [[금감원 통합연금포털|https://100lifeplan.fss.or.kr/main/main.do]] 
 |-
 | gold
-| [[krx금시장|http://open.krx.co.kr/contents/OPN/01/01050201/OPN01050201.jsp]], [[금감원 통합연금포털|https://100lifeplan.fss.or.kr/main/main.do]] 
+| [[krx금시장|http://open.krx.co.kr/contents/OPN/01/01050201/OPN01050201.jsp]], [[미래에셋 금현물투자|https://securities.miraeasset.com/imf/300/imf701.do]] 
 |-
 | real-estate
 | [[땅야|http://www.ddangya.com/home/map]]
