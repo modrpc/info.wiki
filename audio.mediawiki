@@ -2,8 +2,11 @@
 * [[full-range|http://www.fullrange.kr/html/main_new.php]], [[hifinet|http://www.hifinet.co.kr]]
 * [[wassada|http://www.wassada.com]], [[소리샵|http://www.sorishop.com/]]
 
-= amplifiers =
-* [[amp|https://content.v.kakao.com/v/5c525059ed94d2000159c197]]
 
 = speakers =
 * [[dynamic speaker|https://www.pcmag.com/encyclopedia/term/dynamic-speaker]] vs [[electrostatic speaker|https://www.pcmag.com/encyclopedia/term/electrostatic-speaker]]
+* spl (speaker pressure level; 음압레벨): 1KHz의 주파수를 1W의 전기에너지로 스피커에 넣고 스피커 앞 1m 앞에서 얼마나 큰 소리를 내는지 (dB)
+* impedance: 교류전기가 지나가는 것을 얼마나 방해하는지 단위는 ohm
+
+= amplifiers =
+* [[amp|https://content.v.kakao.com/v/5c525059ed94d2000159c197]]
