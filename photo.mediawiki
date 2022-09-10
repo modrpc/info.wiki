@@ -4,7 +4,7 @@
 * [[조리개 크기|https://namu.wiki/w/%EC%A1%B0%EB%A6%AC%EA%B0%9C]]: 렌즈를 통해 들어오는 빛의 양을 조절
 ** [[aperture|https://www.nikonusa.com/en/learn-and-explore/a/tips-and-techniques/understanding-maximum-aperture.html#]]
 ** aka F-stop; f/1.4 또는 F1.4 또는 1:1.4 등으로 표기
-** 피사계 심도 (촛점이 맞는 범위) 가 조절됨; 조리개 값이 낮을수록, 초점거리가 길수록 얕은 심도
+** <u>[[피사계 심도 (촛점이 맞는 범위)|https://it.donga.com/13585/]]</u>가 조절됨; 조리개 값이 낮을수록, 초점거리가 길수록 얕은 심도
 * [[셔터 속도|https://namu.wiki/w/%EC%85%94%ED%84%B0%20%EC%86%8D%EB%8F%84]]
 ** [[위키|https://ko.wikipedia.org/wiki/%EC%85%94%ED%84%B0_%EC%86%8D%EB%8F%84]]
 ** [[Sony: 셔터 속도|https://www.sony.co.kr/electronics/support/articles/S500079625]]
