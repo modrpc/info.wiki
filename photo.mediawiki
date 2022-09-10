@@ -12,7 +12,7 @@
 ** [[https://brunch.co.kr/@brunchqxk5/58]]
 
 = fujifilm-camera =
-* x-e3
+* x-e3: [[매뉴얼|https://github.com/modrpc/info/docs/fujifilm-x-e3-매뉴얼.pdf]]
 {|  class="wikitable"
 | 모드 
 | 자동모드 selector (*, auto)
