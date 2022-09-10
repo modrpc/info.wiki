@@ -20,14 +20,17 @@
 | hokkaido/etc.
 | 도고온천 (센과 치히로의 모험)
 |-
-!colspan="2" | taiwan
+!colspan="2" | taiwan/china
 |-
+| taiwan
 |  지우펀 (센과 치히로의 모험), [[호도협|https://m.blog.naver.com/PostView.nhn?blogId=poet99&logNo=221579524806&navType=tl]]
+|-
+| china
 |-
 !colspan="2"|europe
 |-
 | italy
-| [porto-flavia|http://gasengi.com/main/board.php?bo_table=humor04&wr_id=777209&page=2], portofino
+| [[porto-flavia|http://gasengi.com/main/board.php?bo_table=humor04&wr_id=777209&page=2]]], portofino
 |- 
 | greece
 |
