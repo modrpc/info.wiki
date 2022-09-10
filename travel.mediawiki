@@ -1,0 +1,68 @@
+{| class="wikitable" style="text-align: right; color: green;"
+|- 
+!colspan="2" | japan
+|-
+| general
+| [[나무위키:일본관광|https://namu.wiki/w/%EC%9D%BC%EB%B3%B8/%EA%B4%80%EA%B4%91]], <u>일본에서 한달 살기</u>,  [[일본 관광 배울점|https://jsksoft.tistory.com/13680]], [[japan-travel|https://www.japan.travel/ko/kr/]]
+|-
+| tokyo
+| [[도쿄 숙소|https://uh.dcmys.kr/1129]], [[GoTokyo 교통정보|https://www.gotokyo.org/kr/plan/getting-around/index.html]], 
+[[도쿄 교통 완전정복|https://triple.guide/regions/23c5965b-01ad-486b-a694-a2ced15f245c/articles/d6e6b300-4fd1-4398-8843-7f37a1191039]], 
+[[도쿄 여행 패스 정리|https://uh.dcmys.kr/494]], [[도쿄 라멘 스트리트|https://likejp.com/2334]]
+|-
+| osaka 
+|
+|-
+| kyushu
+| [[후쿠오카시|https://namu.wiki/w/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4%EC%8B%9C]], 
+[[라멘 스타디움|https://www.google.com/search?q=%EB%9D%BC%EB%A9%98+%EC%8A%A4%ED%83%80%EB%94%94%EC%9B%80&rlz=1C1CHBD_en&oq=%EB%9D%BC%EB%A9%98+%EC%8A%A4%ED%83%80%EB%94%94%EC%9B%80&aqs=chrome..69i57&sourceid=chrome&ie=UTF-8]]
+|-
+| hokkaido/etc.
+| 도고온천 (센과 치히로의 모험)
+|-
+!colspan="2" | taiwan
+|-
+|  지우펀 (센과 치히로의 모험), [[호도협|https://m.blog.naver.com/PostView.nhn?blogId=poet99&logNo=221579524806&navType=tl]]
+|-
+!colspan="2"|europe
+|-
+| italy
+| [porto-flavia|http://gasengi.com/main/board.php?bo_table=humor04&wr_id=777209&page=2], portofino
+|- 
+| greece
+|
+|-
+| france
+| 남부: 니스, 모나코
+|- 
+| switzerland
+| [[스위스 여행|https://m.blog.naver.com/PostView.nhn?blogId=ibk-sej&logNo=220932073459&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]
+|-
+| iceland
+| aurora, [[스투드라길 협곡|http://www.gezip.net/bbs/board.php?bo_table=horror&wr_id=96996]]
+|-
+| spain
+| 산티아고순례길
+|-
+!colspan="2"| united-states
+|-
+| general 
+| [[신현식 기자의 대륙 탐방|http://www.koreadaily.com/news/list.asp?page=1&branch=NEWS&source=&category=&sortDate=&region=&photonews=&movienews=&audionews=&rel_id=7183&searchtxt=]]
+|- 
+!colspan="2"| korea
+|-
+| general 
+| [[드라이브명소|http://www.gasengi.com/main/board.php?bo_table=humor04&wr_id=758751]], [[backpacking]]|- 
+|-
+| seoul
+| [[라멘맛집|https://www.mangoplate.com/top_lists/3793_ramen_japanese]], [[강남 산토카|https://blog.naver.com/mh418/221676059677]]
+|-
+| 전라도
+| [[목포요트마리나|http://www.mokpo-marina.com/]], [[수상레저종합정보|https://imsm.kcg.go.kr/WRMS/]], 순천만정원, 도갑사
+|-
+!colspan="2"| gear
+|-
+| overseas
+| '''osprey-stratos-34l''', eagle-creek-shoe-bag (oluKai-sandal), eagle-creek-clean/dirty-pack (Underwear/Socks),  eagle-creek-toiletry-kit (
+marvis-toothpaste, tweezerman, soap, gillette-razor, oral-b-toothbrush, small-perfume, squadron-sanding-stick, laundry-bags (clean-bags)
+|}
