@@ -17,7 +17,7 @@
 !colspan="2" | 국세/법인
 |-
 | 법인 세금
-| [[법인세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2370&cntntsId=7744]], [[부가가치세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2401&cntntsId=7693]], [[종합부동산세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=40375&cntntsId=7733]]
+| [[법인세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2370&cntntsId=7744]], [[부가가치세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2401&cntntsId=7693]], [[종합부동산세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=40375&cntntsId=7733]], [[상장법인 주식양도세]]
 |- 
 !colspan="2" | 지방세
 |-
