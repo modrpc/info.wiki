@@ -1,3 +1,4 @@
+* 자산처분시 <u>'처분가액 - 취득가액 = 양도차익'</u>에 대해 부과하는 국세
 {| class="wikitable" style="text-align: right; color: green;"
 |- 
 !colspan="2" | 양도소득세율 
