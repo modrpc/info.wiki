@@ -3,13 +3,13 @@
 !colspan="2" | 국세/개인
 |-
 | [[종합소득세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2224&cntntsId=7664]]
-| 2000만원 초과분의 [[이자/배당소득]], [[사업소득]], [[근로소득]], 1200만원 초과분의 [[연금소득]], 300만원 초과분의 [[기타소득]]
+| [[이자/배당소득]] (2000만원 초과분), [[사업소득]], [[근로소득]], [[연금소득]] (1200만원 초과분), [[기타소득]] (300만원 초과분)
 |- 
 | 분류과세
 | [[양도소득세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2308&cntntsId=7707]], [[퇴직소득]], [[상속세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2324&cntntsId=7718]], [[증여세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2338&cntntsId=7726]]
 |-
 | 분리과세
-| 2000만원 이하의 [[이자/배당소득]], 300만원 이하의 [[기타소득]], 1200만원 이하의 [[연금소득]]
+| [[이자/배당소득]] (2000만원 이하), [[기타소득]] (300만원 이하), [[연금소득]] (1200만원 이하)
 |-
 | [[종부세|https://namu.wiki/w/%EC%A2%85%ED%95%A9%EB%B6%80%EB%8F%99%EC%82%B0%EC%84%B8]]
 | [[종합부동산세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2351&cntntsId=7733]]
