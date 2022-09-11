@@ -14,8 +14,8 @@
 | [[종부세|https://namu.wiki/w/%EC%A2%85%ED%95%A9%EB%B6%80%EB%8F%99%EC%82%B0%EC%84%B8]]
 | [[종합부동산세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2351&cntntsId=7733]]
 |- 
-!colspan="2" | 법인
+!colspan="2" | 법인/사업자
 |-
-| 법인세
-| [[법인세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2370&cntntsId=7744]]
+| 사업자세금
+| [[법인세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2370&cntntsId=7744]], [[부가가치세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2401&cntntsId=7693]]
 |}
