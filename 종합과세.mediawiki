@@ -1,0 +1,6 @@
+{| class="wikitable" style="text-align: right; color: green;"
+|- 
+!colspan="2" | 종합과세율
+|- | ~ 1200만원 | 6% (누진공제액 0)
+|- | ~ 1200만원 | 6% (누진공제액 0)
+|}
