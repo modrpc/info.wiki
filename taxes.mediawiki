@@ -19,5 +19,5 @@
 !colspan="2" | 상속/증여
 |-
 | 상속/증여
-| [[상속세]], [[증여세]]
+| [[상속세]], [[증여세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2338&cntntsId=7726]]
 |}
