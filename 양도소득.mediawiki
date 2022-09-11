@@ -1,6 +1,8 @@
 {| class="wikitable" style="text-align: right; color: green;"
 |- 
-!colspan="2" | 양도소득세율
+!colspan="2" | 양도소득세율 
+| 2주택 이상 
+| 3주택 이상
 |-
 | ~ 1200만원
 | 6% (누진공제액 0) 
