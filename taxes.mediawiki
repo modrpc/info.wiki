@@ -1,6 +1,6 @@
 {| class="wikitable" style="text-align: right; color: green;"
 |- 
-!colspan="2" | 개인
+!colspan="2" | 국세/개인
 |-
 | [[종합소득세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2224&cntntsId=7664]]
 | 2000만원 초과분의 [[이자/배당소득]], [[사업소득]], [[근로소득]], 1200만원 초과분의 [[연금소득]], 300만원 초과분의 [[기타소득]]
@@ -14,8 +14,13 @@
 | [[종부세|https://namu.wiki/w/%EC%A2%85%ED%95%A9%EB%B6%80%EB%8F%99%EC%82%B0%EC%84%B8]]
 | [[종합부동산세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2351&cntntsId=7733]]
 |- 
-!colspan="2" | 법인/사업자
+!colspan="2" | 국세/법인
 |-
-| 법인/사업자 세금
+| 법인 세금
 | [[법인세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2370&cntntsId=7744]], [[부가가치세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2401&cntntsId=7693]], [[종합부동산세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=40375&cntntsId=7733]]
+|- 
+!colspan="2" | 지방세
+|-
+| 지방세
+| [[재산세]]
 |}
