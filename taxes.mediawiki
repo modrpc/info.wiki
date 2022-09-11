@@ -1,12 +1,12 @@
 {| class="wikitable" style="text-align: right; color: green;"
 |- 
-!colspan="2" | general
+!colspan="2" | 개인
 |-
 | [[종합소득세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2224&cntntsId=7664]]
 | 2000만원 초과분의 [[이자/배당소득]], [[사업소득]], [[근로소득]], 1200만원 초과분의 [[연금소득]], 300만원 초과분의 [[기타소득]]
 |- 
 | 분류과세
-| [[양도소득세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2308&cntntsId=7707]], [[퇴직소득]]
+| [[양도소득세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2308&cntntsId=7707]], [[퇴직소득]], [[상속세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2324&cntntsId=7718]], [[증여세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2338&cntntsId=7726]]
 |-
 | 분리과세
 | 2000만원 이하의 [[이자/배당소득]], 300만원 이하의 [[기타소득]], 1200만원 이하의 [[연금소득]]
@@ -17,10 +17,5 @@
 !colspan="2" | 법인
 |-
 | 법인세
-| [[법인세율]]
-|- 
-!colspan="2" | 상속/증여
-|-
-| 상속/증여
-| [[상속세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2324&cntntsId=7718]], [[증여세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2338&cntntsId=7726]]
+| [[법인세|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2370&cntntsId=7744]]
 |}
