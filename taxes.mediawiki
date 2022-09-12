@@ -30,5 +30,5 @@
 | <u>과세표준을 줄이거나 공제를 늘리는 것</u>
 |-
 | 부동산 세금
-| [[2022 주택과 세금|https://www.nts.go.kr/upload/nts/ebook/2022041/2022041/index.html]]
+| [[2022 주택과 세금|https://www.nts.go.kr/upload/nts/ebook/2022041/2022041/index.html]] ([[요약표|https://github.com/modrpc/blob/master/docs/2022-house-tax-tables.pdf]])
 |}
