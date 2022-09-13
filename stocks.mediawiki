@@ -22,7 +22,7 @@
 | [[best-etf-trading-strategies|https://www.investopedia.com/articles/investing/090115/7-best-etf-trading-strategies-beginners.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=17917809&utm_medium=email]]
 |-
 | strategies
-| dollar-cost-averaging, [[tax-loss-harvesting|https://www.thebalance.com/tax-loss-harvesting-2466541]], rebalancing (tax saving을 위해서는 파는 것보다, 새로운 cash를 투입해서 부족분을 새로 구입해서 비율을 맞추는 것이 더 나음), smart-beta, contrarian-investing, asset-allocation, swing-trading, sector-rotation, betting-on-seasonal-trends, hedging, [[vix-trading|https://www.nasdaq.com/article/vix-trading-tools-cm666772]]
+| dollar-cost-averaging, [[tax-loss-harvesting|https://www.thebalance.com/tax-loss-harvesting-2466541]], [[rebalancing]], smart-beta, contrarian-investing, asset-allocation, swing-trading, sector-rotation, betting-on-seasonal-trends, hedging, [[vix-trading|https://www.nasdaq.com/article/vix-trading-tools-cm666772]]
 |- 
 !colspan="2" | risk-management
 recssion-detection| ny-frb-RPM (Recession Probabailty Model): (see [[]Liz Sonders' Recession Watch|https://www.schwab.com/resource-center/insights/content/recession-watch-or-distant-early-warning]])
