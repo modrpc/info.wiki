@@ -1,1 +1,14 @@
-asd
+{| class="wikitable" style="text-align: right; color: green;"
+|- 
+!colspan="2" | descriptive statistics
+|-
+| general
+| 
+* frequency-table,  histogram
+* statistic(통계량): 숫자 하나로 특징을 대표
+|-
+| [[music]], [[movies]]
+| [[kdfc|https://www.kdfc.com/]], [[kcsm|https://kcsm.org/playlist/]], [[shonan-beach-fm|https://www.beachfm.co.jp/]], [[tunein|https://www.tunein.com]], [[kkacl|http://www.kkacl.com/]], <u>[[audio]]</u>, [[imdb|https://www.imdb.com]], [[dorama-kr|https://www.dorama.kr]]
+|- 
+!colspan="2" | inferential statistics
+|}
