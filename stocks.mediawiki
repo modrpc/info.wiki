@@ -14,7 +14,6 @@
 * [[sp500-return-calc|https://dqydj.com/sp-500-return-calculator/]], [[sp500-periodic-reinvestment-calc|https://dqydj.com/sp-500-periodic-reinvestment-calculator-dividends/]], [[investment-calculator|https://www.calculator.net/investment-calculator.html]], [[10yr-treasury-return-calc|https://dqydj.com/treasury-return-calculator/]]
 * <u>[[us-inflation-rate|http://www.in2013dollars.com/inflation-rate-in-2018]]</u>, '''<u>[[historical-stock-bond-interest|https://www.multpl.com/s-p-500-historical-prices]]</u>'''
 * <u>'''[[portfolio-visualizer|https://www.portfoliovisualizer.com]]'''</u>
-* [[ted-spread|https://fred.stlouisfed.org/series/TEDRATE]]: LIBOR rate 와 T-bill rate 금리차; common measure of credit risk in bank sector
 |-
 !colspan="2"| KR-market
 |-
@@ -29,7 +28,7 @@
 [[spdr-sector-etfs|http://www.sectorspdr.com/sectorspdr/?utm_source=investors&utm_medium=dailysectorupdate&utm_campaign=maincampaign]], [[top -sector-etfs|https://money.usnews.com/funds/etfs/sector]]
 |-
 | sectors
-| technology (<u>[[dxi-index|https://www.dramexchange.com/Market/market_activity]]</u> ([[DRAM가격지표|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]])), healthcare, financials, materials, consumer-discretionary, consumer-staples, industrials, telecom, real-estate, energy, utilities
+| technology (<u>[[dxi-index|https://www.dramexchange.com/Market/market_activity]]</u> ([[DRAM가격지표|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]])), healthcare, [[financials]], materials, consumer-discretionary, consumer-staples, industrials, telecom, real-estate, energy, utilities
 |-
 !colspan="2" | strategies
 |-
