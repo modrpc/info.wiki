@@ -26,7 +26,7 @@
 |- 
 !colspan="2" | risk-management
 |-
-| recssion-detection
+| recession-detection
 | ny-frb-RPM (Recession Probabailty Model): (see [[]Liz Sonders' Recession Watch|https://www.schwab.com/resource-center/insights/content/recession-watch-or-distant-early-warning]])
 |}
 
