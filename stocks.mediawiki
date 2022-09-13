@@ -11,11 +11,9 @@
 |-
 | general
 | 
-* [[sp500-return-calc|https://dqydj.com/sp-500-return-calculator/]], [[sp500-periodic-reinvestment-calc|https://dqydj.com/sp-500-periodic-reinvestment-calculator-dividends/]], [[investment-calculator|https://www.calculator.net/investment-calculator.html]]
-* <u>[[10yr-treasury-return-calc|https://dqydj.com/treasury-return-calculator/]]</u>
-* <u>[[us-inflation-rate|http://www.in2013dollars.com/inflation-rate-in-2018]]</u>
-* '''<u>[[historical-stock-bond-interest|https://www.multpl.com/s-p-500-historical-prices]]</u>'''
-* <u>'''[[Portfolio Visualizer|https://www.portfoliovisualizer.com]]'''</u>
+* [[sp500-return-calc|https://dqydj.com/sp-500-return-calculator/]], [[sp500-periodic-reinvestment-calc|https://dqydj.com/sp-500-periodic-reinvestment-calculator-dividends/]], [[investment-calculator|https://www.calculator.net/investment-calculator.html]], [[10yr-treasury-return-calc|https://dqydj.com/treasury-return-calculator/]]
+* <u>[[us-inflation-rate|http://www.in2013dollars.com/inflation-rate-in-2018]]</u>, '''<u>[[historical-stock-bond-interest|https://www.multpl.com/s-p-500-historical-prices]]</u>'''
+* <u>'''[[portfolio-Visualizer|https://www.portfoliovisualizer.com]]'''</u>
 * [[ted-spread|https://fred.stlouisfed.org/series/TEDRATE]]: LIBOR rate 와 T-bill rate 금리차; common measure of credit risk in bank sector
 |-
 !colspan="2"| KR-market
