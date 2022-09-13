@@ -13,7 +13,7 @@
 | 
 * [[sp500-return-calc|https://dqydj.com/sp-500-return-calculator/]], [[sp500-periodic-reinvestment-calc|https://dqydj.com/sp-500-periodic-reinvestment-calculator-dividends/]], [[investment-calculator|https://www.calculator.net/investment-calculator.html]], [[10yr-treasury-return-calc|https://dqydj.com/treasury-return-calculator/]]
 * <u>[[us-inflation-rate|http://www.in2013dollars.com/inflation-rate-in-2018]]</u>, '''<u>[[historical-stock-bond-interest|https://www.multpl.com/s-p-500-historical-prices]]</u>'''
-* <u>'''[[portfolio-Visualizer|https://www.portfoliovisualizer.com]]'''</u>
+* <u>'''[[portfolio-visualizer|https://www.portfoliovisualizer.com]]'''</u>
 * [[ted-spread|https://fred.stlouisfed.org/series/TEDRATE]]: LIBOR rate 와 T-bill rate 금리차; common measure of credit risk in bank sector
 |-
 !colspan="2"| KR-market
@@ -37,7 +37,7 @@
 | [[best-etf-trading-strategies|https://www.investopedia.com/articles/investing/090115/7-best-etf-trading-strategies-beginners.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=17917809&utm_medium=email]]
 |-
 | strategies
-| dollar-cost-averaging, [[tax-loss-harvesting|https://www.thebalance.com/tax-loss-harvesting-2466541]], [[rebalancing]], smart-beta, contrarian-investing, asset-allocation, swing-trading, sector-rotation, betting-on-seasonal-trends, hedging, [[vix-trading|https://www.nasdaq.com/article/vix-trading-tools-cm666772]]
+| dollar-cost-averaging, [[tax-loss-harvesting|https://www.thebalance.com/tax-loss-harvesting-2466541]], [[rebalancing]], smart-beta, contrarian-investing, asset-allocation, swing-trading, sector-rotation, betting-on-seasonal-trends, hedging, [[vix-trading|https://www.nasdaq.com/article/vix-trading-tools-cm666772]], '''[[strategies-for-volatile-markets|https://www.schwab.com/resource-centㄹer/insights/content/7-trading-strategies-volatile-markets]]'''
 |- 
 !colspan="2" | risk-management
 |-
@@ -55,12 +55,7 @@
 
 
 = basics =
-
-== Market Volatility ==
-* [[Vanguard on Market Volatility|https://investor.vanguard.com/investing/market-volatility]]: Oct 2019
-* [[Schwab on Market Volatility|https://www.schwab.com/resource-center/insights/content/volatile-markets-heres-what-you-should-know]]: Oct 2019
-** [[7 Trading Strategies for Volatile Markets|https://www.schwab.com/resource-centㄹer/insights/content/7-trading-strategies-volatile-markets]]
-
+** 
 
 = 투자 =
 == 투자 가이드 ==
