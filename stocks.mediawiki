@@ -19,7 +19,8 @@
 * Historical 주식/채권/금리 자료: [[https://www.multpl.com/s-p-500-historical-prices]]
 * <u>'''[[Portfolio Visualizer|https://www.portfoliovisualizer.com]]'''</u>
 * [[TED Spread|https://fred.stlouisfed.org/series/TEDRATE]]: LIBOR rate 와 T-bill rate 금리차; common measure of credit risk in bank sector
-
+* [[fidelity-market|https://eresearch.fidelity.com/eresearch/landing.jhtml]]
+* <u>[[schwab-compare-etfs|https://www.schwab.com/public/schwab/investing/investment_help/investment_research/etf_research/etfs.html?&&path=%2FProspect%2FResearch%2Fetfs%2Foverview%2Fcompare.asp%3Fsymbol%3DQQQ]]</u>
 |-
 !colspan="2"| KR-market
 |-
@@ -52,21 +53,6 @@
 
 
 = basics =
-== us markets ==
-* '''DQYDJ'''
-** 
-* '''Fidelity''':
-** [[Stock Market|https://eresearch.fidelity.com/eresearch/landing.jhtml]]
-** 섹터: [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
-** [[Top Sector ETFs|https://money.usnews.com/funds/etfs/sector]]
-** <u>[[Compare Mutual Funds|https://www.fidelity.com/fund-screener/compare.shtml]]</u>
-
-* '''Schwab''':
-** <u>[[Compare ETFs|https://www.schwab.com/public/schwab/investing/investment_help/investment_research/etf_research/etfs.html?&&path=%2FProspect%2FResearch%2Fetfs%2Foverview%2Fcompare.asp%3Fsymbol%3DQQQ]]</u>
-
-
-
-
 
 == Market Volatility ==
 * [[Vanguard on Market Volatility|https://investor.vanguard.com/investing/market-volatility]]: Oct 2019
