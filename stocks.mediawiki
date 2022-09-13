@@ -11,41 +11,19 @@
 |- 
 | general 
 | [[fidelity-sector-perf|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]], 
-[[spdr-sector-etfs|http://www.sectorspdr.com/sectorspdr/?utm_source=investors&utm_medium=dailysectorupdate&utm_campaign=maincampaign]]
+[[spdr-sector-etfs|http://www.sectorspdr.com/sectorspdr/?utm_source=investors&utm_medium=dailysectorupdate&utm_campaign=maincampaign]], [[top -sector-etfs|https://money.usnews.com/funds/etfs/sector]]
 |-
-| technology 
-| <u>[[dxi-index|https://www.dramexchange.com/Market/market_activity]] (DRAM 가격 지표)</u> 
+| sectors
+| technology (<u>[[dxi-index|https://www.dramexchange.com/Market/market_activity]]</u> (DRAM 가격 지표)), healthcare, financials, materials, consumer-discretionary, consumer-staples, industrials, telecom, real-estate, energy, utilities
 |-
-| healthcare 
-|
+!colspan="2" | strategies
 |-
-| financials 
-|
+| general
+| [[best-etf-trading-strategies|https://www.investopedia.com/articles/investing/090115/7-best-etf-trading-strategies-beginners.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=17917809&utm_medium=email]]
 |-
-| materials 
-|
-|-
-| consumer discretionary 
-|
-|-
-| consumer staples 
-|
-|-
-| industrials 
-|
-|-
-| telecom 
-|
-|-
-| real estate 
-|
-|-
-| energy 
-|
-|-
-| utilities 
-|
-|-
+| strategies
+| dollar-cost-averaging, [[tax-loss-harvesting|https://www.thebalance.com/tax-loss-harvesting-2466541]], rebalancing (tax saving을 위해서는 파는 것보다, 새로운 cash를 투입해서 부족분을 새로 구입해서 비율을 맞추는 것이 더 나음), smart-beta, contrarian-investing, asset-allocation, swing-trading, sector-rotation, betting-on-seasonal-trends, hedging, [[vix-trading|https://www.nasdaq.com/article/vix-trading-tools-cm666772]]
+|- 
 |}
 
 
@@ -61,16 +39,6 @@
 * Historical 주식/채권/금리 자료: [[https://www.multpl.com/s-p-500-historical-prices]]
 * <u>'''[[Portfolio Visualizer|https://www.portfoliovisualizer.com]]'''</u>
 * [[TED Spread|https://fred.stlouisfed.org/series/TEDRATE]]: LIBOR rate 와 T-bill rate 금리차; common measure of credit risk in bank sector
-
-=== ETF Ranking ===
-* 
-=== SPDR ===
-* 
-=== Vanguard ===
-* [[Top commission-Free ETFs on Vanguard|https://etfdb.com/type/commission-free/vanguard/#etfs&sort_name=ytd_percent_return&sort_order=desc&page=1]]
-** [[PDF list of all commission-free ETFs|https://personal.vanguard.com/pdf/etfcfl.pdf]]
-* '''<u>[[Compare Funds|https://advisors.vanguard.com/web/c1/compare-products/]]</u>'''
-
 
 * '''Fidelity''':
 ** [[Stock Market|https://eresearch.fidelity.com/eresearch/landing.jhtml]]
@@ -91,12 +59,7 @@
 * 네이버 ETF 정보: [[https://finance.naver.com/sise/etf.nhn]]
 
 == Sectors ==
-* 섹터: 
-* [[Top Sector ETFs|https://money.usnews.com/funds/etfs/sector]]
-
-* Technology:
-** 
-*** [[IT 관련주와 상관관계가 있음|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]]
+* [[IT 관련주와 상관관계가 있음|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]]
 
 
 = Risk Management =
@@ -129,11 +92,6 @@
 * RandomWalk book 참고
 * [[뱅가드 포트폴리오 모형 통계|https://personal.vanguard.com/us/insights/saving-investing/model-portfolio-allocations]]
 
-= 투자 종류 =
-== Bonds ==
-* 
-* [[Bond's price vs interest rates|https://www.accountingcoach.com/blog/bonds-price-interest-rates]]
-
 == ETF ==
 * [[Tax in ETFs|https://www.schwab.com/active-trader/insights/content/etfs-and-taxes-what-you-need-to-know]]
 * [[Vanguard ETF/MutualFund LIST|https://investor.vanguard.com/mutual-funds/list#/mutual-funds/asset-class/month-end-returns]]
@@ -153,18 +111,4 @@
 
 
 = 투자 기법 =
-* [[Best ETF trading strategies|https://www.investopedia.com/articles/investing/090115/7-best-etf-trading-strategies-beginners.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=17917809&utm_medium=email]]
-== Dollar-Cost Averaging ==
-== Tax Loss Harvesting == 
-* [[Tax loss harvesting|https://www.thebalance.com/tax-loss-harvesting-2466541]]
-== Rebalancing ==
-* Tax saving을 위해서는 파는 것보다, 새로운 cash를 투입해서 부족분을 새로 구입해서 비율을 맞추는 것이 더 낫다.
-== Smart Beta ==
-== Contrarian Investing ==
-== Asset Allocation ==
-== Swing Trading ==
-== Sector Rotation ==
-== Betting on Seasonal Trends ==
-== Hedging ==
-== VIX Trading ==
-* [[VIX Trading Tools|https://www.nasdaq.com/article/vix-trading-tools-cm666772]]
+* 
