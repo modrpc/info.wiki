@@ -54,8 +54,9 @@
 |-
 | portfolios
 | '''[[번스타인-스웬슨-브라운-스웨드로 비교|https://www.wealthmanagement.com/equities/bernstein-swensen-browne-or-swedroe]]''', [[뱅가드-포트폴리오-모형|https://personal.vanguard.com/us/insights/saving-investing/model-portfolio-allocations]]
-|- etfs
-|
+|- 
+etf
+| 
 * [[Tax in ETFs|https://www.schwab.com/active-trader/insights/content/etfs-and-taxes-what-you-need-to-know]]
 * [[Vanguard ETF/MutualFund LIST|https://investor.vanguard.com/mutual-funds/list#/mutual-funds/asset-class/month-end-returns]]
 * [[World’s Biggest Pension Fund Wants to Stop Index Trackers Eating the Economy|https://www.wsj.com/articles/worlds-biggest-pension-fund-wants-to-stop-index-trackers-eating-the-economy-1502974668?mod=article_inline]]
