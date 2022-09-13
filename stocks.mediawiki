@@ -14,7 +14,7 @@
 [[spdr-sector-etfs|http://www.sectorspdr.com/sectorspdr/?utm_source=investors&utm_medium=dailysectorupdate&utm_campaign=maincampaign]], [[top -sector-etfs|https://money.usnews.com/funds/etfs/sector]]
 |-
 | sectors
-| technology (<u>[[dxi-index|https://www.dramexchange.com/Market/market_activity]]</u> (DRAM 가격 지표)), healthcare, financials, materials, consumer-discretionary, consumer-staples, industrials, telecom, real-estate, energy, utilities
+| technology (<u>[[dxi-index|https://www.dramexchange.com/Market/market_activity]]</u> ([[DRAM가격지표|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html])), healthcare, financials, materials, consumer-discretionary, consumer-staples, industrials, telecom, real-estate, energy, utilities
 |-
 !colspan="2" | strategies
 |-
@@ -24,8 +24,9 @@
 | strategies
 | dollar-cost-averaging, [[tax-loss-harvesting|https://www.thebalance.com/tax-loss-harvesting-2466541]], rebalancing (tax saving을 위해서는 파는 것보다, 새로운 cash를 투입해서 부족분을 새로 구입해서 비율을 맞추는 것이 더 나음), smart-beta, contrarian-investing, asset-allocation, swing-trading, sector-rotation, betting-on-seasonal-trends, hedging, [[vix-trading|https://www.nasdaq.com/article/vix-trading-tools-cm666772]]
 |- 
+!colspan="2" | risk-management
+recssion-detection| ny-frb-RPM (Recession Probabailty Model): (see [[]Liz Sonders' Recession Watch|https://www.schwab.com/resource-center/insights/content/recession-watch-or-distant-early-warning]])
 |}
-
 
 
 = basics =
@@ -58,18 +59,13 @@
 * 나이스 평가정보: [[http://niceinfo.co.kr]]
 * 네이버 ETF 정보: [[https://finance.naver.com/sise/etf.nhn]]
 
-== Sectors ==
-* [[IT 관련주와 상관관계가 있음|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]]
 
 
-= Risk Management =
-== Recession Detection ==
-* FRB New York의 RPM (Recession Probabailty Model): (see [[]Liz Sonders' Recession Watch|https://www.schwab.com/resource-center/insights/content/recession-watch-or-distant-early-warning]])
 
 == Market Volatility ==
 * [[Vanguard on Market Volatility|https://investor.vanguard.com/investing/market-volatility]]: Oct 2019
 * [[Schwab on Market Volatility|https://www.schwab.com/resource-center/insights/content/volatile-markets-heres-what-you-should-know]]: Oct 2019
-** [[7 Trading Strategies for Volatile Markets|https://www.schwab.com/resource-center/insights/content/7-trading-strategies-volatile-markets]]
+** [[7 Trading Strategies for Volatile Markets|https://www.schwab.com/resource-centㄹer/insights/content/7-trading-strategies-volatile-markets]]
 
 
 = 투자 =
@@ -108,7 +104,3 @@
 == Real Estate ==
 * [[내 돈 충분한데…왜 대출받아 투자하죠?|http://realty.chosun.com/site/data/html_dir/2018/11/28/2018112801140.html]]
 ** '''투자 이익이 6.3%이 보장되는데 반해서 대출 금리가 3%라 하자.''' 그렇다면 적당한 돈을 대출받으면 그 받은 돈으로 6.3%만큼의 이득을 내도록 할수 있다. 따라서 대출은 이익이 된다. 어느정도 대출을 받아야 하는지는 계산해볼것
-
-
-= 투자 기법 =
-* 
