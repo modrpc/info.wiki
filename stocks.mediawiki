@@ -7,6 +7,10 @@
 | etf/mutf
 | [[us-news-rankg|https://money.usnews.com/funds/search?category=long-term-bond&etfs=true]]
 |-
+!colspan="2"| 한국시장
+| [[dart|http://dart.fss.or.kr]], [[kind|http://kind.krx.co.kr]], [[krx|http://krx.co.kr]], [[금융포털 파인|http://fine.fss.or.kr/main/index.jsp]] (금융사기 판별시 사용), [[나이스평가정보|http://niceinfo.co.kr]], 
+[[네이버-etfinfo|https://finance.naver.com/sise/etf.nhn]]
+|-
 !colspan="2"| sectors
 |- 
 | general 
@@ -27,7 +31,7 @@
 !colspan="2" | risk-management
 |-
 | recession-detection
-| ny-frb-RPM (Recession Probabailty Model): (see [[]Liz Sonders' Recession Watch|https://www.schwab.com/resource-center/insights/content/recession-watch-or-distant-early-warning]])
+| ny-frb-RPM (Recession Probabailty Model): (see [[Liz Sonders' Recession Watch|https://www.schwab.com/resource-center/insights/content/recession-watch-or-distant-early-warning]])
 |}
 
 
@@ -52,14 +56,6 @@
 * '''Schwab''':
 ** <u>[[Compare ETFs|https://www.schwab.com/public/schwab/investing/investment_help/investment_research/etf_research/etfs.html?&&path=%2FProspect%2FResearch%2Fetfs%2Foverview%2Fcompare.asp%3Fsymbol%3DQQQ]]</u>
 
-== 한국 시장 ==
-* '''금감원 DART 전자공시 시스템''': [[http://dart.fss.or.kr]]: 기업들이 공시하는 공식 정보 제공; 비상장된 기업정보까지 올라옴; 각 회사별 실적보고서, 주요 주주 주식현황, etc.
-* 한국거래소: KIND 전자공시 시스템: [[http://kind.krx.co.kr]]; [[KRX|http://krx.co.kr]]
-* 주식 세금: [[http://biz.chosun.com/site/data/html_dir/2018/02/11/2018021101792.html]]
-* 금융포털 파인: [[http://fine.fss.or.kr/main/index.jsp]]
-** 모든 공인금융회사는 파인에 등록되어 있음; 금융사기 판별시 사용
-* 나이스 평가정보: [[http://niceinfo.co.kr]]
-* 네이버 ETF 정보: [[https://finance.naver.com/sise/etf.nhn]]
 
 
 
