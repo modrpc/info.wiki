@@ -47,7 +47,7 @@
 !colspan="2" | investing
 |-
 | US
-| [[ray-dalio-paradigm-shifts|https://economicprinciples.org/downloads/Paradigm-Shifts.pdf]], <u>[[howard-marks-memo||https://www.oaktreecapital.com/insights/howard-marks-memos]]</u>, [[liz-sonders |https://www.schwab.com/resource-center/insights/author/liz-ann-sonders]], [[optimal-momentum| http://www.optimalmomentum.com/]], [[ESI-Money|https://esimoney.com/millionaire-interview-140/]]</u> 
+| [[ray-dalio-paradigm-shifts|https://economicprinciples.org/downloads/Paradigm-Shifts.pdf]], <u>[[howard-marks-memo|https://www.oaktreecapital.com/insights/howard-marks-memos]]</u>, [[liz-sonders|https://www.schwab.com/resource-center/insights/author/liz-ann-sonders]], [[optimal-momentum| http://www.optimalmomentum.com/]], [[ESI-Money|https://esimoney.com/millionaire-interview-140/]]</u> 
 |-
 | KR
 |  [[이성수| http://cafe.daum.net/wealthM]], [[퀀트킹|http://cafe.naver.com/quantking]], [[systrader79의 주식투자|https://stock79.tistory.com/]] ([[cafe|https://cafe.naver.com/invest79]])
