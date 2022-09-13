@@ -7,7 +7,21 @@
 | etf/mutf
 | [[us-news-rankg|https://money.usnews.com/funds/search?category=long-term-bond&etfs=true]]
 |-
-!colspan="2"| 한국시장
+!colspan="2"| US-market
+|-
+| general
+| 
+* [[S&P 500 Return Calculator|https://dqydj.com/sp-500-return-calculator/]]
+* [[S&P 500 Periodic Reinvestment Calculator|https://dqydj.com/sp-500-periodic-reinvestment-calculator-dividends/]]
+* <u>[[10yr treasury return calculator|https://dqydj.com/treasury-return-calculator/]]</u>
+* <u>[[US inflation rate|http://www.in2013dollars.com/inflation-rate-in-2018]]</u>
+* [[Investment calculator|https://www.calculator.net/investment-calculator.html]]
+* Historical 주식/채권/금리 자료: [[https://www.multpl.com/s-p-500-historical-prices]]
+* <u>'''[[Portfolio Visualizer|https://www.portfoliovisualizer.com]]'''</u>
+* [[TED Spread|https://fred.stlouisfed.org/series/TEDRATE]]: LIBOR rate 와 T-bill rate 금리차; common measure of credit risk in bank sector
+
+|-
+!colspan="2"| KR-market
 |-
 | general
 | [[dart|http://dart.fss.or.kr]], [[kind|http://kind.krx.co.kr]], [[krx|http://krx.co.kr]], [[금융포털 파인|http://fine.fss.or.kr/main/index.jsp]] (금융사기 판별시 사용), [[나이스평가정보|http://niceinfo.co.kr]], 
@@ -40,15 +54,7 @@
 = basics =
 == us markets ==
 * '''DQYDJ'''
-** [[S&P 500 Return Calculator|https://dqydj.com/sp-500-return-calculator/]]
-** [[S&P 500 Periodic Reinvestment Calculator|https://dqydj.com/sp-500-periodic-reinvestment-calculator-dividends/]]
-** <u>[[10yr treasury return calculator|https://dqydj.com/treasury-return-calculator/]]</u>
-* <u>[[US inflation rate|http://www.in2013dollars.com/inflation-rate-in-2018]]</u>
-* [[Investment calculator|https://www.calculator.net/investment-calculator.html]]
-* Historical 주식/채권/금리 자료: [[https://www.multpl.com/s-p-500-historical-prices]]
-* <u>'''[[Portfolio Visualizer|https://www.portfoliovisualizer.com]]'''</u>
-* [[TED Spread|https://fred.stlouisfed.org/series/TEDRATE]]: LIBOR rate 와 T-bill rate 금리차; common measure of credit risk in bank sector
-
+** 
 * '''Fidelity''':
 ** [[Stock Market|https://eresearch.fidelity.com/eresearch/landing.jhtml]]
 ** 섹터: [[Stock Market Sector Performance|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]]
