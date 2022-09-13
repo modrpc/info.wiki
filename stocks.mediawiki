@@ -46,22 +46,11 @@
 | utilities 
 |
 |-
-| etc
-| [[real-estate]], [[tax]], [[life]]
-|-
-!colspan="2" | bond investing
-|-
-|- 
-| etc
-| [[real-estate]], [[tax]], [[life]]
-|-
 |}
 
 
-= notes =
 
 = basics =
-
 == us markets ==
 * '''DQYDJ'''
 ** [[S&P 500 Return Calculator|https://dqydj.com/sp-500-return-calculator/]]
