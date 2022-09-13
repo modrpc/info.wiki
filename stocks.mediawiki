@@ -5,9 +5,9 @@
 | [[us-inflation|https://ko.tradingeconomics.com/united-states/inflation-cpi]] [[msci|https://www.msci.com]], [[sp500|https://us.spindices.com/]], [[pmi|https://www.investopedia.com/terms/p/pmi.asp]], [[상하이운임지수|https://www.kcla.kr/web/inc/html/4-1_3.asp]]
 |- 
 | etf/mutf
-|  [[us-news-rankg|https://money.usnews.com/funds/search?category=long-term-bond&etfs=true]]
+| [[us-news-rankg|https://money.usnews.com/funds/search?category=long-term-bond&etfs=true]]
 |-
-!colspan="2" | sectors
+!colspan="2"| sectors
 |- 
 | general 
 | [[fidelity-sector-perf|https://eresearch.fidelity.com/eresearch/goto/markets_sectors/landing.jhtml]], 
