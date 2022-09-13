@@ -14,7 +14,7 @@
 [[spdr-sector-etfs|http://www.sectorspdr.com/sectorspdr/?utm_source=investors&utm_medium=dailysectorupdate&utm_campaign=maincampaign]], [[top -sector-etfs|https://money.usnews.com/funds/etfs/sector]]
 |-
 | sectors
-| technology (<u>[[dxi-index|https://www.dramexchange.com/Market/market_activity]]</u> ([[DRAM가격지표|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html])), healthcare, financials, materials, consumer-discretionary, consumer-staples, industrials, telecom, real-estate, energy, utilities
+| technology (<u>[[dxi-index|https://www.dramexchange.com/Market/market_activity]]</u> ([[DRAM가격지표|http://biz.chosun.com/site/data/html_dir/2010/07/29/2010072900239.html]])), healthcare, financials, materials, consumer-discretionary, consumer-staples, industrials, telecom, real-estate, energy, utilities
 |-
 !colspan="2" | strategies
 |-
