@@ -37,7 +37,7 @@
 | [[best-etf-trading-strategies|https://www.investopedia.com/articles/investing/090115/7-best-etf-trading-strategies-beginners.asp?utm_source=personalized&utm_campaign=bouncex&utm_term=17917809&utm_medium=email]]
 |-
 | strategies
-| dollar-cost-averaging, [[tax-loss-harvesting|https://www.thebalance.com/tax-loss-harvesting-2466541]], [[rebalancing]], smart-beta, contrarian-investing, asset-allocation, swing-trading, sector-rotation, betting-on-seasonal-trends, hedging, [[vix-trading|https://www.nasdaq.com/article/vix-trading-tools-cm666772]], '''[[strategies-for-volatile-markets|https://www.schwab.com/resource-centㄹer/insights/content/7-trading-strategies-volatile-markets]]'''
+| dollar-cost-averaging, [[tax-loss-harvesting|https://www.thebalance.com/tax-loss-harvesting-2466541]], [[rebalancing]], smart-beta, contrarian-investing, asset-allocation, swing-trading, sector-rotation, betting-on-seasonal-trends, hedging, [[vix-trading|https://www.nasdaq.com/article/vix-trading-tools-cm666772]], '''[[strategies-for-volatile-markets|https://www.schwab.com/resource-center/insights/content/7-trading-strategies-volatile-markets]]'''
 |- 
 !colspan="2" | risk-management
 |-
@@ -51,22 +51,11 @@
 |-
 | KR
 |  [[이성수| http://cafe.daum.net/wealthM]], [[퀀트킹|http://cafe.naver.com/quantking]], [[systrader79의 주식투자|https://stock79.tistory.com/]] ([[cafe|https://cafe.naver.com/invest79]])
-|}
-
-
-= basics =
-** 
-
-= 투자 =
-== 투자 가이드 ==
-
-
-== 포트폴리오 구성 ==
-* '''[[번스타인, 스웬슨, 브라운, 스웨드로 비교|https://www.wealthmanagement.com/equities/bernstein-swensen-browne-or-swedroe]]'''
-* RandomWalk book 참고
-* [[뱅가드 포트폴리오 모형 통계|https://personal.vanguard.com/us/insights/saving-investing/model-portfolio-allocations]]
-
-== ETF ==
+|-
+| portfolios
+| '''[[번스타인-스웬슨-브라운-스웨드로 비교|https://www.wealthmanagement.com/equities/bernstein-swensen-browne-or-swedroe]]''', [[뱅가드-포트폴리오-모형|https://personal.vanguard.com/us/insights/saving-investing/model-portfolio-allocations]]
+|- etfs
+|
 * [[Tax in ETFs|https://www.schwab.com/active-trader/insights/content/etfs-and-taxes-what-you-need-to-know]]
 * [[Vanguard ETF/MutualFund LIST|https://investor.vanguard.com/mutual-funds/list#/mutual-funds/asset-class/month-end-returns]]
 * [[World’s Biggest Pension Fund Wants to Stop Index Trackers Eating the Economy|https://www.wsj.com/articles/worlds-biggest-pension-fund-wants-to-stop-index-trackers-eating-the-economy-1502974668?mod=article_inline]]
@@ -78,7 +67,4 @@
 * [[Burton Malkiel (WSJ): Is Indexing Worse than Marxism?|https://www.wsj.com/articles/is-indexing-worse-than-marxism-1479857852]]
 * Search "ETF Meltdown" regarding 20% drop in late 2018 (during 3mos)
 * [[Another Burry article|https://www.npr.org/sections/money/2019/10/08/767884839/is-your-retirement-fund-ruining-our-economy]]
-
-== Real Estate ==
-* [[내 돈 충분한데…왜 대출받아 투자하죠?|http://realty.chosun.com/site/data/html_dir/2018/11/28/2018112801140.html]]
-** '''투자 이익이 6.3%이 보장되는데 반해서 대출 금리가 3%라 하자.''' 그렇다면 적당한 돈을 대출받으면 그 받은 돈으로 6.3%만큼의 이득을 내도록 할수 있다. 따라서 대출은 이익이 된다. 어느정도 대출을 받아야 하는지는 계산해볼것
+|}
