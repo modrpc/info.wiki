@@ -1,0 +1,2 @@
+= general =
+* [[TED-spread|https://fred.stlouisfed.org/series/TEDRATE]]: LIBOR rate 와 T-bill rate 금리차; common measure of credit risk in bank sector
