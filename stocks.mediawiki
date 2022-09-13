@@ -46,14 +46,6 @@
 | utilities 
 |
 |-
-| [[commodities]]
-| [[reuters|https://www.reuters.com/markets/commodities]], [[rici|http://www.rogersrawmaterials.com/home.asp]],, [[krgold|http://www.goldgold.co.kr/]]
-|-
-!colspan="2" | stock investing
-|-
-| [[econ]]
-| [[terms]]
-|- 
 | etc
 | [[real-estate]], [[tax]], [[life]]
 |-
