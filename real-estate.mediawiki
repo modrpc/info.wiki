@@ -3,7 +3,7 @@
 !colspan="2" | general
 |-
 | 국토교통부
-| [[국토교통부|[http://www.molit.go.kr]], [[토지이용규제정보서비스|http://luris.molit.go.kr]], [[공공주택|http://www.myhome.go.kr]], [[대법원법원경매정보|http://www.courtauction.go.kr]]
+| [[국토교통부|http://www.molit.go.kr]], [[토지이용규제정보서비스|http://luris.molit.go.kr]], [[공공주택|http://www.myhome.go.kr]], [[대법원법원경매정보|http://www.courtauction.go.kr]]
 |-
 | 관련법
 | '''[[생활법령: 부동산/임대차|http://easylaw.go.kr/CSP/CsmSortRetrieveLst.laf?sortType=cate&csmAstSeq=3]]''', [[인허가진단|http://www.gmap.go.kr/tcportal/lds/ldsMainPage.do]]
