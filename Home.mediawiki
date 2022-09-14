@@ -3,7 +3,7 @@
 !colspan="2" | finance
 |-
 | [[econ]], [[terms]]
-| [[nyfed|https://www.newyorkfed.org/research]] ([[us-econ|https://www.newyorkfed.org/research/snapshot]]), '''[[fred|https://fred.stlouisfed.org/categories]]''' ([[m2sl|https://fred.stlouisfed.org/series/M2SL]], [[t10y2y|https://fred.stlouisfed.org/series/T10Y2Y]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]), [[bok|http://ecos.bok.or.kr/]] ([[kr-econ|http://ecos.bok.or.kr/jsp/vis/keystat/#/key]]), [[kosis|https://kosis.kr/index/index.do]], <u>[[fed-funds-rate|https://tradingeconomics.com/united-states/interest-rate]]</u> ([[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]])
+| [[nyfed|https://www.newyorkfed.org/research]] ([[us-econ|https://www.newyorkfed.org/research/snapshot]]), '''[[fred|https://fred.stlouisfed.org/categories]]''' ([[m2sl|https://fred.stlouisfed.org/series/M2SL]], [[t10y2y|https://fred.stlouisfed.org/series/T10Y2Y]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]), [[bok|http://ecos.bok.or.kr/]], [[kosis|https://kosis.kr/index/index.do]], <u>[[fed-funds-rate|https://tradingeconomics.com/united-states/interest-rate]]</u> ([[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]])
 |-
 | '''[[investing]]''', '''<u>[[taxes]]</u>'''
 | <u>[[stocks]]</u> ([[dart|http://dart.fss.or.kr/]], [[krx|http://data.krx.co.kr/contents/MDC/MAIN/main/index.cmd]], [[options]]), <u>[[bonds]]</u> ([[kofia|https://www.kofiabond.or.kr]], [[fss-compare|https://finlife.fss.or.kr/main/main.do]]), [[commodities]], <u>[[real-estate]]</u>, [[quant]]  
