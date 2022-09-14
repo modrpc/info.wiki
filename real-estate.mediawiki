@@ -10,15 +10,17 @@
 |-
 | 부동산시세
 | <u>[[땅야|http://www.ddangya.com/home/map]]</u>, [[호갱노노|https://hogangnono.com]], [[네이버 부동산|http://land.naver.com]], [[온나라 부동산정보 통합포털|http://www.onnara.go.kr]]
+|-
+| 금융/세금
+| [[대출]], [[부동산 세금 완전정복|http://news.bizwatch.co.kr/issuewatch/more/516]]
+|-
+| 사이트
+| [[오마이뉴스: 부동산 이야기 | http://www.ohmynews.com/NWS_Web/Issue/series_pg.aspx?srscd=0000010499]], '''[[땅집고|http://realty.chosun.com/]]''',
+<u>[[원포인트레슨|http://realty.chosun.com/svc/list_in/list.html?catid=12]]</u>, [[한경 부동산|http://land.hankyung.com/]] 
 |}
 
 = 부동산 투자 기초 =
 == 기타 ==
-* [[오마이뉴스: 부동산 이야기 | http://www.ohmynews.com/NWS_Web/Issue/series_pg.aspx?srscd=0000010499]]
-* '''[[땅집고 | http://realty.chosun.com/]]'''
-** <u>[[원포인트레슨|http://realty.chosun.com/svc/list_in/list.html?catid=12]]</u>
-* [[한경 부동산|http://land.hankyung.com/]]
-* [[부동산 세금 완전정복|http://news.bizwatch.co.kr/issuewatch/more/516]]
 
 == 도서: 부자들만 아는 부동산 시장의 법칙 ==
 * "경제력이 있는 통근 사람들이 선호하는 지역의 집"을 사라
@@ -62,7 +64,6 @@
 * '''빈지''': 법지와 반대개념 (ex.바닷가)
 * '''유휴지와 휴한지''': 쉬고있는 토지
 * '''공한지''': 도시 토지로서 지가상승만을 기대하고 장기간 방치하는 토지
-
 
 == 저당권, 근저당권 ==
 * [[생활법령정보: 근저당권과 저당권의 구분|http://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=566&ccfNo=4&cciNo=1&cnpClsNo=1]]
