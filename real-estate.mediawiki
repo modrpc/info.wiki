@@ -12,7 +12,7 @@
 | <u>[[땅야|http://www.ddangya.com/home/map]]</u>, [[호갱노노|https://hogangnono.com]], [[네이버 부동산|http://land.naver.com]], [[온나라 부동산정보 통합포털|http://www.onnara.go.kr]]
 |-
 | 금융/세금
-| <u>[[대출]]</u>, [[부동산세금|http://news.bizwatch.co.kr/issuewatch/more/516]]
+| '''<u>[[대출]]</u>''', [[부동산세금|http://news.bizwatch.co.kr/issuewatch/more/516]]
 |-
 | 사이트
 | [[오마이뉴스: 부동산 이야기 | http://www.ohmynews.com/NWS_Web/Issue/series_pg.aspx?srscd=0000010499]], '''[[땅집고|http://realty.chosun.com/]]''',
