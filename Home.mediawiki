@@ -29,7 +29,7 @@
 |  '''[[digital systems]]''' , [[systemc]], [[tlm]], [[uvm]], [[systemverilog]]
 |-
 | languages
-| [[go]], '''[[python]]''', [[lua]], [[erlang/otp/elixir]], [[scala/akka]], [[javaScript/node.js]],  [[smlnj/cps]] 
+| [[go]], '''[[python]]''', [[lua]], [[erlang/otp/elixir]], [[scala/akka]], [[javascript/node.js]],  [[smlnj/cps]] 
 |-
 | etc
 | [[machine learning]], [[llvm]], '''[[cuda]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]], [[planter|https://github.com/modrpc/planter/wiki]], <u>[[statistics]]</u>
