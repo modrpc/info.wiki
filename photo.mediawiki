@@ -1,5 +1,5 @@
 = basics =
-* <u>후지필름 사진강좌</u>: [[1|https://www.youtube.com/watch?v=FQdWIgzkR7Y&t=539s]] [[2|https://www.youtube.com/watch?v=iZXcPcE_Vx4]][[3|https://www.youtube.com/watch?v=C6X33F_WZAw&t=136s]] [[4|https://www.youtube.com/watch?v=YFq9yjToHT0&t=222s] [[5|https://www.youtube.com/watch?v=Iog8oiMxx7k]] [[6|https://www.youtube.com/watch?v=20UIwz-rlLw]] [[7|https://www.youtube.com/watch?v=gxaImfC4jK4]] [[8|https://www.youtube.com/watch?v=FmC0afD3_GA]] [[9|https://www.youtube.com/watch?v=BpZrMwclPh0]] [[10|https://www.youtube.com/watch?v=v0D75yahbNw]]
+* <u>후지필름 사진강좌</u>: [[1|https://www.youtube.com/watch?v=FQdWIgzkR7Y&t=539s]] [[2|https://www.youtube.com/watch?v=iZXcPcE_Vx4]] [[3|https://www.youtube.com/watch?v=C6X33F_WZAw&t=136s]] [[4|https://www.youtube.com/watch?v=YFq9yjToHT0&t=222s] [[5|https://www.youtube.com/watch?v=Iog8oiMxx7k]] [[6|https://www.youtube.com/watch?v=20UIwz-rlLw]] [[7|https://www.youtube.com/watch?v=gxaImfC4jK4]] [[8|https://www.youtube.com/watch?v=FmC0afD3_GA]] [[9|https://www.youtube.com/watch?v=BpZrMwclPh0]] [[10|https://www.youtube.com/watch?v=v0D75yahbNw]]
 
 = more basics =
 [[https://github.com/modrpc/info/blob/master/pics/camera-exposure.jpg]]
