@@ -11,7 +11,7 @@
 !colspan="2" | us-statistics
 |-
 | [[한은경제통계|http://ecos.bok.or.kr/]]
-| [[cpi|https://tradingeconomics.com/united-states/inflation-cpi]] ([[core-cpi|https://tradingeconomics.com/united-states/core-consumer-prices]])
+| [[cpi|https://tradingeconomics.com/united-states/consumer-price-index-cpi]] ([[core-cpi|https://tradingeconomics.com/united-states/core-consumer-prices]])
 |- 
 | [[KOSIS국가통계포털|https://kosis.kr/index/index.do]]
 | [[주제별통계|https://kosis.kr/statisticsList/statisticsListIndex.do?vwcd=MT_ZTITLE&menuId=M_01_01]], [[기관별통계|https://kosis.kr/statisticsList/statisticsListIndex.do?vwcd=MT_ZTITLE&menuId=M_01_01]]
