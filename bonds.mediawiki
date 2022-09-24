@@ -3,8 +3,7 @@
 !colspan="2" | basics
 |-
 | yields
-| [[yield-curve|https://en.wikipedia.org/wiki/Yield_curve]], [[bond-prices-rates-yields|https://www.fidelity.com/learning-center/investment-products/fixed-income-bonds/bond-prices-rates-yields]], 
-* [[bond-yield|https://www.investopedia.com/terms/b/bond-yield.asp]]
+| [[yield-curve|https://en.wikipedia.org/wiki/Yield_curve]], [[bond-prices-rates-yields|https://www.fidelity.com/learning-center/investment-products/fixed-income-bonds/bond-prices-rates-yields]], [[bond-yield|https://www.investopedia.com/terms/b/bond-yield.asp]]
 |}
 
 
