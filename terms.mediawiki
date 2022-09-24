@@ -1,5 +1,0 @@
-== SLR (Supplementary Leverage Ratio) ==
-* [[fed news|https://www.federalreserve.gov/newsevents/pressreleases/bcreg20210319a.htm]]
-
-== IEOR (Interest Rate on Excess Reserves) ==
-* [[fred|https://fred.stlouisfed.org/series/IOER]]
