@@ -2,8 +2,8 @@
 |-
 !colspan="2" | numbers
 |-
-| kr
-| [[채권정보센터|https://www.kofiabond.or.kr/]], [[금감원-금융상품통합비교공시|https://finlife.fss.or.kr/main/main.do]]
+| kr-numbers
+| [[채권정보센터|https://www.kofiabond.or.kr/]], [[금융상품비교공시|https://finlife.fss.or.kr/main/main.do]]
 |-
 !colspan="2" | basics
 |-
