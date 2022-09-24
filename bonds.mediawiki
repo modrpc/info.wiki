@@ -115,24 +115,3 @@
 
 == Total Return의 계산 ==
 
-
-
-= 채권 종류 =
-
-== 미국 국채 (Treasury Bonds) ==
-* government goes to debt market to either raise funds for operations or refinance the outstanding debt
-** '''treasury bonds''': 10년 만기 (US10Y); 30년 만기 (US30Y) 도 2006년 다시 생김
-** '''treasury notes''': generally from two-to-ten years in duration
-** '''treasury bills (T-bills)''': much-shorter bonds, usually measured in weeks; 13주 또는 26주 
-* 미국국채는 다른 채권의 가격을 결정하는 "benchmark"로 사용됨
-* 만기가 되면, 원금 + fixed interest rate (aka '''coupon''') 을 돌려줌
-* 고정금리 (e.g. 4%), 만약 10년간 inflation보다 고정금리가 작으면 손해
-** 주식 투자는 profit이 중요하지만, 채권 투자는 inflation이 중요함
-* '''금리가 올라가면 채권 가격이 떨어지는 이유'''
-** 현재 zero-coupon의 bond가 $950에 팔리고, 1년후 maturity가 되면 $1000을 받는다고 하자.
-** 내가 지금 이 bond를 산다면 5.26% return ((1000-950)/950) 임
-** 하지만, 금리가 올라서 새로 issue되는 bond가 10% yield를 내준다고 하자. 그렇다면 기존 5.26% yield bond는 가치가 떨어진다 (다들 새로운 10% yield bond를 원함).  따라서, 기존 bond는  new bond에 맞추기 위해서 채권가격이 $909.09 (10% yield)로 떨어진다. 
-*** 기존 bond는 물론 더 빨리 만기가 된다는 잇점이 있다. 따라서 더 복잡한 계산이 필요할듯
-
-== 전환사채 (Convertible Bonds) ==
-* 전환사채(轉換社債, 영어: convertible bond, CB)는 ‘주식으로 전환할 수 있는 권리’, ‘주식으로의 전환권이 인정되는 사채’를 말한다
