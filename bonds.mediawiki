@@ -7,6 +7,10 @@
 |-
 | yields
 | [[yield-curve|https://en.wikipedia.org/wiki/Yield_curve]], [[bond-prices-rates-yields|https://www.fidelity.com/learning-center/investment-products/fixed-income-bonds/bond-prices-rates-yields]], [[bond-yield|https://www.investopedia.com/terms/b/bond-yield.asp]]
+|-
+| bond types
+| [[us-treasury-securities|https://www.finra.org/investors/learn-to-invest/types-investments/bonds/types-of-bonds/us-treasury-securities#:~:text=U.S.%20Treasury%20securities%20(%22Treasuries%22,credit%22%20of%20the%20U.S.%20government.]] (aka t-bills, t-notes, t-bonds), [[us-savings-bonds|https://www.finra.org/investors/learn-to-invest/types-investments/bonds/types-of-bonds/us-savings-bonds]], [[tips-strips|https://www.finra.org/investors/learn-to-invest/types-investments/bonds/types-of-bonds/tips-and-strips]], [[mortgage-backed-securites|https://www.finra.org/investors/learn-to-invest/types-investments/bonds/types-of-bonds/mortgage-backed-securities]], [[agency-securities|https://www.finra.org/investors/learn-to-invest/types-investments/bonds/types-of-bonds/agency-securities]], [[municipal-bonds|https://www.finra.org/investors/learn-to-invest/types-investments/bonds/types-of-bonds/municipal-bonds]], [[corporate-bonds|https://www.finra.org/investors/learn-to-invest/types-investments/bonds/types-of-bonds/corporate-bonds]],
+[[international-emerging-markets-bonds|https://www.finra.org/investors/learn-to-invest/types-investments/bonds/types-of-bonds/international-and-emerging-markets-bonds]]
 |}
 
 
