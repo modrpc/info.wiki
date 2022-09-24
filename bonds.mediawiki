@@ -1,5 +1,10 @@
 {| class="wikitable" style="text-align: right; color: green;"
 |-
+!colspan="2" | numbers
+|-
+| kr
+| [[채권정보센터|https://www.kofiabond.or.kr/]], [[금감원-금융상품통합비교공시|https://finlife.fss.or.kr/main/main.do]]
+|-
 !colspan="2" | basics
 |-
 | interest rates
