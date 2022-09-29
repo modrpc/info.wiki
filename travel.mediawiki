@@ -1,5 +1,10 @@
 {| class="wikitable" style="text-align: right; color: green;"
 |- 
+!colspan="2" | general
+|-
+| world
+| [[windows-spotlight|https://windows10spotlight.com/]]
+|- 
 !colspan="2" | japan
 |-
 | general
