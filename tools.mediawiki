@@ -201,6 +201,9 @@ WantedBy=multi-user.target
 ```
 
 = Ubuntu =
+== WSL (Windows) ==
+* [[vi/emacs에서 en locale 폰트 사용|https://myskan.tistory.com/95]]
+
 == Hangul ==
 ```
   $ sudo apt-get install language-pack-ko
