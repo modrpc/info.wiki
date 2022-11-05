@@ -204,6 +204,9 @@ WantedBy=multi-user.target
 == WSL (Windows) ==
 * [[vi/emacs에서 en locale 폰트 사용|https://myskan.tistory.com/95]]
 
+== GRUB bootloader troubleshooting ==
+* [[https://linuxconfig.org/ubuntu-22-04-not-booting-troubleshooting-guide]]
+
 == Hangul ==
 ```
   $ sudo apt-get install language-pack-ko
