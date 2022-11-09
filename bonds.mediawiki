@@ -8,7 +8,7 @@
 !colspan="2" | basics
 |-
 | interest rates
-|
+| [[예금상품금리비교|https://portal.kfb.or.kr/compare/receiving_deposit_3.php]]
 |-
 | yields
 | [[yield-curve|https://en.wikipedia.org/wiki/Yield_curve]], [[bond-prices-rates-yields|https://www.fidelity.com/learning-center/investment-products/fixed-income-bonds/bond-prices-rates-yields]], [[bond-yield|https://www.investopedia.com/terms/b/bond-yield.asp]]
