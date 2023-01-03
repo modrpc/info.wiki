@@ -13,7 +13,7 @@
 !colspan="2" | industries 
 |-
 | 운송
-| [[상하이컨테이너운임지수(SCFI)|https://www.kcla.kr/web/inc/html/4-1_3.asp#:~:text=%EC%83%81%ED%95%98%EC%9D%B4%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%20%EC%9A%B4%EC%9E%84%EC%A7%80%EC%88%98%EB%8A%94,%EC%9D%84%20%EB%B0%98%EC%98%81%ED%95%9C%20%EC%9A%B4%EC%9E%84%EC%A7%80%EC%88%98%EC%9D%B4%EB%8B%A4.] 
+| [[상하이컨테이너운임지수(SCFI)|https://www.kcla.kr/web/inc/html/4-1_3.asp#:~:text=%EC%83%81%ED%95%98%EC%9D%B4%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88%20%EC%9A%B4%EC%9E%84%EC%A7%80%EC%88%98%EB%8A%94,%EC%9D%84%20%EB%B0%98%EC%98%81%ED%95%9C%20%EC%9A%B4%EC%9E%84%EC%A7%80%EC%88%98%EC%9D%B4%EB%8B%A4.]]
 |-
 |}
 
