@@ -12,3 +12,4 @@
 == what ==
 
 == how ==
+* osaka-kyoto roundtrip
