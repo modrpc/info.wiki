@@ -3,3 +3,6 @@
 
 = TensorFlow =
 * [[TensorFlow|https://www.tensorflow.org/]]
+
+= ChatGPT =
+* [[ChatGPT|https://openai.com/blog/chatgpt/]]
