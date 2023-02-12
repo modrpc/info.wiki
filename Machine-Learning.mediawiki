@@ -6,3 +6,4 @@
 
 = ChatGPT =
 * [[ChatGPT|https://openai.com/blog/chatgpt/]]
+* [[openai-api-docs|https://platform.openai.com/docs/introduction]]
