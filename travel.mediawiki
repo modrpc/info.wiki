@@ -22,8 +22,8 @@
 | hokkaido/etc.
 | 도고온천 (센과 치히로의 모험)
 |-
-| plan
-| [[osaka-2023-02]]
+| '''plan'''
+| [[osaka-2023-03]]
 |-
 !colspan="2" | taiwan/china
 |-
