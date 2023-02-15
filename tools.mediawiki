@@ -191,6 +191,8 @@ WantedBy=multi-user.target
 
 = Media Servers =
 == Linux portable hard drive setup for Plex ==
+* [[official-guideline|https://support.plex.tv/articles/200288606-mounting-ntfs-drives-on-linux/]]
+
 ```bash
   sudo blkid
     #/dev/sda2: UUID="c0fba059-c2f3-43c4-9aca-cf1e03ec594d" TYPE="ext4"
