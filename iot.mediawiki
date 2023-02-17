@@ -1,5 +1,6 @@
 = websites =
-* '''<u>[[Instructables|http://www.instructables.com]]</u>''', '''<u>[[Makezine|https://makezine.com]]</u>''', '''<u>[[Kickstarter|http://www.kickstarter.com]]</u>''',  [[UCB Internet of Things|http://inst.eecs.berkeley.edu/~cs194-5/]]
+* <u>[[wiki|https://en.wikipedia.org/wiki/Internet_of_things]]</u>
+* [[Instructables|http://www.instructables.com]], [[Makezine|https://makezine.com]], [[Kickstarter|http://www.kickstarter.com]],  [[UCB Internet of Things|http://inst.eecs.berkeley.edu/~cs194-5/]]
 
 = platforms =
 {| class="wikitable"
