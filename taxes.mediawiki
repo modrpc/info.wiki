@@ -28,6 +28,7 @@
 |-
 |  general
 | <u>과세표준을 줄이거나 공제를 늘리는 것</u>
+| <u>소득으 ㅣ건강보험료 줄일것 (7.09%)</u>
 |-
 | 부동산 세금
 | [[2022 주택과 세금|https://www.nts.go.kr/upload/nts/ebook/2022041/2022041/index.html]] ([[요약표|https://github.com/modrpc/info/blob/master/docs/2022-house-tax-tables.pdf]])
