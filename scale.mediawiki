@@ -1,5 +1,6 @@
 = aircraft =
-== blogs ==
+== websites, blogs ==
+* [[hyperscale|https://www.hyperscale.com]]
 * [[louis-gardner|https://imodeler.com/members/lgardner/]]
 
 == us ww2 ==
