@@ -41,6 +41,9 @@
 == apps ==
 * mother-device, in most cases, are cellphones -- need apps to control beacons
 
+== light ==
+* should glow for indication purposes
+
 = related products =
 * [[feasycom-bluetooth-beacon|https://www.feasycom.com/bluetooth-beacon?gclid=Cj0KCQjwwtWgBhDhARIsAEMcxeBjf8pkU0Dy6jTI3rwh-p0pHx73tyEK8DyrvcM9l3npfr4JW1m0xpwaAlsdEALw_wcB]]
 * [[apple-tag|https://www.apple.com/kr/airtag/?afid=p238%7Cs0bXuEIki-dc_mtid_18707vxu38484_pcrid_639487763496_pgrid_122235805820_pntwk_g_pchan__pexid__&cid=aos-kr-kwgo-AirTag--slid---product-]]
