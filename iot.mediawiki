@@ -4,48 +4,48 @@
 
 = platforms =
 {| class="wikitable"
-!colspan="2"| software platforms
+!colspan="2"| software-platforms
 |-
 | <u>'''[[PLATFORM LIST| https://dzone.com/articles/iot-software-platform-comparison]]'''</u>
-|  [[Google Home | https://madeby.google.com/home/]], [[Apple HomeKit]], [[Amazon Echo]], [[Weave/Brillo]], '''[[Amazon GreenGrass|https://aws.amazon.com/greengrass]]''', [[Android Things | https://developer.android.com/things/index.html]], [[SAP Leonardo]], [[Home Assistant]],   [[Zetta]], [[SiteWhere]],  '''[[Polymer]]''', '''[[Mangos]]''', [[카카오i|https://docs.kakaoi.ai/]], [[누구SDK|https://developers.nugu.co.kr/#/]], [[네이버API|https://api-fin.ncloud-docs.com/docs]]
+|  [[google-home|https://madeby.google.com/home/]], [[apple-homekit]], [[amazon-echo]], [[weave/brillo]], '''[[amazon-greengrass|https://aws.amazon.com/greengrass]]''', [[android-things| https://developer.android.com/things/index.html]], [[sap-leonardo]], [[home-assistant]],   [[zetta]], [[sitewhere]],  '''[[polymer]]''', '''[[mangos]]''', [[카카오i|https://docs.kakaoi.ai/]], [[누구sdk|https://developers.nugu.co.kr/#/]], [[네이버api|https://api-fin.ncloud-docs.com/docs]]
 |-
 | '''standards consortium'''
-| [[AllJoyn]], [[IoTivity]], [[ThreadGroup|https://www.threadgroup.org]], [[GE Predix|https://www.ge.com/digital/iiot-platform]]
+| [[alljoyn]], [[iotivity]], [[threadgroup|https://www.threadgroup.org]], [[ge-predix|https://www.ge.com/digital/iiot-platform]]
 |-
 |  
-| '''[[Meadow]]''', [[Mongoose OS]], [[GoCircuit]],  '''[[Inferno]]''', [[OpenDOF]], [[IIC]], [[SmartThings]], [[Google Nest]], [[Zonoff]], [[Nogs | http://nogs.cc]], [[Blynk | http://www.blynk.cc]], [[TinyOS]], [[Contiki OS]], [[The Thread Group]], [[Ocean Mobius Platform]], '''[[D-Bus | https://dbus.freedesktop.org/doc/dbus-tutorial.html]]''', [[Alexa API | https://developer.amazon.com/public/solutions/alexa/alexa-voice-service/content/avs-api-overview]]
+| '''[[meadow]]''', [[mongoose-os]], [[gocircuit]],  '''[[inferno]]''', [[opendof]], [[iic]], [[smartthings]], [[google-nest]], [[zonoff]], [[nogs | http://nogs.cc]], [[blynk | http://www.blynk.cc]], [[tinyos]], [[contiki-os]], [[the-thread-group]], [[ocean-mobius-platform]], '''[[d-bus | https://dbus.freedesktop.org/doc/dbus-tutorial.html]]''', [[alexa-api| https://developer.amazon.com/public/solutions/alexa/alexa-voice-service/content/avs-api-overview]]
 |-
-| '''[[wireless/wired protocols]]'''
-| [[Bluetooth]], [[ZigBee]], [[Wi-Fi]], [[Zwave]], [[LoRa]], '''<u>[[NFC]]</u>''', <u>[[Auto-ID]]</u> ('''[[RFID]]''', [[Touch Memory]], [[Smart Card]]), [[Amazon Sidewalk]], [[Wireless Sensor Network]]
+| '''[[wireless/wired-protocols]]'''
+| [[bluetooth]], [[zigbee]], [[wi-fi]], [[zwave]], [[lora]], '''<u>[[nfc]]</u>''', <u>[[auto-id]]</u> ('''[[rfid]]''', [[touch-memory]], [[smart-card]]), [[amazon-sidewalk]], [[wireless-sensor-network]]
 |-
 |-
 | '''communication theory'''
-| [[Modulation|https://en.wikipedia.org/wiki/Modulation]]
+| [[modulation|https://en.wikipedia.org/wiki/Modulation]]
 |-
 !colspan="2"| device platforms
 |-
 | <u>'''[[BOARD LIST|https://www.postscapes.com/internet-of-things-hardware/]]'''</u>
-| '''[[Raspberry Pi]]''', [[Arduino]], [[ARTIK]], '''[[Esp8266 | Esp8266/Esp32]]''', [[Node9]], [[Intel Edison]], '''[[CHIP | http://docs.getchip.com/chip.html]]''', [[Particle | https://www.particle.io]], [[Chromecast]], '''[[Mojo]]'''
+| '''[[raspberry-pi]]''', [[arduino]], [[artik]], '''[[espressif|Esp32]]''', [[node9]], [[intel-edison]], '''[[chip | http://docs.getchip.com/chip.html]]''', [[particle | https://www.particle.io]], [[chromecast]], '''[[mojo]]'''
 |-
 !colspan="2"| cloud platforms
 |-
 | '''clouds'''
-| [[Amazon AWS]], [[Microsoft Azure]], '''[[Google App Engine]]''', [[Google Pub/Sub | https://cloud.google.com/pubsub]]
+| [[amazon-aws]], [[microsoft-azure]], '''[[google-app-engine]]''', [[google-pub/sub | https://cloud.google.com/pubsub]]
 |-
 | '''containers'''
-| [[Linux containers | Linux containers/Docker]], [[CoreOS | https://en.wikipedia.org/wiki/CoreOS]]
+| [[linux-containers | Linux containers/Docker]], [[coreos | https://en.wikipedia.org/wiki/CoreOS]]
 |-
-| [[Deployment and Orchestration | orchestration]]
-| '''[[Kubernetes]]''', [[Heat]], [[Fleet]], [[MaestroNG]], [[Tosca]]
+| [[deployment-and-orchestration | orchestration]]
+| '''[[kubernetes]]''', [[heat]], [[fleet]], [[maestrong]], [[tosca]]
 |-
 | '''[[microservices]]'''
-| [[Micro microservices framework]], [[Cloud Native Go]], [[Enterprise JavaBeans]], [[Spring Framework]], [[Hibernate]], [[Go Kit | http://gokit.io]], [[Parse.com]]  
+| [[micro-microservices-framework]], [[cloud-native-go]], [[enterprise-javabeans]], [[spring-framework]], [[hibernate]], [[go-kit | http://gokit.io]], [[parse.com]]  
 |-
 | '''[[robots]]''' 
-|'''[[ROS]]''', '''[[Gobot | https://gobot.io]]''', [[mainflux| https://github.com/mainflux]], '''[[NATS | https://github.com/nats-io/go-nats]]''', [[Drones]]
+|'''[[ros]]''', '''[[gobot | https://gobot.io]]''', [[mainflux| https://github.com/mainflux]], '''[[nats | https://github.com/nats-io/go-nats]]''', [[drones]]
 |-
 | '''etc'''
-| [[v2v wiki | https://en.wikipedia.org/wiki/Vehicle-to-vehicle]], [[connected car|https://en.wikipedia.org/wiki/Connected_car]], 
-[[LSF]] (Grid computing), [[Multi-Agent Systems]]  [[Alternative Internet | https://github.com/mvcode/alternative-internet]], '''[[MongoDB]]'''
+| [[v2v-wiki | https://en.wikipedia.org/wiki/Vehicle-to-vehicle]], [[connected-car|https://en.wikipedia.org/wiki/Connected_car]], 
+[[lsf]] (grid-computing), [[multi-agent-systems]]  [[alternative-internet | https://github.com/mvcode/alternative-internet]], '''[[mongodb]]'''
 |}
 
