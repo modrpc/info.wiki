@@ -32,9 +32,11 @@
 == sensors ==
 * it should contain multiple sensors, which users can use for many differet purposes
 
-
 == speakers ==
 * should at least beep
+
+== apps ==
+* mother-device, in most cases, are cellphones -- need apps to control beacons
 
 = related products =
 * [[feasycom-bluetooth-beacon|https://www.feasycom.com/bluetooth-beacon?gclid=Cj0KCQjwwtWgBhDhARIsAEMcxeBjf8pkU0Dy6jTI3rwh-p0pHx73tyEK8DyrvcM9l3npfr4JW1m0xpwaAlsdEALw_wcB]]
