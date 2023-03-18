@@ -1,0 +1,5 @@
+= beacon project =
+== overview ==
+* beacon is a small egg-shaped device which can be used for many purposes.
+** if anchor-device is nearby, it can trasmit pre-defined/programmed response
+** anchor-device can record the responses to compose a meaningful message to users 
