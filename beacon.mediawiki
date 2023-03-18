@@ -10,6 +10,7 @@
 ** kindergarden-field-trip, family-visits-park
 * becaon can emit timestamp to mother-devices, mother-device can save timestamp -- e.g. for employee time clock system
 * can be used for authentication purposes -- i.e. beacon is an id
+* if beacon is nearby mother-device, i.e. n beacons are "physically-tied" to n mother-devices (say, cellphones), each mother-device can trasmit more powerful data (e.g. location data using cellphone's gps capability) to grandmother-device
 
 
 = requirements =
