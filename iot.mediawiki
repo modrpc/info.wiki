@@ -6,7 +6,7 @@
 {| class="wikitable"
 !colspan="2"| software-platforms
 |-
-| <u>'''[[PLATFORM LIST| https://dzone.com/articles/iot-software-platform-comparison]]'''</u>
+| <u>'''[[PLATFORM-LIST| https://dzone.com/articles/iot-software-platform-comparison]]'''</u>
 |  [[google-home|https://madeby.google.com/home/]], [[apple-homekit]], [[amazon-echo]], [[weave/brillo]], '''[[amazon-greengrass|https://aws.amazon.com/greengrass]]''', [[android-things| https://developer.android.com/things/index.html]], [[sap-leonardo]], [[home-assistant]],   [[zetta]], [[sitewhere]],  '''[[polymer]]''', '''[[mangos]]''', [[카카오i|https://docs.kakaoi.ai/]], [[누구sdk|https://developers.nugu.co.kr/#/]], [[네이버api|https://api-fin.ncloud-docs.com/docs]]
 |-
 | '''standards/consortium'''
@@ -24,7 +24,7 @@
 |-
 !colspan="2"| device platforms
 |-
-| <u>'''[[BOARD LIST|https://www.postscapes.com/internet-of-things-hardware/]]'''</u>
+| <u>'''[[BOARD-LIST|https://www.postscapes.com/internet-of-things-hardware/]]'''</u>
 | '''[[raspberry-pi]]''', [[arduino]], [[artik]], '''[[espressif]]''', [[node9]], [[intel-edison]], '''[[chip | http://docs.getchip.com/chip.html]]''', [[particle | https://www.particle.io]], [[chromecast]], '''[[mojo]]'''
 |-
 !colspan="2"| cloud platforms
