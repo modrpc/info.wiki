@@ -1,4 +1,4 @@
-= beacon project =
+= the beacon device =
 == overview ==
 * beacon is a small egg-shaped device which can be used for many purposes.
 ** it can trasmit pre-defined/programmed response to mother-devices
