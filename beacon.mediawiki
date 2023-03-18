@@ -3,3 +3,6 @@
 * beacon is a small egg-shaped device which can be used for many purposes.
 ** if anchor-device is nearby, it can trasmit pre-defined/programmed response
 ** anchor-device can record the responses to compose a meaningful message to users 
+
+== benchmarking ==
+* [[feasycom-bluetooth-beacon|https://www.feasycom.com/bluetooth-beacon?gclid=Cj0KCQjwwtWgBhDhARIsAEMcxeBjf8pkU0Dy6jTI3rwh-p0pHx73tyEK8DyrvcM9l3npfr4JW1m0xpwaAlsdEALw_wcB]]
