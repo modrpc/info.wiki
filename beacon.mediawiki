@@ -54,6 +54,11 @@
 == technology ==
 * [[esp32-battery-life|https://thingpulse.com/esp32-ultra-long-battery-life-with-espnow/]]
 
-= implmentation =
+= details =
+== people ==
+* marketing: hugh-kim, youngsup
+* operations:
+
+== implmentation ==
 * each beacon contains an id
 * mother-device can register id-usage into "cloud"
