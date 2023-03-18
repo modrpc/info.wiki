@@ -44,11 +44,15 @@
 == light ==
 * should glow for indication purposes
 
-= related products =
+= research =
+== related products ==
 * [[feasycom-bluetooth-beacon|https://www.feasycom.com/bluetooth-beacon?gclid=Cj0KCQjwwtWgBhDhARIsAEMcxeBjf8pkU0Dy6jTI3rwh-p0pHx73tyEK8DyrvcM9l3npfr4JW1m0xpwaAlsdEALw_wcB]]
 * [[apple-tag|https://www.apple.com/kr/airtag/?afid=p238%7Cs0bXuEIki-dc_mtid_18707vxu38484_pcrid_639487763496_pgrid_122235805820_pntwk_g_pchan__pexid__&cid=aos-kr-kwgo-AirTag--slid---product-]]
 * [[pebble-device|https://gramersi.com/2021/04/05/grab-a-moment-of-calm-with-the-palm-sized-stone-device-the-moment-pebble/]]
 * [[pg-pebble|https://www.pickprotection.com/pg-pebble-device/]]
+
+== technology ==
+* [[esp32-battery-life|https://thingpulse.com/esp32-ultra-long-battery-life-with-espnow/]]
 
 = implmentation =
 * each beacon contains an id
