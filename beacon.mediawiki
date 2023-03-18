@@ -27,6 +27,9 @@
 ** if chargeable, should be wireless-chargeable and battery life should be at least 1 week
 * for heavy-power-usages, it should be able to add "magnetic battery" attached to the beacon 
 
+== storage ==
+* permanent storage (at least few MBs)
+
 == networking ==
 * bluetooth
 * wifi
