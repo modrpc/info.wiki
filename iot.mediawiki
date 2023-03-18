@@ -25,7 +25,11 @@
 !colspan="2"| device platforms
 |-
 | <u>'''[[BOARD LIST|https://www.postscapes.com/internet-of-things-hardware/]]'''</u>
+<<<<<<< HEAD
 | '''[[raspberry-pi]]''', [[arduino]], [[artik]], '''[[espressif|Esp32]]''', [[node9]], [[intel-edison]], '''[[chip | http://docs.getchip.com/chip.html]]''', [[particle | https://www.particle.io]], [[chromecast]], '''[[mojo]]'''
+=======
+| '''[[Raspberry Pi]]''', [[Arduino]], [[ARTIK]], '''[[espressif]]''', [[Node9]], [[Intel Edison]], '''[[CHIP | http://docs.getchip.com/chip.html]]''', [[Particle | https://www.particle.io]], [[Chromecast]], '''[[Mojo]]'''
+>>>>>>> a3955bbe8b2ffc8e976af401ca4d95b564661656
 |-
 !colspan="2"| cloud platforms
 |-
