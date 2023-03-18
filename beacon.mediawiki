@@ -1,11 +1,13 @@
 = beacon project =
 == overview ==
 * beacon is a small egg-shaped device which can be used for many purposes.
-** if anchor-device is nearby, it can trasmit pre-defined/programmed response
-** anchor-device can record the responses to compose a meaningful message to users 
+** it can trasmit pre-defined/programmed response to mother-devices
+** mother-device can record the responses to compose a meaningful message to users 
 
-== related products ==
-* [[feasycom-bluetooth-beacon|https://www.feasycom.com/bluetooth-beacon?gclid=Cj0KCQjwwtWgBhDhARIsAEMcxeBjf8pkU0Dy6jTI3rwh-p0pHx73tyEK8DyrvcM9l3npfr4JW1m0xpwaAlsdEALw_wcB]]
+== usages ==
+* becaon periodically emits signals to the mother-device so that mother-device can check its existence
+** if it gets far enough from the mother-device, it alarms the mother-device
+
 
 = requirements =
 == identification ==
@@ -20,3 +22,7 @@
 ** if not rechargeable, battery life should be at least 6 mos.
 ** if chargeable, should be wireless-chargeable and battery life should be at least 1 week
 * for heavy-power-usages, it should be able to add "magnetic battery" attached to the beacon 
+
+
+= related products =
+* [[feasycom-bluetooth-beacon|https://www.feasycom.com/bluetooth-beacon?gclid=Cj0KCQjwwtWgBhDhARIsAEMcxeBjf8pkU0Dy6jTI3rwh-p0pHx73tyEK8DyrvcM9l3npfr4JW1m0xpwaAlsdEALw_wcB]]
