@@ -6,3 +6,6 @@
 
 == benchmarking ==
 * [[feasycom-bluetooth-beacon|https://www.feasycom.com/bluetooth-beacon?gclid=Cj0KCQjwwtWgBhDhARIsAEMcxeBjf8pkU0Dy6jTI3rwh-p0pHx73tyEK8DyrvcM9l3npfr4JW1m0xpwaAlsdEALw_wcB]]
+
+= requirements =
+* even if the battery is dead, it still contains circuitry which draws power from the "reader" to send useful information
