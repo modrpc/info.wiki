@@ -33,7 +33,7 @@
 | [[amazon-aws]], [[microsoft-azure]], '''[[google-app-engine]]''', [[google-pub/sub | https://cloud.google.com/pubsub]]
 |-
 | '''containers'''
-| [[linux-containers | Linux containers/Docker]], [[coreos | https://en.wikipedia.org/wiki/CoreOS]]
+| [[linux-containers | linux-containers/docker]], [[coreos | https://en.wikipedia.org/wiki/CoreOS]]
 |-
 | [[deployment-and-orchestration | orchestration]]
 | '''[[kubernetes]]''', [[heat]], [[fleet]], [[maestrong]], [[tosca]]
