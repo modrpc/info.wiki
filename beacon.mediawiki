@@ -16,5 +16,5 @@
 * a beacon should be prorgammable -- i.e. user should be able to download a small piece of code (e.g. with functions with becaon library)
 
 == power ==
-* battery should be replaceable
-* battery life should be at least 6 mos.
+* battery should be either replaceable or rechargeable
+** if not rechargeable, battery life should be at least 6 mos.
