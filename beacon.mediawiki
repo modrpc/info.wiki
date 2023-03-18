@@ -7,6 +7,7 @@
 == usages ==
 * becaon periodically emits signals to the mother-device so that mother-device can check its existence
 ** if it gets far enough from the mother-device, it alarms the mother-device
+** kindergarden-field-trip, family-visits-park
 * becaon can emit timestamp to mother-devices, mother-device can save timestamp -- e.g. for employee time clock system
 * can be used for authentication purposes -- i.e. beacon is an id
 
