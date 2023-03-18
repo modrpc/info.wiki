@@ -19,3 +19,4 @@
 * battery should be either replaceable or rechargeable
 ** if not rechargeable, battery life should be at least 6 mos.
 ** if chargeable, should be wireless-chargeable and battery life should be at least 1 week
+* for heavy-power-usages, it should be able to add "magnetic battery" attached to the beacon 
