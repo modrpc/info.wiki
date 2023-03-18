@@ -65,3 +65,4 @@
 == implmentation ==
 * each beacon contains an id
 * mother-device can register id-usage into "cloud"
+* develope "meta-usage" map
