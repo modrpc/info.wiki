@@ -58,6 +58,9 @@
 * [[espressif]]
 ** [[esp32-battery-life|https://thingpulse.com/esp32-ultra-long-battery-life-with-espnow/]]
 
+== companies ==
+* [[tcplink|http://tcplink.com/]] (zigbee)
+
 = details =
 == people ==
 * marketing: hugh-kim, youngsup
