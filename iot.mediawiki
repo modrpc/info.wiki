@@ -26,12 +26,12 @@
 | '''communication theory'''
 | [[modulation|https://en.wikipedia.org/wiki/Modulation]]
 |-
-!colspan="2"| device platforms
+!colspan="2"| device-platforms
 |-
 | <u>'''[[BOARD-LIST|https://www.postscapes.com/internet-of-things-hardware/]]'''</u>
 | '''[[raspberry-pi]]''', [[arduino]], [[artik]], '''[[espressif]]''', [[node9]], [[intel-edison]], '''[[chip | http://docs.getchip.com/chip.html]]''', [[particle | https://www.particle.io]], [[chromecast]], '''[[mojo]]'''
 |-
-!colspan="2"| cloud platforms
+!colspan="2"| cloud-platforms
 |-
 | '''clouds'''
 | [[amazon-aws]], [[microsoft-azure]], '''[[google-app-engine]]''', [[google-pub/sub | https://cloud.google.com/pubsub]]
