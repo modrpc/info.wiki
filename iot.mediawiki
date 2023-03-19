@@ -1,6 +1,10 @@
 = websites =
-* <u>[[wiki|https://en.wikipedia.org/wiki/Internet_of_things]]</u>
-* [[Instructables|http://www.instructables.com]], [[Makezine|https://makezine.com]], [[Kickstarter|http://www.kickstarter.com]],  [[UCB Internet of Things|http://inst.eecs.berkeley.edu/~cs194-5/]]
+{| class="wikitable"
+!colspan="2"| websites
+|-
+|  <u>[[wiki|https://en.wikipedia.org/wiki/internet_of_things]]</u>
+| [[instructables|http://www.instructables.com]], [[makezine|https://makezine.com]], [[kickstarter|http://www.kickstarter.com]],  [[ucb-iot-course|http://inst.eecs.berkeley.edu/~cs194-5/]]
+|}
 
 = platforms =
 {| class="wikitable"
