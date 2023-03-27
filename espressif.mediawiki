@@ -4,6 +4,7 @@
 == Software ==
 * '''Mongoose OS''': [https://en.wikipedia.org/wiki/Mongoose_OS]
 ** Website: [https://mongoose-os.com]
+* risc-v-linux-on-esp32: [[https://blog.drorgluska.com/2022/07/risc-v-linux-on-esp32.html]]
 == ESP Hardware ==
 === ESP8266 ===
 * Key features
