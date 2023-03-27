@@ -3,6 +3,9 @@
 * Eric Raymond: [[The lost art of C structure packing|http://www.catb.org/esr/structure-packing]]
 
 = Development Tools =
+== QEMU ==
+* install qemu: [[https://www.tecmint.com/install-qemu-kvm-ubuntu-create-virtual-machines/]]
+
 == Autotools ==
 === Autoconf ===
 * Used to generate a configuration script for a project
