@@ -156,3 +156,6 @@ Detected flash size: 1MB
 === MicroPython ===
 * [[MicroPython | https://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/intro.html]]
 
+= Devkit =
+* lilygo-t-display-s3: [[https://www.lilygo.cc/products/t-display-s3]]
+
