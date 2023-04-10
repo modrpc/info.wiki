@@ -46,7 +46,7 @@ Unlike some distributed frameworks like GRPC, adding a resource does not require
 = Multiple event loops =
 Essentially, a ModPy process is an event loop.
 Think about creating 100 different asyncio event  loop which performs some independent work.
-Then, compare that with createingn 100 ModPy processes, which is much simpler.
+Then, compare that with createing 100 ModPy processes, which is much simpler since we only need to define 100 python functions with the @modpy.func decorator.
 
 Sometimes, rather than developing 5 different event loops which reacts to a single remote event, developing a single event loop which reacts to 5 remote events can be easier. This is because sometimes interaction between event loops can be different to implement.
 
