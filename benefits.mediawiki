@@ -2,7 +2,7 @@ ModPy has been inspired by many existing programming languages and software tool
 Originally, this private project was started as a simpler alternative to IoT frameworks such as AllJoyn and IoTivity.
 Also, I found that robot control software, ROS, have a lot of similarities to this.
 
-The reason I chose coroutines as the main vehicle is my experience with Verilog hardware description language. Hardware designers, say ARM chip developers, use Verilog to describe the chip, which is eventually synthesized to hundreds of millions of gates. A Verilog code for an ARM chip basically describes countless number of processes, which interact with each other.  For example, when a process assigns a value to a variable, another process which has been waiting for the value change wakes up and perform some computation. 
+The reason I chose coroutines as the main vehicle is my experience with Verilog hardware description language. Hardware designers, say ARM chip developers, use Verilog to describe the chip, which is eventually synthesized to hundreds of millions of gates. A Verilog code for an ARM chip basically describes countless number of processes, which interact with each other.  For example, when a process assigns a value to a variable, another process which has been waiting for the value change wakes up and perform some computation.  A chip is a truly-massive concurrent and parallel system of interdependnt processes.
 
 I had an impression that developing a distributed software is very similar to such hardware development. Basically, building a hardware system is about building a massive number of interacting finite state machines.  Think about programming the Raft distrubted consensus protocol. 
 
