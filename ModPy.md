@@ -25,7 +25,7 @@ ModPy depends on the [asyncio](https://docs.python.org/3/library/asyncio.html) l
 
 
 ## Installation Testing
-To test if the library is installed properly, create a node program which serves a ModPy function, sayhello.
+To test if the library is installed properly, create a node program which serves a ModPy function, add.
 ```python
   import modpy
   @modpy.func
@@ -44,7 +44,7 @@ Next, run the ModPy shell and call the <code>add</code> function.
 
 ```bash
   $ python3 -m modpy.shell.main
-  MODPY> call gauss/sayhello 3 4
+  MODPY> call gauss/add 3 4
   RESULT: 7
 ```
 
