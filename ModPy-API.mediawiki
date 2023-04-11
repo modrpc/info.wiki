@@ -47,7 +47,7 @@ When the target URL is not a function, a ModPy exception will be raised. For bro
 ```python
   call_nb(url, *args)
 ```
-<code>call_nb</code> makes a nonblocking call to the function at the given url but does not wait for results, even if the callee returns values. 
+<code>call_nb</code> makes a nonblocking call to the function at the given url, not waiting for the result. If the callee returns a value, it is ignored.
 
 == call_opt ==
 ```python
