@@ -74,7 +74,6 @@ def receiver():
 ** details: including scheduler: [http://www.cosc.canterbury.ac.nz/greg.ewing/python/yield-from/yield_from.html]
 ** [[python-yield-scheduler]]
 * '''A web crawler with asyncio coroutines''': [http://www.aosabook.org/en/500L/a-web-crawler-with-asyncio-coroutines.html]
-
 * David Beazley's key note PyCon'15: [https://www.youtube.com/watch?v=lYe8W04ERnY]
 * async-await in 3.5: [https://snarky.ca/how-the-heck-does-async-await-work-in-python-3-5]
 * asyncio from inside out: [http://www.buzzcapture.com/en/2014/05/python-asyncio-inside/]
@@ -83,9 +82,10 @@ def receiver():
 * [http://stackoverflow.com/questions/19130986/python-equivalent-of-golangs-select-on-channels  Python equvalient of goroutine]
 * '''Combining console input with event loop''': [http://stackoverflow.com/questions/29081929/prompt-for-user-input-using-python-asyncio-create-server-instance/]
 * '''goless: Go-Style Python''': [http://goless.readthedocs.io/en/latest/#]
+* <u>[[asyncio complete guide: https://superfastpython.com/python-asyncio/]]</u>
+
 
 === coroutines ===
-* <u>[[asyncio complete guide: https://superfastpython.com/python-asyncio/]]</u>
 * decorated with <code>@asyncio.coroutine</code>
 * two types of coroutines:
 ** callee: the function definition itself (<code>iscoroutinefunction()</code>)
