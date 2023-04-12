@@ -85,6 +85,7 @@ def receiver():
 * '''goless: Go-Style Python''': [http://goless.readthedocs.io/en/latest/#]
 
 === coroutines ===
+* <u>[[asyncio complete guide: https://superfastpython.com/python-asyncio/]]</u>
 * decorated with <code>@asyncio.coroutine</code>
 * two types of coroutines:
 ** callee: the function definition itself (<code>iscoroutinefunction()</code>)
