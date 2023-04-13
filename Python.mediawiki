@@ -14,6 +14,9 @@
 === scikit-learn ===
 === statsmodels ===
 
+== Python Development ==
+* [[code structuring|https://docs.python-guide.org/writing/structure/]]
+
 == Python Internals ==
 === Python Documentation ===
 * [http://docs.python.org/devguide/  Python Developer's Guide]
