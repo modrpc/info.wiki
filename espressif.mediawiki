@@ -46,7 +46,7 @@
 
 === Micropython ===
 * Micropython-based shell
-* [[micropython-in-esp32|https://docs.micropython.org/en/latest/esp32/tutorial/intro.html]] (micropython-in-esp8266|http://docs.micropython.org/en/v1.9.3/esp8266/esp8266/tutorial/intro.html]])
+* [[micropython-in-esp32|https://docs.micropython.org/en/latest/esp32/tutorial/intro.html]] ([[micropython-in-esp8266|http://docs.micropython.org/en/v1.9.3/esp8266/esp8266/tutorial/intro.html]])
 * '''WEBREPL''': [[http://micropython.org/webrepl/]]
 
 === ESP8266_NONOS_SDK ===
