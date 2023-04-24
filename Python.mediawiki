@@ -23,7 +23,7 @@
 ** [https://docs.python.org/devguide/compiler.html Design of CPython's Compiler]
 * [http://docs.python.org/2.7/extending/index.html Extending and Embedding the Python Interpreter ]
 * [http://docs.python.org/2.7/c-api/index.html Python/C API Reference Manual ]
-* [https://greentreesnakes.readthedocs.io/en/latest/ Green Tree Snakes - the missing Python AST docs]
+* <u>[https://greentreesnakes.readthedocs.io/en/latest/ Green Tree Snakes - the missing Python AST docs]</u>
 
 === Blog Post Series ===
 * [http://eli.thegreenplace.net/tag/python-internals Eli Bendersky's Python Internals series ]
