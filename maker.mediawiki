@@ -64,6 +64,8 @@
 * n개의 passive RFID tag
 * 하나의 considerable power를 가진 gateway
 
+=== Wearable Robots ===
+* 도쿄대 지자이 암스
 
 === Printable RFID Tags ===
 * There are already [[RFID printers|https://www.zebra.com/us/en/products/printers/rfid.html#mainpar-productseries_7d99]]
