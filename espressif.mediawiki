@@ -24,7 +24,7 @@
 ** IRAM: 16MB flash (memory-mapped to CPU code space)
 ** DRAM: 520KB SRAM
 * esp32.net: [http://esp32.net]
-* '''<u>[[technical reference|https://github.com/modrpc/info/blob/master/doc/esp32-s3-refman.pdf]]</u>'''
+* '''<u>[[technical reference|https://github.com/modrpc/info/blob/master/docs/esp32-s3-refman.pdf]]</u>'''
 
 
 = Using ESP =
