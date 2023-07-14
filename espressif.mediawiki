@@ -1,24 +1,24 @@
-= Overview =
-== Documentation ==
-* '''ESP Documentation''': [http://espressif.com/en/support/download/documents]
-== Software ==
-* '''Mongoose OS''': [https://en.wikipedia.org/wiki/Mongoose_OS]
-** Website: [https://mongoose-os.com]
+= overview =
+== documentation ==
+* '''esp-documentation''': [http://espressif.com/en/support/download/documents]
+== software ==
+* '''mongoose-os''': [https://en.wikipedia.org/wiki/Mongoose_OS]
+** website: [https://mongoose-os.com]
 * risc-v-linux-on-esp32: [[https://blog.drorgluska.com/2022/07/risc-v-linux-on-esp32.html]]
-== ESP Hardware ==
-=== ESP8266 ===
-* Key features
-** Tensilica Xtensa Diamond Standard 106 micro at 80Mhz (L106)
+== esp-hardware ==
+=== esp8266 ===
+* key-features
+** tensilica Xtensa Diamond Standard 106 micro at 80Mhz (L106)
 ** 64KB instruction RAM, 96KB data RAM
 ** 1MB built-in flash (some has 4MB)
-* Wiki: [https://en.wikipedia.org/wiki/ESP8266]
+* wiki: [https://en.wikipedia.org/wiki/ESP8266]
 * community: [http://www.esp8266.com]
 ** [[SDK reverse engineering wiki | http://esp8266-re.foogod.com/wiki/Main_Page]]
 
-=== ESP32 ===
-* Overview: [http://espressif.com/en/products/hardware/esp32/overview]
-* ESP32 Wiki: [https://en.wikipedia.org/wiki/ESP32]
-* Key features:
+=== esp32 ===
+* overview: [http://espressif.com/en/products/hardware/esp32/overview]
+* wiki: [https://en.wikipedia.org/wiki/ESP32]
+* key-features:
 ** 240Mhz dual-core LX6 microcontroller w/ 600 DMIPS
 ** Wi-Fi/Bluetooth (both classic and BLE)
 ** IRAM: 16MB flash (memory-mapped to CPU code space)
@@ -27,29 +27,32 @@
 * '''<u>[[technical reference|https://github.com/modrpc/info/blob/master/docs/esp32-s3-refman.pdf]]</u>'''
 
 
-= Using ESP =
+= using-esp  =
 * [[esp8266-on-linux|https://warmcat.com/2016/07/22/esp8266-wifi-module-on-linux.html]]
 * [[esp32-toolchain-setup-for-linux-macos|https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/linux-macos-setup.html]]
 
-== Terminal ==
-* Python terminal:
-** '''PYSERIAL''': [http://pyserial.readthedocs.io/en/latest/shortintro.html]
+== terminal ==
+* python-terminal:
+** '''pyserial''': [http://pyserial.readthedocs.io/en/latest/shortintro.html]
 ```bash
    $ pip install pyserial
    $ python -m serial.tools.list_ports -v
    $ python -m serial.tools.miniterm /dev/ttyUSB0  
 ```
 
-== Firmwares ==
+== firmwares ==
 === nodemcu ===
-* Lua-based shell
+* lua-based shell
 
-=== Micropython ===
-* Micropython-based shell
-* [[Getting started with MicroPython in ESP8266|http://docs.micropython.org/en/v1.9.3/esp8266/esp8266/tutorial/intro.html]]
+=== micropython ===
+* micropython-based shell
+* [[micropython-in-esp32|https://docs.micropython.org/en/latest/esp32/tutorial/intro.html]] ([[micropython-in-esp8266|http://docs.micropython.org/en/v1.9.3/esp8266/esp8266/tutorial/intro.html]])
+** [[working-with-file-systems|https://docs.micropython.org/en/latest/reference/filesystem.html#esp32]]
+** [[loading-code-from-filesystem|https://www.digikey.com/en/maker/projects/micropython-basics-load-files-run-code/fb1fcedaf11e4547943abfdd8ad825ce]]
 * '''WEBREPL''': [[http://micropython.org/webrepl/]]
 
-=== ESP8266_NONOS_SDK ===
+=== esp8266_nonos_sdk ===
+=== esp8266_rtos_sdk ===
 
 == esptool.py ==
 * '''elf2image''':
@@ -159,4 +162,4 @@ Detected flash size: 1MB
 
 = Devkit =
 * lilygo-t-display-s3: [[https://www.lilygo.cc/products/t-display-s3]]
-
+** setup: [[https://github.com/teastainGit/LilyGO-T-display-S3-setup-and-examples/blob/main/LilyGO%20T-Display-S3%20Setup.txt]]
