@@ -1,2 +1,5 @@
 = Favorites =
 * Bach: Passacaglia & Fugue in C minor, BWV 582
+
+= Opera =
+* 벨리니: [[노르마|https://namu.wiki/w/%EB%85%B8%EB%A5%B4%EB%A7%88(%EC%98%A4%ED%8E%98%EB%9D%BC)]]
