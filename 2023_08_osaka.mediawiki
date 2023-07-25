@@ -24,7 +24,7 @@
 | to-visit
 |
 |-
-| to-do
+| to-do/buy
 |
 |-
 | to-eat
