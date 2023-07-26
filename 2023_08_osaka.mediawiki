@@ -12,7 +12,9 @@
 |
 |-
 | 준비물
-| 여권, 배낭, 아이패드, 어댑터, 우산, 비옷, 슬리퍼
+| 
+* basics: 여권, backpack, toiletry bag, 우산, 비옷, 슬리퍼
+* gadgets: ipad-mini, adapter
 |-
 !colspan="2"| schedule
 |-
