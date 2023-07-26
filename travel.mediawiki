@@ -8,9 +8,9 @@
 !colspan="2" | japan
 |-
 | general
-| [[나무위키:일본관광|https://namu.wiki/w/%EC%9D%BC%EB%B3%B8/%EA%B4%80%EA%B4%91]],  [[일본 관광 배울점|https://jsksoft.tistory.com/13680]], [[japan-travel|https://www.japan.travel/ko/kr/]], [[호텔온센료칸 예약|https://hotelonsen.com/]],  <u>[[일본에서 한달 살기]]</u>
+| [[나무위키:일본관광|https://namu.wiki/w/%EC%9D%BC%EB%B3%B8/%EA%B4%80%EA%B4%91]],  [[일본 관광 배울점|https://jsksoft.tistory.com/13680]], [[japan-travel|https://www.japan.travel/ko/kr/]], [[호텔온센료칸 예약|https://hotelonsen.com/]],  <u>[[일본에서 한달 살기]]</u>, [[일본 소도시들|https://brunch.co.kr/@expediakr/237]]
 |-
-| plan
+| '''plan'''
 | [[2023_08_osaka|2023-08-osaka]]
 |-
 | tokyo
