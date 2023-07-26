@@ -16,7 +16,13 @@
 |-
 !colspan="2"| schedule
 |-
-| 8/25/2023(금)
+| Day#1
+|
+|-
+| Day#2
+|
+|-
+| Day#3
 |
 |-
 !colspan="2"| attractions
