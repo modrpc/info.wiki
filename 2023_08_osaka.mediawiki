@@ -18,13 +18,13 @@
 |-
 | Day#1
 | *
-  *
-  * hotel:
+*
+* hotel:
 |-
 | Day#2
 | *
-  *
-  * hotel:
+*
+* hotel:
 |-
 | Day#3
 |
