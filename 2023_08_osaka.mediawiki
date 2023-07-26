@@ -17,12 +17,12 @@
 !colspan="2"| schedule
 |-
 | Day#1
-| *
+|
 *
 * hotel:
 |-
 | Day#2
-| *
+|
 *
 * hotel:
 |-
