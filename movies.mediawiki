@@ -17,4 +17,8 @@
 | military
 | dunkirk (spitfire-mk.1, ju-87-stuka), midway (ijn-carriers, a6m2, sbd-dauntless) 
 |- 
+!colspan="2"|tv 
+|-
+| japan
+| [[dorama-kr|https://dorama.kr]]
 |}
