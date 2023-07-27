@@ -15,6 +15,7 @@
 | 
 * basics: 여권, backpack, toiletry bag, 우산, 비옷, 슬리퍼
 * gadgets: ipad-mini, adapter
+* setup: 환전, 데이터로밍, 포켓와이파이 
 |-
 !colspan="2"| schedule
 |-
