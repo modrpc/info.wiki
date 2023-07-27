@@ -1,7 +1,4 @@
 = Info =
-*  Favorites =
-* 
-
 {| class="wikitable" style="text-align: right; color: green;"
 |-
 !colspan="2" | general
