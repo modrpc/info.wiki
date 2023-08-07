@@ -17,7 +17,7 @@
 | 준비물
 | 
 * basics: 여권, backpack, toiletry-bag, 우산, 비옷, 슬리퍼
-* gadgets: ipad-mini, adapter
+* gadgets: ipad-mini, minix-adapter
 * setup: 환전, 데이터로밍, 포켓와이파이 
 |-
 !colspan="2"| schedule
@@ -25,12 +25,12 @@
 | Day#1
 |
 *
-* hotel:
+* hotel: kyoto-century-hotel
 |-
 | Day#2
 |
 *
-* hotel:
+* hotel: kyoto-century-hotel
 |-
 | Day#3
 |
