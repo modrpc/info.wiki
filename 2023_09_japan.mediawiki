@@ -3,17 +3,19 @@
 !colspan="2" | overview
 |-
 | date
-| 8/25/2023(금) ~ 8/27/2023(일)
+| 3 days:  9/7/2023(목) ~ 9/9/2023(토)
 |-
 | flight
-|
+| 
+* KE787: ICN (8a) -> FUK (9:25a) 
+* KE788: FUK (10:35a) -> ICN (12:00p)
 |-
 | hotel
 |
 |-
 | 준비물
 | 
-* basics: 여권, backpack, toiletry bag, 우산, 비옷, 슬리퍼
+* basics: 여권, backpack, toiletry-bag, 우산, 비옷, 슬리퍼
 * gadgets: ipad-mini, adapter
 * setup: 환전, 데이터로밍, 포켓와이파이 
 |-
