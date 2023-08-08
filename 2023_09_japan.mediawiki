@@ -7,8 +7,8 @@
 |-
 | flight
 | 
-* KE787: ICN (8a) -> FUK (9:25a) 
-* KE788: FUK (10:35a) -> ICN (12:00p)
+* KE723: ICN (9:35a) -> KIX(11:20a) 
+* KE724: KIX (12:30p) -> ICN (2:20p)
 |-
 | hotel
 | kyoto-station 근처 호텔
