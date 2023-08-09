@@ -1,0 +1,23 @@
+= Overview =
+* [[personalmba.com|https://personalmba.com/]]
+= What is Business? =
+* Ask better questions.
+* a '''business''' is a repeatable process that
+** '''<u>value creation</u>''': discovers what people need or want, then create them
+** '''<u>marketing</u>''': attract attention and build demand for what you've creatred
+** '''<u>sales</u>''': turn prospective customers into paying customers
+** '''<u>value delivery</u>''': give your customers what you've promised and ensures that they're satisfied
+** '''<u>finance</u>''': bring in enough money to keep going and make your effort worthwhile
+* '''iron law of the market''': <u>if you don't have a large group of people who want what you offer, your changes of building a viable business is very slim</u>
+
+= Ten Ways to Evaluate a Market =
+* <u>urgency</u>: how badly do people want or need this right now?
+* <u>market size</u>: how many people are purchasing things like this?
+* <u>pricing potential</u>: what is the highest price a typical purchaser would be willing to spend for a solution?
+* <u>cost of customer acquisition</u>
+* <u>cost of value delivery</u>
+* <u>uniqueness of offer</u>
+* <u>speed to market</u>
+* <u>up-front investment</u>
+* <u>upsell potential</u>
+* <u>evergreen potential</u>
