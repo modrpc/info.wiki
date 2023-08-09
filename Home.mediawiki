@@ -37,5 +37,5 @@
 !colspan="2" | life
 |-
 | 🎲  '''<u>[[health]]</u>'''
-|  [[music]], [[movies]], [[reading]], <u>[[travel]]</u> ([[earth|https://earth.google.com/web/]]), [[languages]], [[photo]], [[scale]], [[wish]]
+|  [[music]], [[movies]], [[books]], <u>[[travel]]</u> ([[earth|https://earth.google.com/web/]]), [[languages]], [[photo]], [[scale]], [[wish]]
 |}
