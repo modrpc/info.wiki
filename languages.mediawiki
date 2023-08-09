@@ -9,10 +9,10 @@
 !colspan="2" | japanese
 |-
 | books
-| [[나혼자-끝내는-일본어단어장|https://www.nexusbook.com/innerFile/book/book_details.asp?bookID=4698]]
+| [[일본어단어장|https://www.nexusbook.com/innerFile/book/book_details.asp?bookID=4698]]
 |-
 | general
-| [[NHK-일본어|https://www.nhk.or.jp/lesson/korean/]], [[notes|japanese]]
+| [[NHK-일본어|https://www.nhk.or.jp/lesson/korean/]], <u>[[japanese|notes]]</u>
 |-
 !colspan="2"| french
 |-
