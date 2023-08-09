@@ -1,4 +1,3 @@
-= Info =
 {| class="wikitable" style="text-align: right; color: green;"
 |-
 !colspan="2" | health
