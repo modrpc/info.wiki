@@ -37,5 +37,5 @@
 !colspan="2" | life
 |-
 | favs 
-| [[reading]], '''[[travel]]''', [[google-earth|https://earth.google.com/web/]], <u>[[photo]]</u>, [[scale]], [[english]]/[[japanese]]/[[french]]/[[italian]], '''<u>[[health]]</u>''', [[wish]], [[music]], [[movies]]
+|  [[music]], [[movies]], [[reading]], '''[[travel]]''' ([[earth|https://earth.google.com/web/]]), [[languages]], , <u>[[photo]]</u>, [[scale]], '''<u>[[health]]</u>''', [[wish]]
 |}
