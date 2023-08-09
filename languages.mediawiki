@@ -16,11 +16,8 @@
 |-
 !colspan="2"| french
 |-
-| general
-| 
-|-
-| military
-| dunkirk (spitfire-mk.1, ju-87-stuka), midway (ijn-carriers, a6m2, sbd-dauntless) 
+| books
+| [[프랑스어첫걸음|https://www.youtube.com/watch?v=vlYzsCijLSg&list=PLmoRqMgshPH5O4zususGuM5ntZk0nH_1y&index=4&t=399s]]
 |- 
 !colspan="2"| italian
 |-
