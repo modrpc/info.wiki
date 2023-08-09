@@ -16,7 +16,7 @@
 |-
 !colspan="2"| french
 |-
-|- general
+| general
 | [[alexa|https://www.youtube.com/@learnfrenchwithalexa]]
 |-
 | books
