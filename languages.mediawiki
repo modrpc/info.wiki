@@ -18,6 +18,7 @@
 |-
 |- general
 | [[alexa|https://www.youtube.com/@learnfrenchwithalexa]]
+|-
 | books
 | [[프랑스어첫걸음|https://www.youtube.com/watch?v=vlYzsCijLSg&list=PLnsWrPbxU2b0Zxfn23reUWNhKtb1ncQNh]]
 |- 
@@ -25,6 +26,9 @@
 |-
 | general
 | [[lucrezia|https://www.youtube.com/@lucreziaoddone]], [[valentina|https://www.youtube.com/@ItalianTeacherValentina]]
+|-
+| occations
+| [[restaurant|https://www.youtube.com/watch?v=RaR8hVFEbjA&list=PLVkEaAAyHQYUkJ85aWAyOH_eV-kREjgP4]]
 |- 
 !colspan="2"| spanish
 |-
