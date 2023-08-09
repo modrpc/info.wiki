@@ -3,7 +3,8 @@
 |-
 !colspan="2" | english
 |-
-| [[english]]
+| general
+| [[500-sentences]]
 |-
 !colspan="2" | japanese
 |-
