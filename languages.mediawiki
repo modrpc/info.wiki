@@ -3,11 +3,12 @@
 |-
 !colspan="2" | english
 |-
+| [[english]]
 |-
 !colspan="2" | japanese
 |-
-| info
-| [[imdb|https://www.imdb.com]], [[시네필안내서|https://namu.wiki/w/%EC%8B%9C%EB%84%A4%ED%95%84%20%EC%95%88%EB%82%B4%EC%84%9C]], [[죽기전에 봐야할 영화 1001|https://namu.wiki/w/%EC%A3%BD%EA%B8%B0%20%EC%A0%84%EC%97%90%20%EA%BC%AD%20%EB%B4%90%EC%95%BC%20%ED%95%A0%20%EC%98%81%ED%99%94%201001]]
+| books
+| [[japanese]]
 |-
 !colspan="2"| french
 |-
