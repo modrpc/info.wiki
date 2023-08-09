@@ -6,10 +6,25 @@
 * [[kkacl|http://www.kkacl.com/]]
 
 = audio =
-<u>[[audio]]</u>
+== general ==
+* [[fullrange|http://www.fullrange.kr/]], [[hifinet|http://www.hifinet.co.kr]]
+* [[wassada|http://www.wassada.com]], [[소리샵|http://www.sorishop.com/]]
+* [[hifiplaza|http://www.hifiplaza.co.kr]] (매장기기현황)
 
-= Favorites =
-* Bach: Passacaglia & Fugue in C minor, BWV 582
 
-= Opera =
+== speakers ==
+* [[dynamic speaker|https://www.pcmag.com/encyclopedia/term/dynamic-speaker]] vs [[electrostatic speaker|https://www.pcmag.com/encyclopedia/term/electrostatic-speaker]]
+* <u>spl (speaker pressure level; 음압레벨)</u>: 1KHz의 주파수를 1W의 전력으로 스피커에 넣었을때 스피커 앞 1m 앞에서 얼마나 큰 소리를 내는지 (dB)
+** 보통 85~90dB: 87dB 이상이면 효율이 좋은 스피커
+** e.g. 88dB: 1W의 전력으로 스피커 1m 앞에서 88dB
+** 3dB이 차이나면 소리의 크기가 두배가 됨 (e.g. 88dB는 85dB보다 두 배의 크기)
+** 음압레벨은 매칭할 애ㅔㅁ프를 선택할때 중요한 변수가 됨; 음압레벨이 높은 스피커는 상대적으로 적은 출력의 앰프에 물려도 소리를 잘 냄
+* <u>impedance</u>: 교류전기가 지나가는 것을 얼마나 방해하는지 단위는 ohm
+** 보통 4, 8, 16옴
+** 8옴 스피커는 16옴 스피커에 비해 앰프에서 두배의 에너지를 끌어다씀
+** 임피던스 매칭의 기본원칙: <u>에너지를 주는 쪽(앰프)가 받는 쪽(스피커)보다 같거나 높아야 한다</u>
+= amplifiers =
+* [[amp|https://content.v.kakao.com/v/5c525059ed94d2000159c197]]
+
+= opera = 
 * 벨리니: [[노르마|https://namu.wiki/w/%EB%85%B8%EB%A5%B4%EB%A7%88(%EC%98%A4%ED%8E%98%EB%9D%BC)]]
