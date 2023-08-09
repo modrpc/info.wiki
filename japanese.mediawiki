@@ -1,4 +1,7 @@
-= 사이트 =
+= books =
+* [[나혼자 끝내는 일본어 단어장|https://www.nexusbook.com/innerFile/book/book_details.asp?bookID=4698]]
+
+= websites =
 * 야메떼닷컴: [http://www.yamette.com]  id:cjeongkr
 * MP3 일본어: [http://www.mp3japan.co.kr/]
 * 네이버 일본어사전: [http://jpdic.naver.com/]
