@@ -9,6 +9,9 @@
 !colspan="2" | japanese
 |-
 | books
+| [[나혼자-끝내는-일본어단어장|https://www.nexusbook.com/innerFile/book/book_details.asp?bookID=4698]]
+|-
+| notes
 | [[japanese]]
 |-
 !colspan="2"| french
