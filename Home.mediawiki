@@ -36,9 +36,6 @@
 |- 
 !colspan="2" | life
 |-
-| [[reading]], '''[[travel]]'''
-| [[kindle|https://read.amazon.com/kindle-library]], [[ridi|https://select.ridibooks.com/home]], [[yes24|http://www.yes24.com]], [[google-earth|https://earth.google.com/web/]], <u>[[photo]]</u>, [[scale]], [[english]]/[[japanese]]/[[french]]/[[italian]], '''<u>[[health]]</u>''', [[wish]]
-|-
-| [[music]], [[movies]]
-|, [[imdb|https://www.imdb.com]]
+| favs 
+| [[reading]], '''[[travel]]''', [[google-earth|https://earth.google.com/web/]], <u>[[photo]]</u>, [[scale]], [[english]]/[[japanese]]/[[french]]/[[italian]], '''<u>[[health]]</u>''', [[wish]], [[music]], [[movies]]
 |}
