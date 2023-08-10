@@ -14,6 +14,9 @@
 | topics
 | 
 |-
+| vocabulary
+| [[jlpt-n5|https://www.youtube.com/watch?v=neA7zXsruZQ&list=PLmoRqMgshPH61JRpwZC8CTAlAwbBZCQdk&index=3]]
+|-
 | books
 | [[일본어단어장|https://www.nexusbook.com/innerFile/book/book_details.asp?bookID=4698]]
 |-
