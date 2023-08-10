@@ -20,7 +20,7 @@
 !colspan="2"| french
 |-
 | general
-| [[alexa|https://www.youtube.com/@learnfrenchwithalexa]], [[frenchpod101|https://www.youtube.com/@frenchpod101]]
+| [[frenchpod101|https://www.youtube.com/@frenchpod101]], [[alexa|https://www.youtube.com/@learnfrenchwithalexa]]
 |-
 | topics
 | [[alphabet|https://www.youtube.com/watch?v=qknSOsPesi0&t=1s]] ([[v2|https://www.youtube.com/watch?v=PaOVHdpRAK8]])
@@ -31,7 +31,7 @@
 !colspan="2"| italian
 |-
 | general
-| [[lucrezia|https://www.youtube.com/@lucreziaoddone]], [[valentina|https://www.youtube.com/@ItalianTeacherValentina]], [[italianpod101|https://www.youtube.com/@italianpod101]]
+| [[italianpod101|https://www.youtube.com/@italianpod101]], [[lucrezia|https://www.youtube.com/@lucreziaoddone]], [[valentina|https://www.youtube.com/@ItalianTeacherValentina]] 
 |-
 | topics
 | [[restaurant|https://www.youtube.com/watch?v=RaR8hVFEbjA&list=PLVkEaAAyHQYUkJ85aWAyOH_eV-kREjgP4]]
