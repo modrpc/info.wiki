@@ -57,7 +57,8 @@
 [[우바오춘|http://blog.naver.com/PostView.nhn?blogId=932941&logNo=221368670937]] ([[#1|http://tour.interpark.com/freeya/ThemeView.aspx?seq=11654]], [[#2|https://www.wishbeen.co.kr/plan/024a813d48f1c8c5]])
 |-
 | hong-kong
-| [[keewah-bakery|https://keewah.us/]] ([[wiki|https://en.wikipedia.org/wiki/Kee_Wah_Bakery]], [[hk|https://keewah.com/hk/]])
+| [[keewah-bakery|https://keewah.us/]] ([[wiki|https://en.wikipedia.org/wiki/Kee_Wah_Bakery]], [[hk|https://keewah.com/hk/]]),
+[[누가크래커|https://namu.wiki/w/%EB%88%84%EA%B0%80%ED%81%AC%EB%9E%98%EC%BB%A4]], <u>[[chia-Te|https://www.amazon.com/gp/product/B07DVFWKZD/ref=ox_sc_saved_title_1?smid=AA8KVX79WABB5&psc=1]]</u> (wheatmeal, maltose, sugar, nori sugar, vegetable oil, whole milk powder, cream, egg white, etc.)
 |-
 | vietnam
 | [[vn-grill|https://vngrill.com/]] (san-jose-based: vn sauce; 피쉬소스, crispy shallots, scallion oil, basil, cilantro, mint)
@@ -128,23 +129,8 @@ nyc-chelsea-market
 ** [[wiki|https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%83%8B%E3%83%B3%E3%82%B0]]
 ** 쇼트닝을 사용하게 되면 트랜스 지방산 -- 대체재료 구상
 
-== 누가 크래커 ==
-* [[나무위키|https://namu.wiki/w/%EB%88%84%EA%B0%80%ED%81%AC%EB%9E%98%EC%BB%A4]]
-* [[Chia-Te|https://www.amazon.com/gp/product/B07DVFWKZD/ref=ox_sc_saved_title_1?smid=AA8KVX79WABB5&psc=1]]
-** ingredients: wheatmeal, maltose, sugar, nori sugar, vegetable oil, whole milk powder, cream, egg white, etc.,
-
-= japan =
-== overview ==
-
-
-
-
-
-
-
 
 
 == 전국 빵지도 ==
 * <u>'''[[전국빵지도 1편|https://www.siksinhot.com/theme/magazine/1964]]'''</u> <u>'''[[전국빵지도 2편|https://www.siksinhot.com/theme/magazine/1958]]'''</u>
 [[https://github.com/modrpc/info/blob/master/pics/bakery-map.jpg]]
-
