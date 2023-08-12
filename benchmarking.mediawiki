@@ -32,20 +32,29 @@
 |-
 !colspan="2" | japan
 |-
+|-
+| general
+| [[빵집 탐방 일본사이트|https://retrip.jp/articles/81591/]], [[카레빵|https://namu.wiki/w/%EC%B9%B4%EB%A0%88%EB%B9%B5]]
+|-
 | tokyo
 | [[도쿄-9곳|http://blog.naver.com/PostView.nhn?blogId=pure314u&logNo=220970096342&parentCategoryNo=&categoryNo=15&viewDate=&isShowPopularPosts=true&from=search]], [[긴자-기무라야 |http://www.kimuraya-sohonten.co.jp/]], [[신주쿠-gotran-cherrier|https://favy-jp.com/topics/188]], [[키치조지-antendo|http://www.antendo.com/index.html]]([[메론빵-푸딩큐브빵|http://m.blog.naver.com/PostView.nhn?blogId=tbxld0927&logNo=140122806942&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]), * [[d'une-rarete|https://camelion.tistory.com/2207]],
 [[domiique-ansel-bakery|https://press.ikidane-nippon.com/ko/a00145/]] ([[blog|https://m.blog.naver.com/PostView.nhn?blogId=halel1226&logNo=220938772492&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]), [[아오야마~오모테산도-bakeries|http://visit-minato-city.com/ko/aoyama-omotesando-bakeries/]]
 |- 
 | tokyo-2
-| [[boulangerie-sudo|https://www.google.com/search?q=boulangerie+sudo&oq=boulangerie+sudo&aqs=chrome..69i57.4588j0j7&sourceid=chrome&ie=UTF-8]]
+| [[boulangerie-sudo|https://www.google.com/search?q=boulangerie+sudo&oq=boulangerie+sudo&aqs=chrome..69i57.4588j0j7&sourceid=chrome&ie=UTF-8]], [[빵순이의 도쿄 빵집 추천|https://japanincart.tistory.com/52]], [[아사쿠사-펠리칸|https://ameblo.jp/yohei-harada-official/entry-12450311503.html]]
+|-
+* 
+* 고로케: 방랑의 미식가 (samurai gourmet) episode 참고
+* ''''''
+* [[컵라면 백화점|http://gasengi.com/main/board.php?bo_table=humor04&wr_id=144446]]: 직접 내용물 구성 가능
+* [[후쿠사야 카스테라|https://www.fukusaya.co.jp/global/han/]]: 카스테라에 설탕 알갱이
 |-
 | osaka
 | [[route271|https://blog.naver.com/loveyosi83/220695756281]], [[오사카빵집투어|https://brunch.co.kr/@trank/181]]
 |-
 | etc
 | [[yokozuka-soil-by-houtou-bakery|https://soil-hb.com/]] (web이 인상적), [[okinawa-munakatado-bakery|https://likejp.com/3451]]
-[[당근-토마토-양파소스(하마카츠 참고)|https://www.youtube.com/watch?v=lD4TwnO5rjM&t=5s]]
-
+[[당근-토마토-양파소스(하마카츠 참고)|https://www.youtube.com/watch?v=lD4TwnO5rjM&t=5s]], [[hokkaido-bread|http://ladyandpups.com/2012/10/04/the-dreamiest-of-dreamy-milk-toast-eng]]
 |-
 !colspan="2" | taiwan/hong-kong/etc
 |-
@@ -133,18 +142,7 @@ nyc-chelsea-market
 
 = japan =
 == overview ==
-* 홋카이도 식빵: [[http://ladyandpups.com/2012/10/04/the-dreamiest-of-dreamy-milk-toast-eng]]
-* 카레빵: [[https://namu.wiki/w/%EC%B9%B4%EB%A0%88%EB%B9%B5]]
-* 고로케: 방랑의 미식가 (samurai gourmet) episode 참고
-* '''[[빵집 탐방 일본사이트|https://retrip.jp/articles/81591/]]'''
-* [[컵라면 백화점|http://gasengi.com/main/board.php?bo_table=humor04&wr_id=144446]]: 직접 내용물 구성 가능
-* [[후쿠사야 카스테라|https://www.fukusaya.co.jp/global/han/]]: 카스테라에 설탕 알갱이
 
-== tokyo ==
-* [[https://ameblo.jp/yohei-harada-official/entry-12450311503.html]]
-** 아사쿠사의 펠리칸
-** 駒沢大学の照月のあんぱん: 앙금빵
-* [[빵순이의 도쿄 빵집 추천|https://japanincart.tistory.com/52]]
 
 === ginza ===
 * : 앙빵 원조
