@@ -55,10 +55,13 @@
 | taiwan
 | [[85c-bakery|http://www.85cbakerycafe.com]] ([[wiki|https://en.wikipedia.org/wiki/85C_Bakery_Cafe]]),
 [[우바오춘|http://blog.naver.com/PostView.nhn?blogId=932941&logNo=221368670937]] ([[#1|http://tour.interpark.com/freeya/ThemeView.aspx?seq=11654]], [[#2|https://www.wishbeen.co.kr/plan/024a813d48f1c8c5]])
+
+[[85c-taro-bun|https://food52.com/recipes/36519-marble-taro-bread-like-85c-degrees-bakery]] ([[#1:http://fromscratchmostly.com/from-scratch-mostly-home-page/taro-marble-bread-like-85-degree-bakery]],  milk, '''soy''', wheat), 딤섬디저트빵 (소보로 + 앙꼬 + 모찌), [[taiwanese-boroh|https://www.google.com/search?q=taiwanese+boroh&rlz=1C1CHBD_en&oq=taiwanese+boroh&aqs=chrome..69i57j69i61j0l2.4495j0j7&sourceid=chrome&ie=UTF-8]]</u> (파인애플빵, 한국 소보로와 달리 촉촉함; [[wiki|https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%83%8B%E3%83%B3%E3%82%B0]])
 |-
 | hong-kong
 | [[keewah-bakery|https://keewah.us/]] ([[wiki|https://en.wikipedia.org/wiki/Kee_Wah_Bakery]], [[hk|https://keewah.com/hk/]]),
-[[누가크래커|https://namu.wiki/w/%EB%88%84%EA%B0%80%ED%81%AC%EB%9E%98%EC%BB%A4]], <u>[[chia-Te|https://www.amazon.com/gp/product/B07DVFWKZD/ref=ox_sc_saved_title_1?smid=AA8KVX79WABB5&psc=1]]</u> (wheatmeal, maltose, sugar, nori sugar, vegetable oil, whole milk powder, cream, egg white, etc.)
+[[누가크래커|https://namu.wiki/w/%EB%88%84%EA%B0%80%ED%81%AC%EB%9E%98%EC%BB%A4]], <u>[[chia-Te|https://www.amazon.com/gp/product/B07DVFWKZD/ref=ox_sc_saved_title_1?smid=AA8KVX79WABB5&psc=1]]</u> (wheatmeal, maltose, sugar, nori sugar, vegetable oil, whole milk powder, cream, egg white, etc.),
+奶黄包 (ni wang bao), [[流沙包 (liu sha bao)|[[https://www.youtube.com/watch?v=FjOhJ2rLk_U]]
 |-
 | vietnam
 | [[vn-grill|https://vngrill.com/]] (san-jose-based: vn sauce; 피쉬소스, crispy shallots, scallion oil, basil, cilantro, mint)
@@ -110,24 +113,6 @@ nyc-chelsea-market
 | middle-east
 | [[kanafeh|https://en.wikipedia.org/wiki/Kanafeh]]
 |}
-
-
-
-= taiwan/hong-kong =
-** 85C 타로빵: 
-*** [[https://food52.com/recipes/36519-marble-taro-bread-like-85c-degrees-bakery]]
-*** [[http://fromscratchmostly.com/from-scratch-mostly-home-page/taro-marble-bread-like-85-degree-bakery]] 
-*** milk, '''soy''', wheat
-* <u>패이스트리에 속을 넣은 빵들이 식감이 괜찮음</u>
-** <u>'''앙금 페이스트리, 커스터드 페이스트리, 생크림 페이스트리'''</u>
-* 딤섬 디저트 빵 
-** 소보로 + 앙꼬 + 모찌
-** 奶黄包 (ni wang bao): 
-** 流沙包 (liu sha bao): 
-*** [[https://www.youtube.com/watch?v=FjOhJ2rLk_U]]
-* <u>[[Taiwanese Boroh|https://www.google.com/search?q=taiwanese+boroh&rlz=1C1CHBD_en&oq=taiwanese+boroh&aqs=chrome..69i57j69i61j0l2.4495j0j7&sourceid=chrome&ie=UTF-8]]</u>: '''파인애플 빵''' -- 한국 소보로와 달리 촉촉함
-** [[wiki|https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%83%8B%E3%83%B3%E3%82%B0]]
-** 쇼트닝을 사용하게 되면 트랜스 지방산 -- 대체재료 구상
 
 
 
