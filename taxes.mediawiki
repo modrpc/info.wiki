@@ -29,6 +29,6 @@
 |  general
 | <u>과세표준을 줄이거나 공제를 늘리는 것</u>, <u>건강보험료 줄일것 (7.09%)</u>
 |-
-| 부동산 세금
+| 부동산
 | [[2023 주택과 세금|https://www.nts.go.kr/upload/nts/ebook/20230616/20230616/index.html]] ([[2022 요약표|https://github.com/modrpc/info/blob/master/docs/2022-house-tax-tables.pdf]]), [[부담부증여|https://www.joongang.co.kr/article/25044110#home]] ([[#1|https://www.taxwatch.co.kr/article/tax/2023/02/17/0001]], [[#2|https://www.joongang.co.kr/article/25019930#home]], [[#3|https://www.karnews.or.kr/news/articleView.html?idxno=5988]])
 |}
