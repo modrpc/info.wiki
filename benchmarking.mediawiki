@@ -41,7 +41,7 @@
 [[domiique-ansel-bakery|https://press.ikidane-nippon.com/ko/a00145/]] ([[blog|https://m.blog.naver.com/PostView.nhn?blogId=halel1226&logNo=220938772492&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]), [[아오야마~오모테산도-bakeries|http://visit-minato-city.com/ko/aoyama-omotesando-bakeries/]]
 |- 
 | tokyo-2
-| [[boulangerie-sudo|https://www.google.com/search?q=boulangerie+sudo&oq=boulangerie+sudo&aqs=chrome..69i57.4588j0j7&sourceid=chrome&ie=UTF-8]], [[빵순이의 도쿄 빵집 추천|https://japanincart.tistory.com/52]], [[아사쿠사-펠리칸|https://ameblo.jp/yohei-harada-official/entry-12450311503.html]], [[ginza-木村家|http://blog.naver.com/PostView.nhn?blogId=bada3347&logNo=221191246166&beginTime=0&jumpingVid=&from=search&redirect=Log&widgetTypeCall=true&directAccess=false]], [[#2|https://m.blog.naver.com/PostView.nhn?blogId=dlagkdtn&logNo=221167216086&proxyReferer=https%3A%2F%2Fwww.google.com%2F]], [[#3|http://blog.naver.com/PostView.nhn?blogId=dnr6578&logNo=221360812207&categoryNo=68&parentCategoryNo=]], [[#4|https://jpholic.com/kr/1568]])
+| [[boulangerie-sudo|https://www.google.com/search?q=boulangerie+sudo&oq=boulangerie+sudo&aqs=chrome..69i57.4588j0j7&sourceid=chrome&ie=UTF-8]], [[빵순이의 도쿄 빵집 추천|https://japanincart.tistory.com/52]], [[아사쿠사-펠리칸|https://ameblo.jp/yohei-harada-official/entry-12450311503.html]], [[ginza-木村家|http://blog.naver.com/PostView.nhn?blogId=bada3347&logNo=221191246166&beginTime=0&jumpingVid=&from=search&redirect=Log&widgetTypeCall=true&directAccess=false]], [[#1|https://m.blog.naver.com/PostView.nhn?blogId=dlagkdtn&logNo=221167216086&proxyReferer=https%3A%2F%2Fwww.google.com%2F]], [[#2|http://blog.naver.com/PostView.nhn?blogId=dnr6578&logNo=221360812207&categoryNo=68&parentCategoryNo=]], [[#3|https://jpholic.com/kr/1568]])
 |-
 | osaka
 | [[route271|https://blog.naver.com/loveyosi83/220695756281]], [[오사카빵집투어|https://brunch.co.kr/@trank/181]]
@@ -54,8 +54,7 @@
 |-
 | taiwan
 | [[85c-bakery|http://www.85cbakerycafe.com]] ([[wiki|https://en.wikipedia.org/wiki/85C_Bakery_Cafe]]),
-[[우바오춘|http://blog.naver.com/PostView.nhn?blogId=932941&logNo=221368670937]] ([[1|http://tour.interpark.com/freeya/ThemeView.aspx?seq=11654]], [[2|https://www.wishbeen.co.kr/plan/024a813d48f1c8c5]])
-
+[[우바오춘|http://blog.naver.com/PostView.nhn?blogId=932941&logNo=221368670937]] ([[#1|http://tour.interpark.com/freeya/ThemeView.aspx?seq=11654]], [[#2|https://www.wishbeen.co.kr/plan/024a813d48f1c8c5]])
 |-
 | hong-kong
 | [[keewah-bakery|https://keewah.us/]] ([[wiki|https://en.wikipedia.org/wiki/Kee_Wah_Bakery]], [[hk|https://keewah.com/hk/]])
