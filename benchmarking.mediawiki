@@ -40,11 +40,11 @@
 | [[route271|https://blog.naver.com/loveyosi83/220695756281]], [[오사카빵집투어|https://brunch.co.kr/@trank/181]]
 |-
 | etc
-| [[yokozuka-soil-by-houtou-bakery|https://soil-hb.com/]] (web이 인상적), [[okinawa--munakatado-bakery|https://likejp.com/3451]]
+| [[yokozuka-soil-by-houtou-bakery|https://soil-hb.com/]] (web이 인상적), [[okinawa-munakatado-bakery|https://likejp.com/3451]]
 [[당근-토마토-양파소스(하마카츠 참고)|https://www.youtube.com/watch?v=lD4TwnO5rjM&t=5s]]
 
 |-
-!colspan="2" | taiwan/hong-kong
+!colspan="2" | taiwan/hong-kong/etc
 |-
 | taiwan
 | [[85c-bakery|http://www.85cbakerycafe.com]] ([[wiki|https://en.wikipedia.org/wiki/85C_Bakery_Cafe]]),
@@ -53,6 +53,9 @@
 |-
 | hong-kong
 | [[keewah-bakery|https://keewah.us/]] ([[wiki|https://en.wikipedia.org/wiki/Kee_Wah_Bakery]], [[hk|https://keewah.com/hk/]])
+|-
+| vietnam
+| [[vn-grill|https://vngrill.com/]] (san-jose-based: vn sauce; 피쉬소스, crispy shallots, scallion oil, basil, cilantro, mint)
 |-
 !colspan="2" | united-states
 |-
@@ -93,13 +96,6 @@ nyc-chelsea-market
 | spain
 | [[http://news.khan.co.kr/kh_news/khan_art_view.html?artid=201910302123005&code=350102]]
 |}
-
-
-= korea =
-
-== seoul ==
-
-== cafe ==
 
 
 
