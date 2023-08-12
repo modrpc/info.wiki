@@ -16,7 +16,7 @@
 | 회계/세금
 | [[홈택스|http://www.hometax.go.kr]]. '''[[국세청|https://www.nts.go.kr/]]''' (<u>[[세금정보|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2224&cntntsId=7664]]</u>), [[납세자연맹|http://www.koreatax.org/tax/index.php3]], [[세무일정]], <u>[[여신금융협회|https://www.cardsales.or.kr/]]</u>
 |-
-| 회계/정부
+| 회계/지원
 | [[고용장려금|https://www.ei.go.kr/ei/eih/cm/hm/main.do]], [[내일채움공제|https://www.sbcplan.or.kr/intro.do]] ([[청년내일채움공제 프로세스|https://m.blog.naver.com/injulsan17/222601645943]]), [[일자리안정자금|http://jobfunds.or.kr/main.mo]], [[기업지원사업|https://www.bizinfo.go.kr/see/seea/selectSEEA100.do]]
 |-
 !colspan="2" |  r&d/products
