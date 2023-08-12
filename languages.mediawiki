@@ -26,7 +26,7 @@
 | [[frenchpod101|https://www.youtube.com/@frenchpod101]], [[alexa|https://www.youtube.com/@learnfrenchwithalexa]], [[프랑스어첫걸음|https://www.youtube.com/watch?v=vlYzsCijLSg&list=PLnsWrPbxU2b0Zxfn23reUWNhKtb1ncQNh]]
 |-
 | topics
-| [[alphabet|https://www.youtube.com/watch?v=qknSOsPesi0&t=1s]] ([[v2|https://www.youtube.com/watch?v=PaOVHdpRAK8]])
+| [[alpha#1|https://www.youtube.com/watch?v=qknSOsPesi0&t=1s]] ([[alpha#2|https://www.youtube.com/watch?v=PaOVHdpRAK8]])
 |- 
 !colspan="2"| italian
 |-
@@ -34,7 +34,7 @@
 | [[italianpod101|https://www.youtube.com/@italianpod101]], [[lucrezia|https://www.youtube.com/@lucreziaoddone]], [[valentina|https://www.youtube.com/@ItalianTeacherValentina]] 
 |-
 | topics
-| [[restaurant|https://www.youtube.com/watch?v=RaR8hVFEbjA&list=PLVkEaAAyHQYUkJ85aWAyOH_eV-kREjgP4]], [[voca1|https://www.youtube.com/watch?v=L_xLEN66z8M&list=PLmoRqMgshPH7Mg-VFuND_4ivJk4nKK--C&index=2]], [[voca2|https://www.youtube.com/watch?v=qI61sHROnTI&list=PLmoRqMgshPH7Mg-VFuND_4ivJk4nKK--C&index=3]]
+| [[restaurant|https://www.youtube.com/watch?v=RaR8hVFEbjA&list=PLVkEaAAyHQYUkJ85aWAyOH_eV-kREjgP4]], [[voca#1|https://www.youtube.com/watch?v=L_xLEN66z8M&list=PLmoRqMgshPH7Mg-VFuND_4ivJk4nKK--C&index=2]], [[voca#2|https://www.youtube.com/watch?v=qI61sHROnTI&list=PLmoRqMgshPH7Mg-VFuND_4ivJk4nKK--C&index=3]], [[voca#3|https://www.youtube.com/watch?v=pnDbauVW8x4]], [[voca#4|https://www.youtube.com/watch?v=QLrvIwRUyAU]]
 |- 
 !colspan="2"| spanish
 |-
