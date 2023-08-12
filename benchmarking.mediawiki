@@ -95,6 +95,14 @@ nyc-chelsea-market
 |-
 | spain
 | [[http://news.khan.co.kr/kh_news/khan_art_view.html?artid=201910302123005&code=350102]]
+|-
+!colspan="2" | rest-of-the-world
+|-
+| new-zealand
+|  뉴질랜드 고기빵/slider/meat-pie: 아침/브런치/점심 대용 (대한항공 기내식 고기빵)
+|-
+| middle-east
+| [[kanafeh|https://en.wikipedia.org/wiki/Kanafeh]]
 |}
 
 
@@ -143,22 +151,7 @@ nyc-chelsea-market
 === setagaya ===
 * [[Boulangerie Sudo|https://www.google.com/search?q=boulangerie+sudo&oq=boulangerie+sudo&aqs=chrome..69i57.4588j0j7&sourceid=chrome&ie=UTF-8]]
 
-= new zealand =
-* 식사빵?
-* 뉴질랜드 고기빵/slider: 아침/브런치/점심 대용
-** 대한항공 기내식 고기빵
 
-
-= vietnam =
-* VN Grill
-** VN sauce: 피시소스
-** '''crispy shallots''': 샌드위치에 응용 가능
-** scallion oil
-** basil, cilantro, mint
-
-
-= middle east =
-* [[Kanafeh|https://en.wikipedia.org/wiki/Kanafeh]]
 
 
 
