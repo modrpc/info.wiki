@@ -5,7 +5,7 @@
 | general
 |[[제과점 위키|https://namu.wiki/w/%EC%A0%9C%EA%B3%BC%EC%A0%90]],
 [[빵고수의 빵집순례: 인생빵|http://pub.chosun.com/client/news/viw.asp?cate=c05&nNewsNumb=20171227314&nidx=27315]],
-[[전국 제과점 15곳|https://1boon.kakao.com/mango/bakery]], [[전국빵지도|breadmap]] ([[#1|https://www.siksinhot.com/theme/magazine/1964]], [[#2|https://www.siksinhot.com/theme/magazine/1958]])
+[[전국 제과점 15곳|https://1boon.kakao.com/mango/bakery]], [[breadmap|전국빵지도]] ([[#1|https://www.siksinhot.com/theme/magazine/1964]], [[#2|https://www.siksinhot.com/theme/magazine/1958]])
 |-
 | franchises
 | [[파리바게트|https://www.paris.co.kr/main/index.jsp]], 
