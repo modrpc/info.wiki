@@ -18,14 +18,17 @@
 | 제빵공장
 | [[(주)신바드|https://www.freshhero.co.kr/main/index.php]]
 |-
-| 서울
-| [[태극당|http://www.taegeukdang.com/]], [[김영모|https://www.k-bread.com/]], [[꼼다뷔뛰드(Comme d’habitude)|https://www.instagram.com/comme__d_habitude/?hl=ko]], [[오월의종|https://www.instagram.com/maybell_bakery/]], [[삼성동-오크우드-르푸도레|https://m.blog.naver.com/PostView.nhn?blogId=mjda20&logNo=221077302863&proxyReferer=https%3A%2F%2Fwww.google.com%2F]], [[성수동-어니언|https://m.blog.naver.com/polo1510/220839459158]]
-|-
-| 경기
-|  <u>[[윤셰프의 정미작소|http://jeongmijakso.com/default/sub3/sub301.php]]</u>
+| 서울/경기
+| [[태극당|http://www.taegeukdang.com/]], [[김영모|https://www.k-bread.com/]], [[꼼다뷔뛰드(Comme d’habitude)|https://www.instagram.com/comme__d_habitude/?hl=ko]], [[오월의종|https://www.instagram.com/maybell_bakery/]], [[삼성동-오크우드-르푸도레|https://m.blog.naver.com/PostView.nhn?blogId=mjda20&logNo=221077302863&proxyReferer=https%3A%2F%2Fwww.google.com%2F]], [[성수동-어니언|https://m.blog.naver.com/polo1510/220839459158]], <u>[[윤셰프의 정미작소|http://jeongmijakso.com/default/sub3/sub301.php]]</u>,
+[[서울의 식빵 전문 맛집|https://www.huffingtonpost.kr/2017/02/16/story_n_14787414.html]] (이촌동 교토마블), [[푸드 디렉터 김혜준 추천|https://www.timeoutkorea.kr/seoul/ko/things-to-do/%ED%91%B8%EB%93%9C-%EC%BD%98%ED%85%90%EC%B8%A0-%EB%94%94%EB%A0%89%ED%84%B0-%EA%B9%80%ED%98%9C%EC%A4%80]], [[강남 봉은사역 마마스 샌드위치|https://ameblo.jp/hiraokadolu/entry-12331978492.html?frm=theme]]
 |- 
-| 기타
+| 지방
 | [[성심당|https://www.sungsimdangmall.co.kr/Default.asp]], [[이성당|http://www.leesungdang1945.com/]], [[OPS|https://ops.co.kr/]], , [[목포 토킹브레드|https://blog.naver.com/dots9288/222365741149]], [[광주 동명제과|https://www.instagram.com/d.m_bakery_c.m/]], [[경주 아덴카페|https://m.blog.naver.com/mkbin60/221436126096]], [[경주제과|http://www.gjb.kr/?c=1/5]]
+|-
+| 카페
+| [[종로 익선동 동백양과점|https://m.blog.naver.com/PostView.nhn?blogId=young_irang&logNo=221174366527&proxyReferer=https%3A%2F%2Fwww.google.com%2F]], [[분카샤 과일 샌드|https://m.blog.naver.com/PostView.nhn?blogId=cobalt521&logNo=221479869434&proxyReferer=https%3A%2F%2Fwww.google.com%2F]], [[홍대 페이머스 램|http://blog.naver.com/PostView.nhn?blogId=i723766&logNo=220945331026&parentCategoryNo=&categoryNo=55&viewDate=&isShowPopularPosts=true&from=search]], [[장프리고|https://www.instagram.com/explore/locations/582742955257835/jeanfrigo/]],
+[[명동 이니스프리 그린 카페|https://www.instagram.com/explore/locations/408108162889088/innisfree-green-cafe/]],
+[[한국카페순례|https://ameblo.jp/hiraokadolu/theme-10108082736.html]]
 |-
 !colspan="2" | japan
 |-
@@ -95,18 +98,9 @@ nyc-chelsea-market
 = korea =
 
 == seoul ==
-* [[서울의 식빵 전문 맛집|https://www.huffingtonpost.kr/2017/02/16/story_n_14787414.html]]
-** 이촌동 교토마블: 딸기치즈 삼색식빵
-* [[푸드 디렉터 김혜준 추천|https://www.timeoutkorea.kr/seoul/ko/things-to-do/%ED%91%B8%EB%93%9C-%EC%BD%98%ED%85%90%EC%B8%A0-%EB%94%94%EB%A0%89%ED%84%B0-%EA%B9%80%ED%98%9C%EC%A4%80]]
-* [[강남 봉은사역 마마스 샌드위치|https://ameblo.jp/hiraokadolu/entry-12331978492.html?frm=theme]]
 
 == cafe ==
-* [[종로 익선동 동백양과점|https://m.blog.naver.com/PostView.nhn?blogId=young_irang&logNo=221174366527&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]
-* [[분카샤 과일 샌드|https://m.blog.naver.com/PostView.nhn?blogId=cobalt521&logNo=221479869434&proxyReferer=https%3A%2F%2Fwww.google.com%2F]]
-* [[홍대 페이머스 램|http://blog.naver.com/PostView.nhn?blogId=i723766&logNo=220945331026&parentCategoryNo=&categoryNo=55&viewDate=&isShowPopularPosts=true&from=search]]
-* [[장프리고|https://www.instagram.com/explore/locations/582742955257835/jeanfrigo/]]
-* [[명동 이니스프리 그린 카페|https://www.instagram.com/explore/locations/408108162889088/innisfree-green-cafe/]]
-* [[한국카페순례|https://ameblo.jp/hiraokadolu/theme-10108082736.html]]
+
 
 
 = taiwan/hong-kong =
