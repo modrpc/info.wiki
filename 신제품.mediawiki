@@ -1,5 +1,11 @@
 = 제품 = 
 
+== tokyo banana ==
+* <u>[[tokyo-banana|https://www.tokyobanana.jp/language/en/products/28.html]]</u>
+* 내부충전물이 크림도 아니고 앙금도 아님
+* 특유의 맛이 없는 앙금과 크림의 결합?
+* quick solution: 앙금+크림치즈(or생크림or버터크림)
+
 == blueberry muffin ==
 * [[starbucks-style blueberry crumble muffin|https://www.youtube.com/watch?v=MbHY_f6O3vI]]
 * [[paleo/gluten-free|https://cookeatpaleo.com/blueberry-paleo-muffins-recipe/]]
