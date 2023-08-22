@@ -6,7 +6,7 @@
 | [[instructables|http://www.instructables.com]], [[makezine|https://makezine.com]], [[kickstarter|http://www.kickstarter.com]],  [[ucb-iot-course|http://inst.eecs.berkeley.edu/~cs194-5/]]
 |-
 | device-stores
-| [[[[devicemart|https://www.devicemart.co.kr]]
+| [[adafruit|https://www.adafruit.com]], [[devicemart|https://www.devicemart.co.kr]]
 |-
 !colspan="2"| software-platforms
 |-
