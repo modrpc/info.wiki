@@ -1,13 +1,10 @@
-= websites =
+= platforms =
 {| class="wikitable"
 !colspan="2"| websites
 |-
 |  <u>[[internet-of-things-wiki|https://en.wikipedia.org/wiki/internet_of_things]]</u>
 | [[instructables|http://www.instructables.com]], [[makezine|https://makezine.com]], [[kickstarter|http://www.kickstarter.com]],  [[ucb-iot-course|http://inst.eecs.berkeley.edu/~cs194-5/]]
-|}
-
-= platforms =
-{| class="wikitable"
+|-
 !colspan="2"| software-platforms
 |-
 | <u>'''[[PLATFORM-LIST| https://dzone.com/articles/iot-software-platform-comparison]]'''</u>
