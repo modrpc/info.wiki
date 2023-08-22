@@ -32,7 +32,7 @@
 | [[go]], '''[[python]]''', [[lua]], [[erlang/otp/elixir]], [[scala/akka]], [[javascript/node.js]],  [[smlnj/cps]] 
 |-
 | etc
-| [[machine-learning]], [[llvm]], '''[[cuda]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]], [[planter|https://github.com/modrpc/planter/wiki]], <u>[[statistics]]</u>
+| [[machine-learning]], [[llvm]], '''[[cuda]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]], <u>[[statistics]]</u>
 |- 
 !colspan="2" | life
 |-
