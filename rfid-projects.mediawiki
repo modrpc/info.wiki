@@ -36,4 +36,8 @@
 | 
 * [[complete software-defined-rfid-system using gnu radio|https://pdfs.semanticscholar.org/1aaf/a49e502f1658fa93dc60bb77e56726bd790c.pdf]] ([[paper|https://www.researchgate.net/publication/261380671_Complete_software_defined_RFID_system_using_GNU_radio]])
 * [[RFIDler - software-defined-rfid-reader/writer/emulator|https://www.kickstarter.com/projects/1708444109/rfidler-a-software-defined-rfid-reader-writer-emul]]
+|-
+| indoor-location-based-service (ILBS)
+|
+* CSUR16: A Survey on Wireless Indoor Localization from the Device Perspective
 |}
