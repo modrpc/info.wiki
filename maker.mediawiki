@@ -63,7 +63,7 @@ video, microphone
 |-
 | articles
 |
-* [http://readwrite.com/2016/03/21/orchestration-iot-hurdle-sm4/ “Orchestration” next big IoT hurdle, says Google]
+* [http://readwrite.com/2016/03/21/orchestration-iot-hurdle-sm4/ “orchestration” next big IoT hurdle, says Google]
 * [http://www.bloter.net/archives/253119 자바로 IoT 개발시 알아야 할 7가지] -- contains consortium table
 * [http://www.etnews.com/20160405000240?mc=ns_001_00001 현대·기아차,`달리는 고성능 컴퓨터 만든다`...커넥티드카 전략 대공개]
 * '''소프트웨어공학센터 웹진'''
