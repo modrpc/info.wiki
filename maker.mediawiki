@@ -7,8 +7,21 @@
 |-
 | ideas
 | point-cards, 
+|-
+| more-ideas
 |
-
+* trend: 국가간 경계없는 전자상거래
+* ENV = MAP = DICT = Proplist: support (name,value) pair as its main data structure
+* CATEGORY: should support the notion of hierarchy to USERS (not internally)
+* Device discovery/search can be a new blue ocean!
+* distributed interpreter
+* A "XTTP" server which accepts code/continuation: also, reaction is programmed using an interpreted c
+* compare MV vs ALLJOYN LED example (see AJ distribution for led example) alljoyn/core/ajtcl/target/ar
+* create a hash table of "dev:name" key -- no prop/event/func can have same name
+* device addr/status as a "local property" - "one remote device info as one prop"
+* daemon + text program: just like sendmail
+* discovery mechanism - as pub/sub to system event "signed-on/signed-off"
+* market: how about fitbit-like smart-card alternative
 |-
 !colspan="2" | general
 |-
@@ -109,19 +122,3 @@
 
 === ILBS (Indoor Location-Based Service) ===
 * CSUR16: A Survey on Wireless Indoor Localization from the Device Perspective
-
-== More Ideas ==
-* trend: 국가간 경계없는 전자상거래
-* ENV = MAP = DICT = Proplist: support (name,value) pair as its main data structure
-* CATEGORY: should support the notion of hierarchy to USERS (not internally)
-* Device discovery/search can be a new blue ocean!
-* distributed interpreter
-* A "XTTP" server which accepts code/continuation: also, reaction is programmed using an interpreted c
-* compare MV vs ALLJOYN LED example (see AJ distribution for led example) alljoyn/core/ajtcl/target/ar
-* create a hash table of "dev:name" key -- no prop/event/func can have same name
-* device addr/status as a "local property" - "one remote device info as one prop"
-* daemon + text program: just like sendmail
-* discovery mechanism - as pub/sub to system event "signed-on/signed-off"
-* market: how about fitbit-like smart-card alternative
-
-
