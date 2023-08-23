@@ -70,7 +70,7 @@
 
 == macaron ==
 * [[marcella giuli pace|https://www.facebook.com/marcellagiuliapace/photos/?ref=page_internal]]
-[[https://github.com/modrpc/biz/blob/master/data/pics/moon-pics.jpg]]
+[[https://github.com/modrpc/info/blob/master/data/pics/moon-pics.jpg]]
 
 == 브라질 빵데께쥬 ==
 
