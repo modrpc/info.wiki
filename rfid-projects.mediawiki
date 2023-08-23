@@ -1,0 +1,21 @@
+{| class="wikitable" style="text-align: right; color: green;"
+|-
+!colspan="2" | rfid-projects
+|-
+| rfid-mapping-service
+|
+* RFID tag에 대해서, 들어간 정보를 QR code로 mapping하고 이를 main server에 연결시켜, tag가 포함한 특정한 정보를 보여줌
+* 96-bit 는 key로 사용되고, payload는 arbitrary 정보가 된다.
+|-
+| mesh-networking
+* n개의 passive RFID tag
+* 하나의 considerable power를 가진 gateway
+|-
+| printable-rfid-tags
+* there are already [[RFID printers|https://www.zebra.com/us/en/products/printers/rfid.html#mainpar-productseries_7d99]]
+* [[rfid-store|https://www.atlasrfidstore.com]]
+|-
+| wearable-projects
+| wearable-bots (도쿄대-지자이-암스)
+|- 
+|}
