@@ -2,8 +2,10 @@
 !colspan="2" | general
 |-
 | 수입절차
-| [[일반수입절차|https://www.kati.net/board/exportNewsView.do?board_seq=7791&menu_dept2=35&menu_dept3=71]],
-[[선적서류|https://m.blog.naver.com/kjt0917/222244027209]]
+| [[일반수입절차|https://www.kati.net/board/exportNewsView.do?board_seq=7791&menu_dept2=35&menu_dept3=71]]
+|-
+| [[선적서류|https://m.blog.naver.com/kjt0917/222244027209]]
+| 송장(C/I: Commercial Invoice), 선하증권(B/L: Bill of Landing), Packing List(P/L)
 |-
 |}
 
