@@ -10,5 +10,12 @@
 * 선하증권(B/L: Bill of Landing)
 * Packing List(P/L)
 |-
+!colspan="2" | products
+|-
+| taiwan 
+|
+|-
+| thailand
+|
 |}
 
