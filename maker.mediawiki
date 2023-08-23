@@ -2,13 +2,13 @@
 |-
 !colspan="2" | projects
 |-
-| modrpc-project
+| modrpc
 | '''<u>[[modpy]]/[[modgo]]</u>''' ([[todo]], [[mv]])
 |-
-| beacon-project
-| [[beacon]]
+| beacon
+| [[beacon]] [[rfid-projects]]
 |-
-| rfid-projects
+| rfid
 | 
 * rfid-mapping-service
 ** RFID tag에 대해서, 들어간 정보를 QR code로 mapping하고 이를 main server에 연결시켜, tag가 포함한 특정한 정보를 보여줌
