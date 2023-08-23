@@ -20,4 +20,20 @@
 | wearable-projects
 | wearable-bots (도쿄대-지자이-암스)
 |- 
+| rfid-location-service
+|
+* RFID blocking이 가능하다
+* 즉, n개의 RFID tag과 n개의 blocker가 있다면, 이들의 조합으로 2^n 의 다른 정보를 나타낼수 있음
+|-
+| physical-tagging-w-rfid
+|
+* #tag1, #tag2 등의 tagging을 phsical tag로 하는법
+* tag의 주요용도는 검색, filtering (e.g. CCMS에서 tag (e.g. CiRelease)로 filter))
+* 물리적인 filtering?
+* 아니면, 하나의 tag에 "key, value"를 빠르게 쓰고/읽을수 있도록 하는 "SUPER TAG"
+|-
+| sw-defined-rfid (sdr)
+| 
+* [[complete software-defined-rfid-system using gnu radio|https://pdfs.semanticscholar.org/1aaf/a49e502f1658fa93dc60bb77e56726bd790c.pdf]] ([[paper|https://www.researchgate.net/publication/261380671_Complete_software_defined_RFID_system_using_GNU_radio]])
+* [[RFIDler - software-defined-rfid-reader/writer/emulator|https://www.kickstarter.com/projects/1708444109/rfidler-a-software-defined-rfid-reader-writer-emul]]
 |}
