@@ -29,6 +29,7 @@
 | [[pcbway|https://www.pcbway.com/orderonline.aspx]] (pcb-prototyping)
 |-
 | sensors/actuators
+|
 * Accelerometer: Accelerations (change in speed)
 * Capacitance: Human touch
 * Color: Wavelengths of light
