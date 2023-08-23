@@ -1,0 +1,9 @@
+{| class="wikitable"
+!colspan="2" | general
+|-
+| 수입절차
+| [[일반수입절차|https://www.kati.net/board/exportNewsView.do?board_seq=7791&menu_dept2=35&menu_dept3=71]],
+[[선적서류|https://m.blog.naver.com/kjt0917/222244027209]]
+|-
+|}
+
