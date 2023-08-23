@@ -23,7 +23,7 @@
 | [[sched]], [[coroutines]] ([[QuickThreads-Internals|qt]]), '''[[parallel]]''', [[performance]], [[workflow]]
 |-
 | [[embedded-systems]]
-| [[xtensa]], [[arm]], [[embedded-linux]], <u>'''[[IoT|iot-platforms]]'''</u>, <u>[[beacon]]</u>, '''<u>[[modpy]]/[[modgo]]</u>''' ([[todo]], [[mv]]), <u>[[maker]]</u>
+| [[xtensa]], [[arm]], [[embedded-linux]], <u>'''[[IoT|iot-platforms]]'''</u>, <u>[[maker]]</u> ([[beacon]], [[modpy]]) 
 |-
 |  [[soc-design]] 
 |  '''[[digital-systems]]''' , [[systemc]], [[tlm]], [[uvm]], [[systemverilog]], [[deepchip|http://www.deepchip.com/]]
