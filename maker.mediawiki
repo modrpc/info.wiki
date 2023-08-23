@@ -28,25 +28,12 @@
 | makers
 | [[pcbway|https://www.pcbway.com/orderonline.aspx]] (pcb-prototyping)
 |-
-| sensors/actuators
-|
-* Accelerometer: Accelerations (change in speed)
-* Capacitance: Human touch
-* Color: Wavelengths of light
-* Flex: Angular position and changes
-* Force: Physical pressure in an analogue scale
-* Gas: Alcohol, methane, CO2, CO, propane, etc.
-* GSR: Galvanic skin response, typically assoicated with emotional arousal
-* Gyroscope: Rotation
-* Hall effect: Magnetic field
-* Microphone: Sound
-* Motion: Changes in relative distance
-* Photocell: Light
-* Potentiometer: Rotation or linear position on an analog scale
-* Pressure: Air or fluid pressure
-* Pulse: Heartbeat rate
-* Ranging: Distance between objects
-* Rotary encoder: Rotation on a digital scale
+| sensors
+| accelerometer(change-in-speed),  capacitance (human-touch), color (wavelengths-of-light), flex (angular-position-and-changes),  force (physical-pressure-in-an-analogue-scale), gas (alcohol-methane-co2-co-propane-etc), gsr(galvanic-skin-response, typically assoc. with emotional arousal), gyroscope (rotation), hall-effect (magnetic-field), microphone (sound), motion (changes-in-relative-distance), photocell (light), potentiometer (rotation-or-linear-position-on-an-analog-scale)
+pressure (air or fluid pressure),
+pulse (heartbeat-rate),
+ranging (distance-between-objects),
+rotary-encoder (rotation-on-a-digital-scale),
 * Smoke: Airbone particles
 * Stretch: Physical deformation or strain
 * Switch: Physical pressure on a digital scale
