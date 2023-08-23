@@ -3,7 +3,7 @@
 !colspan="2" | projects
 |-
 | modrpc
-| '''<u>[[modpy]]/[[modgo]]</u>''' ([[todo]], [[mv]])
+| '''<u>[[modpy]]</u>''', '''<u>[[modgo]]</u>''' ([[todo]], [[mv]])
 |-
 | beacon
 | [[beacon]] [[rfid-projects]]
