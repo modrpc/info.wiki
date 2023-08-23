@@ -26,6 +26,9 @@
 !colspan="2" | general
 |-
 | makers
+| [[maker.moekoe|https://www.youtube.com/@makermoekoe/videos]]
+|-
+| support-sites
 | [[pcbway|https://www.pcbway.com/orderonline.aspx]] (pcb-prototyping)
 |-
 | sensors
