@@ -8,6 +8,7 @@
 * 96-bit 는 key로 사용되고, payload는 arbitrary 정보가 된다.
 |-
 | mesh-networking
+|
 * n개의 passive RFID tag
 * 하나의 considerable power를 가진 gateway
 |-
