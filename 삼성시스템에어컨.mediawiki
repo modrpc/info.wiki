@@ -1,0 +1,2 @@
+* 챗봇 서버스 신청: [[https://www.samsungsvc.co.kr/new_erms/talk/v2/jsp/view/chatWindow.jsp]]
+* 모델명: AM145NN4DBH1
