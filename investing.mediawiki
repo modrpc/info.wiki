@@ -75,7 +75,7 @@
 |-
 !colspan="2" | 건설/중공업/자동차산업
 |-
-| 건설업
+| [[건설업|https://namu.wiki/w/%EA%B1%B4%EC%84%A4%EC%97%85]]
 |
 |-
 | [[조선업|https://namu.wiki/w/%EC%A1%B0%EC%84%A0%EC%97%85]]
