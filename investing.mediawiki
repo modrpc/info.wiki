@@ -76,8 +76,7 @@
 !colspan="2" | 건설/중공업/자동차산업
 |-
 | [[건설업|https://namu.wiki/w/%EA%B1%B4%EC%84%A4%EC%97%85]]
-| 토목/건축/플랜트, 수주업/MTO (Make to Order), 현금흐름이 좋지 못함, [[부동산PF|부동산 PF
-]]
+| 토목/건축/플랜트, 수주업/MTO (Make to Order), 현금흐름이 좋지 못함, [[부동산PF|https://brunch.co.kr/@hausplanner-cm/215]]
 |-
 | [[조선업|https://namu.wiki/w/%EC%A1%B0%EC%84%A0%EC%97%85]]
 | 사이클산업
