@@ -14,6 +14,8 @@
 |-
 | 통신업
 | SKT/KT/LGU+ 3사과점체제, 이동전화/IPTV/Internet의 세부사업 
+* 통신사 영업이익 = ARPU*이용자수 - 각종비용 (설비투자+주파수경매비+마케팅+etc)
+* ARPU (average revenue per user)
 |-
 | 인터넷서비스업
 |
