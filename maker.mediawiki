@@ -22,17 +22,17 @@
 | <u>'''[[PLATFORM-LIST| https://dzone.com/articles/iot-software-platform-comparison]]'''</u>
 |  [[google-home|https://madeby.google.com/home/]], [[apple-homekit]], [[amazon-echo]], [[weave/brillo]], '''[[amazon-greengrass|https://aws.amazon.com/greengrass]]''', [[android-things| https://developer.android.com/things/index.html]], [[sap-leonardo]], [[home-assistant]],   [[zetta]], [[sitewhere]],  '''[[polymer]]''', '''[[mangos]]''', [[kakao-i|https://docs.kakaoi.ai/]], [[nugu-sdk|https://developers.nugu.co.kr/#/]], [[naver-api|https://api-fin.ncloud-docs.com/docs]]
 |-
-| '''standards/consortium'''
+| standards/consortium
 | [[alljoyn]], [[iotivity]], [[threadgroup|https://www.threadgroup.org]], [[ge-predix|https://www.ge.com/digital/iiot-platform]]
 |-
 |  
 | '''[[meadow]]''', [[mongoose-os]], [[gocircuit]],  '''[[inferno]]''', [[opendof]], [[iic]], [[smartthings]], [[google-nest]], [[zonoff]], [[nogs | http://nogs.cc]], [[blynk | http://www.blynk.cc]], [[tinyos]], [[contiki-os]], [[the-thread-group]], [[ocean-mobius-platform]], '''[[d-bus | https://dbus.freedesktop.org/doc/dbus-tutorial.html]]''', [[alexa-api| https://developer.amazon.com/public/solutions/alexa/alexa-voice-service/content/avs-api-overview]]
 |-
-| '''[[wireless/wired-protocols]]'''
+| [[wireless/wired-protocols]]
 | [[bluetooth]], [[zigbee]], [[wi-fi]], [[zwave]], [[lora]], '''<u>[[nfc]]</u>''', <u>[[auto-id]]</u> ('''[[rfid]]''', [[touch-memory]], [[smart-card]]), [[amazon-sidewalk]], [[wireless-sensor-network]]
 |-
 |-
-| '''communication theory'''
+| communication theory
 | [[modulation|https://en.wikipedia.org/wiki/Modulation]]
 |-
 !colspan="2"| device-platforms
@@ -42,22 +42,22 @@
 |-
 !colspan="2"| cloud-platforms
 |-
-| '''clouds'''
+| clouds
 | [[amazon-aws]], [[microsoft-azure]], '''[[google-app-engine]]''', [[google-pub/sub | https://cloud.google.com/pubsub]]
 |-
-| '''containers'''
+| containers
 | [[linux-containers | linux-containers/docker]], [[coreos | https://en.wikipedia.org/wiki/CoreOS]]
 |-
 | [[deployment-and-orchestration | orchestration]]
 | '''[[kubernetes]]''', [[heat]], [[fleet]], [[maestrong]], [[tosca]]
 |-
-| '''[[microservices]]'''
+| [[microservices]]
 | [[micro-microservices-framework]], [[cloud-native-go]], [[enterprise-javabeans]], [[spring-framework]], [[hibernate]], [[go-kit | http://gokit.io]], [[parse.com]]  
 |-
-| '''[[robots]]''' 
+| [[robots]]
 |'''[[ros]]''', '''[[gobot | https://gobot.io]]''', [[mainflux| https://github.com/mainflux]], '''[[nats | https://github.com/nats-io/go-nats]]''', [[drones]]
 |-
-| '''etc'''
+| etc
 | [[v2v-wiki | https://en.wikipedia.org/wiki/Vehicle-to-vehicle]], [[connected-car|https://en.wikipedia.org/wiki/Connected_car]], 
 [[lsf]] (grid-computing), [[multi-agent-systems]]  [[alternative-internet | https://github.com/mvcode/alternative-internet]], '''[[mongodb]]'''
 |}
