@@ -26,7 +26,7 @@
 !colspan="2" | general
 |-
 | makers
-| [[maker.moekoe|https://www.youtube.com/@makermoekoe/videos]]
+| [[maker.moekoe|https://www.youtube.com/@makermoekoe/videos]], '''<u>[[fun-projects]]</u>'''
 |-
 | support-sites
 | [[pcbway|https://www.pcbway.com/orderonline.aspx]] (pcb-prototyping)
