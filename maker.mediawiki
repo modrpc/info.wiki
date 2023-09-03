@@ -8,7 +8,8 @@
 | beacon
 | <u>[[beacon]]</u>, [[rfid-projects]], [[more-maker-ideas]]
 |- 
-
+| business
+| [[startup]]
 |-
 !colspan="2" | general
 |-
