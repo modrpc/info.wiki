@@ -6,7 +6,7 @@
 | '''<u>[[modpy]]</u>''', '''<u>[[modgo]]</u>''' ([[todo]], [[mv]])
 |-
 | beacon
-| [[beacon]] [[rfid-projects]]
+| <u>[[beacon]]</u>, [[rfid-projects]]
 |- 
 | ideas
 | 
