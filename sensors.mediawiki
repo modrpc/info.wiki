@@ -11,7 +11,8 @@
 * microphone (sound)
 * motion (changes-in-relative-distance)
 * photocell (light)
-* potentiometer (rotation or linear position on-an-analog-scale)
+* <u>potentiometer</u> (rotation or linear position on-an-analog-scale)
+** allows to vary voltage/current by varying resistance
 * pressure (air or fluid pressure)
 * pulse (heartbeat-rate)
 * ranging (distance-between-objects)
