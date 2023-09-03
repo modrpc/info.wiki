@@ -12,24 +12,17 @@
 |-
 !colspan="2" | general
 |-
+| info
+| '''<u>[[sensors]]</u>'''
+|-
 | makers
-| [[maker.moekoe|https://www.youtube.com/@makermoekoe/videos]], '''<u>[[fun-projects]]</u>'''
+| [[maker.moekoe|https://www.youtube.com/@makermoekoe/videos]], <u>[[fun-projects]]</u>
 |-
 | support-sites
 | [[pcbway|https://www.pcbway.com/orderonline.aspx]] (pcb-prototyping)
 |-
 | sensors
-| accelerometer(change-in-speed),  capacitance (human-touch), color (wavelengths-of-light), flex (angular-position-and-changes),  force (physical-pressure-in-an-analogue-scale), gas (alcohol-methane-co2-co-propane-etc), gsr(galvanic-skin-response, typically assoc. with emotional arousal), gyroscope (rotation), hall-effect (magnetic-field), microphone (sound), motion (changes-in-relative-distance), photocell (light), potentiometer (rotation or linear position on-an-analog-scale)
-pressure (air or fluid pressure),
-pulse (heartbeat-rate),
-ranging (distance-between-objects),
-rotary-encoder (rotation-on-a-digital-scale),
-smoke (airbone particles),
-stretch (physical deformation or strain)
-switch (physical pressure on a digital scale),
-tilt (angular attitude),
-thermistor (temperature),
-video, microphone
+| 
 |-
 !colspan="2" | startups
 |-
