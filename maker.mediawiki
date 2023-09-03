@@ -13,9 +13,8 @@
 !colspan="2" | general
 |-
 | info
-| '''<u>[[sensors]]</u>'''
-<u>[[iot-wiki|https://en.wikipedia.org/wiki/internet_of_things]]</u>
-[[instructables|http://www.instructables.com]], [[makezine|https://makezine.com]], [[kickstarter|http://www.kickstarter.com]],  [[ucb-iot-course|http://inst.eecs.berkeley.edu/~cs194-5/]]
+| <u>[[iot-wiki|https://en.wikipedia.org/wiki/internet_of_things]]</u>
+[[instructables|http://www.instructables.com]], [[makezine|https://makezine.com]], [[kickstarter|http://www.kickstarter.com]],  [[ucb-iot-course|http://inst.eecs.berkeley.edu/~cs194-5/]], '''<u>[[sensors]]</u>'''
 |-
 |  stores
 | [[adafruit|https://www.adafruit.com]], [[sparkfun|https://www.sparkfun.com]], [[devicemart|https://www.devicemart.co.kr]], [[eleparts|https://www.eleparts.co.kr/main/index]]
