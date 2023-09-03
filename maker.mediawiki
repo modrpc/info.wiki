@@ -10,15 +10,12 @@
 |-
 !colspan="2" | general
 |-
-| info
+| info/makers
 | '''<u>[[sensors]]</u>''', <u>[[iot-wiki|https://en.wikipedia.org/wiki/internet_of_things]]</u>
 [[instructables|http://www.instructables.com]], [[makezine|https://makezine.com]], [[kickstarter|http://www.kickstarter.com]],  [[ucb-iot-course|http://inst.eecs.berkeley.edu/~cs194-5/]], [[메이커스|https://www.makersmagazine.net/]], [[maker.moekoe|https://www.youtube.com/@makermoekoe/videos]], <u>[[fun-projects]]</u>
 |-
 |  shops
 | [[adafruit|https://www.adafruit.com]], [[sparkfun|https://www.sparkfun.com]], [[devicemart|https://www.devicemart.co.kr]], [[eleparts|https://www.eleparts.co.kr/main/index]], [[pcbway|https://www.pcbway.com/orderonline.aspx]]
-|-
-| makers
-| 
 |-
 !colspan="2"| software-platforms
 |-
