@@ -15,6 +15,9 @@
 | info
 | '''<u>[[sensors]]</u>'''
 |-
+|  stores
+| [[adafruit|https://www.adafruit.com]], [[sparkfun|https://www.sparkfun.com]], [[devicemart|https://www.devicemart.co.kr]], [[eleparts|https://www.eleparts.co.kr/main/index]]
+|-
 | makers
 | [[maker.moekoe|https://www.youtube.com/@makermoekoe/videos]], <u>[[fun-projects]]</u>
 |-
@@ -58,9 +61,6 @@
 |-
 |  <u>[[internet-of-things-wiki|https://en.wikipedia.org/wiki/internet_of_things]]</u>
 | [[instructables|http://www.instructables.com]], [[makezine|https://makezine.com]], [[kickstarter|http://www.kickstarter.com]],  [[ucb-iot-course|http://inst.eecs.berkeley.edu/~cs194-5/]]
-|-
-| device-stores
-| [[adafruit|https://www.adafruit.com]], [[sparkfun|https://www.sparkfun.com]], [[devicemart|https://www.devicemart.co.kr]]
 |-
 !colspan="2"| software-platforms
 |-
