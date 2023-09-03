@@ -25,9 +25,6 @@
 | support-sites
 | [[pcbway|https://www.pcbway.com/orderonline.aspx]] (pcb-prototyping)
 |-
-| sensors
-| 
-|-
 !colspan="2" | startups
 |-
 | govt 
