@@ -16,14 +16,11 @@
 | <u>[[iot-wiki|https://en.wikipedia.org/wiki/internet_of_things]]</u>
 [[instructables|http://www.instructables.com]], [[makezine|https://makezine.com]], [[kickstarter|http://www.kickstarter.com]],  [[ucb-iot-course|http://inst.eecs.berkeley.edu/~cs194-5/]], [[메이커스|https://www.makersmagazine.net/]], '''<u>[[sensors]]</u>'''
 |-
-|  stores
-| [[adafruit|https://www.adafruit.com]], [[sparkfun|https://www.sparkfun.com]], [[devicemart|https://www.devicemart.co.kr]], [[eleparts|https://www.eleparts.co.kr/main/index]]
+|  shops
+| [[adafruit|https://www.adafruit.com]], [[sparkfun|https://www.sparkfun.com]], [[devicemart|https://www.devicemart.co.kr]], [[eleparts|https://www.eleparts.co.kr/main/index]], [[pcbway-prototyping|https://www.pcbway.com/orderonline.aspx]]
 |-
 | makers
 | [[maker.moekoe|https://www.youtube.com/@makermoekoe/videos]], <u>[[fun-projects]]</u>
-|-
-| support-sites
-| [[pcbway|https://www.pcbway.com/orderonline.aspx]] (pcb-prototyping)
 |-
 !colspan="2" | startups
 |-
