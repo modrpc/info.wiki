@@ -30,7 +30,7 @@
 | [[Micro microservices framework|micro-framework]], [[Cloud Native Go|cloud-native-go]], [[Enterprise JavaBeans|enterprise-javabeans]], [[Spring Framework|spring-framework]], [[hibernate]], [[go-kit | http://gokit.io]], [[parse.com]]  
 |-
 | '''message-queues'''
-| [[zeroMQ]], [[mqtt]], [[coap]], [[zigbee]], [[btle]], [[http]], [[kafka-pubsub | https://kafka.apache.org/]], [[queues.io | http://queues.io]], [[disruptor/lmax | https://lmax-exchange.github.io/disruptor/]]
+| [[ZeroMQ]], [[mqtt]], [[coap]], [[zigbee]], [[btle]], [[http]], [[kafka-pubsub | https://kafka.apache.org/]], [[queues.io | http://queues.io]], [[disruptor/lmax | https://lmax-exchange.github.io/disruptor/]]
 |-
 | [[serialization/wire formats| https://en.wikipedia.org/wiki/Comparison_of_data_serialization_formats]]
 | [[Google protocol buffers|google-protocol-buffers]], [[Python pickle/shelve|python-pickle/shelve]], [[json]], '''[[protobuf]]''', [[grpc]]
