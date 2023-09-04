@@ -1,4 +1,4 @@
-= distributed systems =
+
 {| class="wikitable"
 |-
 !colspan="2"| general
