@@ -4,39 +4,39 @@
 !colspan="2"| general
 |-
 | sites
-| '''[[hackingdistributed.com | http://hackingdistributed.com/2013/12/26/introducing-replicant/]]'''
+| <u>[[hackingdistributed.com | http://hackingdistributed.com/2013/12/26/introducing-replicant/]]</u>
 |-
 !colspan="2"| cloud platforms
 |-
 | '''clouds'''
-| '''[[Hadoop]]''', [[Amazon AWS]], [[Microsoft Azure]], '''[[Google App Engine]]''', [[Google Pub/Sub | https://cloud.google.com/pubsub]], '''[[Google TPU|https://cloud.google.com/tpu]]'''
+| '''[[hadoop]]''', [[amazon-aws]], [[microsoft-azure]], '''[[google-app-engine]]''', [[google-pub/sub| https://cloud.google.com/pubsub]], '''[[google -tpu|https://cloud.google.com/tpu]]'''
 |-
-| '''distributed DBs'''
-| '''[[Google Spanner|https://cloud.google.com/blog/topics/perspectives/rethinking-commercial-software-delivery-with-cloud-spanner-and-serverless?utm_source=newsletter&utm_medium=email&utm_campaign=2019-january-gcp-newsletter-en]]'''
+| '''distributed-DBs'''
+| '''[[google-spanner|https://cloud.google.com/blog/topics/perspectives/rethinking-commercial-software-delivery-with-cloud-spanner-and-serverless?utm_source=newsletter&utm_medium=email&utm_campaign=2019-january-gcp-newsletter-en]]'''
 |-
 | '''containers'''
-| [[Linux containers | Linux containers/Docker]], [[CoreOS | https://en.wikipedia.org/wiki/CoreOS]]
+| [[linux-containers | Linux containers/Docker]], [[core-os | https://en.wikipedia.org/wiki/CoreOS]]
 |-
-| [[Deployment and Orchestration | Orchestration]]
-| '''[[Kubernetes]]''', [[Heat]], [[Fleet]], [[MaestroNG]], [[Tosca]]
+| [[deployment/orchestration | Orchestration]]
+| '''[[kubernetes]]''', [[heat]], [[fleet]], [[maestroNG]], [[tosca]]
 |-
 | consensus, leader election 
-| [[Raft]], [[Paxos]], '''[[State Machine Replication | https://en.wikipedia.org/wiki/State_machine_replication]]''': [[OpenReplica | http://openreplica.org/]], [[Virtual Synchrony | https://en.wikipedia.org/wiki/Virtual_synchrony]], '''[[Failure semantics | https://en.wikipedia.org/wiki/Failure_semantics]]'''
+| [[raft]], [[paxos]], '''[[state-machine-replication | https://en.wikipedia.org/wiki/State_machine_replication]]''': [[open-replica | http://openreplica.org/]], [[virtual-synchrony | https://en.wikipedia.org/wiki/Virtual_synchrony]], '''[[failure-semantics | https://en.wikipedia.org/wiki/Failure_semantics]]'''
 |-
-| [[service discovery|https://en.wikipedia.org/wiki/Service_discovery]]
-| [[Netflix Eureka | https://github.com/Netflix/eureka]], [[Consul | https://www.consul.io/]], [[Etcd | https://github.com/coreos/etcd]], [[ZooKeeper | https://zookeeper.apache.org/]], [[DNS]], '''[[mDNS | mDNS (ChromeCast)]]''', '''[[Gossip Protocol]]''', [[Beacon Frames|https://en.wikipedia.org/wiki/Beacon_frame]]
+| [[service-discovery|https://en.wikipedia.org/wiki/Service_discovery]]
+| [[netflix-eureka | https://github.com/Netflix/eureka]], [[consul | https://www.consul.io/]], [[etcd | https://github.com/coreos/etcd]], [[zooKeeper | https://zookeeper.apache.org/]], [[DNS]], '''[[mDNS | mDNS (ChromeCast)]]''', '''[[gossip-protocol]]''', [[beacon-frames|https://en.wikipedia.org/wiki/Beacon_frame]]
 |-
 | '''[[microservices]]'''
-| [[Micro microservices framework]], [[Cloud Native Go]], [[Enterprise JavaBeans]], [[Spring Framework]], [[Hibernate]], [[Go Kit | http://gokit.io]], [[Parse.com]]  
+| [[Micro microservices framework|micro-framework]], [[Cloud Native Go|cloud-native-go]], [[Enterprise JavaBeans|enterprise-javabeans]], [[Spring Framework|spring-framework]], [[hibernate]], [[go-kit | http://gokit.io]], [[parse.com]]  
 |-
-| '''message queues'''
-| [[ZeroMQ]], [[MQTT]], [[CoAP]], [[ZigBee]], [[BTLE]], [[HTTP]], [[Kafka pubsub | https://kafka.apache.org/]], [[queues.io | http://queues.io]], [[Disruptor/LMAX | https://lmax-exchange.github.io/disruptor/]]
+| '''message-queues'''
+| [[zeroMQ]], [[mqtt]], [[coap]], [[zigbee]], [[btle]], [[http]], [[kafka-pubsub | https://kafka.apache.org/]], [[queues.io | http://queues.io]], [[disruptor/lmax | https://lmax-exchange.github.io/disruptor/]]
 |-
 | [[serialization/wire formats| https://en.wikipedia.org/wiki/Comparison_of_data_serialization_formats]]
-| [[Google Protocol Buffers]], [[Python pickle/shelve]], [[JSON]], '''[[Protobuf]]''', [[GRPC]]
+| [[Google protocol buffers|google-protocol-buffers]], [[Python pickle/shelve|python-pickle/shelve]], [[json]], '''[[protobuf]]''', [[grpc]]
 |-
 | '''[[robots]]''' 
-|'''[[ROS]]''', '''[[Gobot | https://gobot.io]]''', [[mainflux| https://github.com/mainflux]], '''[[NATS | https://github.com/nats-io/go-nats]]''', [[Drones]]
+|'''[[ROS]]''', '''[[Gobot | https://gobot.io]]''', [[mainflux| https://github.com/mainflux]], '''[[nats | https://github.com/nats-io/go-nats]]''', [[Drones]]
 |-
 | '''etc'''
 | [[v2v wiki | https://en.wikipedia.org/wiki/Vehicle-to-vehicle]], [[connected car|https://en.wikipedia.org/wiki/Connected_car]], 
