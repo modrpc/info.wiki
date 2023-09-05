@@ -16,13 +16,6 @@
 * 자동화 기술: 계란 자동으로 까는 기계, 기타 등등
 * 어떻게 빵을 신선하게/따뜻하게 유지할수 있는지
 |-
-|}
-
-
-= 🅱️  =
-{| class="wikitable"
-!colspan="2" | bread-general
-|-
 | categories
 | 
 * <u>[[List of Baked Goods|https://en.wikipedia.org/wiki/List_of_baked_goods]]</u>
