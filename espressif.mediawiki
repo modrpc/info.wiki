@@ -29,7 +29,7 @@
 
 = using-esp  =
 * [[esp8266-on-linux|https://warmcat.com/2016/07/22/esp8266-wifi-module-on-linux.html]]
-* [[esp32-toolchain-setup-for-linux-macos|https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/linux-macos-setup.html]]
+* '''<u>[[esp32-toolchain-setup-for-linux-macos|https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/linux-macos-setup.html]]</u>'''
 
 == terminal ==
 * python-terminal:
