@@ -158,7 +158,10 @@ Detected flash size: 1MB
 * API: [http://www.nodemcu.com/docs/]
 * [[eLua | http://www.eluaproject.net/doc/master/en_arch_ltr.html]]
 === MicroPython ===
-* [[MicroPython | https://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/intro.html]]
+* [[micropython | https://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/intro.html]]
+
+=== CircuitPython ===
+* [[circuitpython|https://circuitpython.org/]]
 
 = Devkit =
 * lilygo-t-display-s3: [[https://www.lilygo.cc/products/t-display-s3]]
