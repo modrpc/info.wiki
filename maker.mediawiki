@@ -14,8 +14,8 @@
 | '''<u>[[sensors]]</u>''', <u>[[wiki|https://en.wikipedia.org/wiki/internet_of_things]]</u>, 
 [[instructables|http://www.instructables.com]], [[makezine|https://makezine.com]], [[kickstarter|http://www.kickstarter.com]],  [[ucb-iot-course|http://inst.eecs.berkeley.edu/~cs194-5/]], [[메이커스|https://www.makersmagazine.net/]], [[만들마루|http://mandulmaru.net/]], [[남악메이커스페이스|https://raic.kr/]], [[maker.moekoe|https://www.youtube.com/@makermoekoe/videos]] ([[instructable|https://www.instructables.com/member/moekoe/]]), <u>[[fun-projects]]</u>
 |-
-| howto
-| [[pcb-howto]]
+| howto/tools
+| [[pcb-howto]], [[circuitlab|https://www.circuitlab.com/editor/#?id=7pq5wm&from=homepage]]
 |-
 |  shops
 | [[adafruit|https://www.adafruit.com]], [[sparkfun|https://www.sparkfun.com]], [[robotshop|https://www.robotshop.com/]], [[devicemart|https://www.devicemart.co.kr]], [[eleparts|https://www.eleparts.co.kr/main/index]], [[pcbway|https://www.pcbway.com/orderonline.aspx]]
