@@ -1,1 +1,1 @@
-* CAPA [[pcb 설계|https://blog.capa.ai/post/pcb-%EC%84%A4%EA%B3%84%EB%B2%95]], [[pcb 제조|https://blog.capa.ai/post/%EC%A0%9C%EC%A1%B0-%EA%B8%B8%EC%9E%A1%EC%9D%B4-pcb%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A0%9C%EC%9E%91%ED%95%A0%EA%B9%8C-2]]
+* CAPA: [[pcb 설계|https://blog.capa.ai/post/pcb-%EC%84%A4%EA%B3%84%EB%B2%95]], [[pcb 제조|https://blog.capa.ai/post/%EC%A0%9C%EC%A1%B0-%EA%B8%B8%EC%9E%A1%EC%9D%B4-pcb%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A0%9C%EC%9E%91%ED%95%A0%EA%B9%8C-2]]
