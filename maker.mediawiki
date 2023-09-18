@@ -17,6 +17,9 @@
 | howto/tools
 | [[pcb-howto]], [[circuitlab|https://www.circuitlab.com/editor/#?id=7pq5wm&from=homepage]]
 |-
+| 3d-printers
+| [[thingiverse|https://www.thingiverse.com/]]
+|-
 |  shops
 | [[adafruit|https://www.adafruit.com]], [[sparkfun|https://www.sparkfun.com]], [[robotshop|https://www.robotshop.com/]], [[devicemart|https://www.devicemart.co.kr]], [[eleparts|https://www.eleparts.co.kr/main/index]], [[pcbway|https://www.pcbway.com/orderonline.aspx]]
 |-
