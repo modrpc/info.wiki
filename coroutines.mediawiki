@@ -10,6 +10,7 @@
 ** '''[[original coroutine proposal]]'''
 * internals
 ** <u>[[asyncio internals|https://www.slideshare.net/saghul/asyncio-internals]]</u>
+** [[how async/await works in asyncio|https://tenthousandmeters.com/blog/python-behind-the-scenes-12-how-asyncawait-works-in-python/]]
 * tutorials
 ** [[asyncio for the working programmers|https://hackernoon.com/asyncio-for-the-working-python-developer-5c468e6e2e8e]]
 ** [[asyncio walk-throughs|https://realpython.com/async-io-python/]]
