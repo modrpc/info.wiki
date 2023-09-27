@@ -17,6 +17,10 @@
 |-
 | tls/ssl
 | 
+* generate private key (.key) in golang
+```sh
+  $ openssl genrsa -out server.key 2048
+```
 |-
 !colspan="2" | cryptography
 |-
@@ -29,32 +33,7 @@
 ** <u>authentication</u>: public key verifies that a holder of the paired parivate key sent the message; the sender is 'real'
 ** <u>encryption</u>: only the paired private key holder can decrupt the message encrypted with the public key
 |-
-| hash-funcs
-|
-|-
-!colspan="2" | applications
-|-
-| apps
-|
-* verifying the integrity of files/messages
-* password verification
-* proof-of-work
-* file or data identifier
-* secure-hash-algorithms
-|-
-|}
-
-= TLS/SSL =
-== Practice: Golang ==
-* generate private key (.key)
-```sh
-  $ openssl genrsa -out server.key 2048
-```
-
-= Cryptography =
-== Public-key (asynmmetric) Cryptography ==
-
-== Cryptographic Hash Functions ==
+| crypto-hash-funcs
 * wiki: [[https://en.wikipedia.org/wiki/Cryptographic_hash_function]]
 * special class of hash functions that has certain properties which make it suitable for use in cryptography
 * mathematical algorithm (function) that maps <u>data of arbitrary size</u> into a <u>bit string of fized size (a '''hash''')</u>
@@ -70,3 +49,16 @@
 ** a small change in INPUT message causes large change in OUTPUT digest
 ** infeasible to find two different INPUT messages with the same OUTPUT digest
 
+|
+|-
+!colspan="2" | applications
+|-
+| apps
+|
+* verifying the integrity of files/messages
+* password verification
+* proof-of-work
+* file or data identifier
+* secure-hash-algorithms
+|-
+|}
