@@ -9,6 +9,9 @@
 |-
 | authentication
 |
+* <u>authentication</u>: confirming the truth of an attribute of a single piece of data claimed true by an entity
+** '''identification''': act of stating or indicating a claim purportedly attesting to a person or thing's identity
+**  '''authentication'': the process of actually confirming that '''identity'''
 |-
 !colspan="2" | cryptographic-protocols
 |-
@@ -26,9 +29,6 @@
 
 = Basic Concepts =
 == Authentication ==
-* '''authentication''': confirming the truth of an attribute of a single piece of data claimed true by an entity
-** '''identification''': act of stating or indicating a claim purportedly attesting to a person or thing's identity
-**  '''authentication'': the process of actually confirming that '''identity'''
 
 
 = Cryptographic Protocols =
