@@ -25,13 +25,18 @@
 |-
 | hash-funcs
 |
+|-
+!colspan="2" | applications
+|-
+| apps
+* verifying the integrity of files/messages
+* password verification
+* proof-of-work
+* file or data identifier
+|-
+| secure-hash-algorithms
+|
 |}
-
-= Basic Concepts =
-== Authentication ==
-
-
-= Cryptographic Protocols =
 
 = TLS/SSL =
 == Practice: Golang ==
@@ -65,11 +70,3 @@
 ** a small change in INPUT message causes large change in OUTPUT digest
 ** infeasible to find two different INPUT messages with the same OUTPUT digest
 
-=== Applications ===
-* '''verifying the integrity of files/messages'''
-* '''password verification'''
-* '''proof-of-work'''
-* '''file or data identifier'''
-
-
-=== Secure Hash Algorithms (SHA) ===
