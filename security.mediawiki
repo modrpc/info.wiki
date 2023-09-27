@@ -34,7 +34,8 @@
 ** <u>encryption</u>: only the paired private key holder can decrupt the message encrypted with the public key
 |-
 | crypto-hash-funcs
-* wiki: [[https://en.wikipedia.org/wiki/Cryptographic_hash_function]]
+|
+* [[wiki|https://en.wikipedia.org/wiki/Cryptographic_hash_function]]
 * special class of hash functions that has certain properties which make it suitable for use in cryptography
 * mathematical algorithm (function) that maps <u>data of arbitrary size</u> into a <u>bit string of fized size (a '''hash''')</u>
 * is designed to be a '''one-way function''', that is a function which is infeasible to invert
