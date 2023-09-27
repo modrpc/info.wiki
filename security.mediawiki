@@ -5,15 +5,22 @@
 | info
 | '''[[6.858|https://css.csail.mit.edu/6.858/2019/]]'''
 |-
-!colspan="2" | security
+!colspan="2" | authentication
 |-
 | authentication
 |
 |-
-| cryptographic-protocols
-|
+!colspan="2" | cryptographic-protocols
 |-
-| cryptography
+| tls/ssl
+| 
+|-
+!colspan="2" | cryptography
+|-
+| public-key
+| [[wiki|https://en.wikipedia.org/wiki/Public-key_cryptography]]
+|-
+| hash-funcs
 |
 |}
 
@@ -35,7 +42,6 @@
 
 = Cryptography =
 == Public-key (asynmmetric) Cryptography ==
-* wiki: [[https://en.wikipedia.org/wiki/Public-key_cryptography]
 * any cryptographic system that uses '''pair of keys''': 
 ** public keys: disseminated widely
 ** private keys: known only to the user
