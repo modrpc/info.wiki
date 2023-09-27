@@ -20,8 +20,14 @@
 |-
 !colspan="2" | cryptography
 |-
-| public-key
+| public-key-crypto
 | [[wiki|https://en.wikipedia.org/wiki/Public-key_cryptography]]
+* any cryptographic system that uses '''pair of keys''': 
+** public keys: disseminated widely
+** private keys: known only to the user
+* Two functions
+** <u>authentication</u>: public key verifies that a holder of the paired parivate key sent the message; the sender is 'real'
+** <u>encryption</u>: only the paired private key holder can decrupt the message encrypted with the public key
 |-
 | hash-funcs
 |
@@ -34,9 +40,8 @@
 * password verification
 * proof-of-work
 * file or data identifier
+* secure-hash-algorithms
 |-
-| secure-hash-algorithms
-|
 |}
 
 = TLS/SSL =
@@ -48,12 +53,6 @@
 
 = Cryptography =
 == Public-key (asynmmetric) Cryptography ==
-* any cryptographic system that uses '''pair of keys''': 
-** public keys: disseminated widely
-** private keys: known only to the user
-* Two functions
-** <u>authentication</u>: public key verifies that a holder of the paired parivate key sent the message; the sender is 'real'
-** <u>encryption</u>: only the paired private key holder can decrupt the message encrypted with the public key
 
 == Cryptographic Hash Functions ==
 * wiki: [[https://en.wikipedia.org/wiki/Cryptographic_hash_function]]
