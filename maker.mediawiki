@@ -15,7 +15,7 @@
 [[instructables|http://www.instructables.com]], [[makezine|https://makezine.com]], [[kickstarter|http://www.kickstarter.com]],  [[ucb-iot-course|http://inst.eecs.berkeley.edu/~cs194-5/]], [[메이커스|https://www.makersmagazine.net/]], [[만들마루|http://mandulmaru.net/]], [[남악메이커스페이스|https://raic.kr/]], [[maker.moekoe|https://www.youtube.com/@makermoekoe/videos]] ([[instructable|https://www.instructables.com/member/moekoe/]]), <u>[[fun-projects]]</u>
 |-
 | howto/tools
-| [[pcb-howto]], [[circuitlab|https://www.circuitlab.com/editor/#?id=7pq5wm&from=homepage]]
+| [[pcb-howto]], [[circuitlab|https://www.circuitlab.com/editor/#?id=7pq5wm&from=homepage]], [[circuits|https://www.electrical4u.com/nodes-branches-and-loops-of-a-circuit/]] ([[circuit-elements|https://www.electrical4u.com/active-and-passive-elements-of-electrical-circuit/#google_vignette]]
 |-
 | 3d-printers
 | [[thingiverse|https://www.thingiverse.com/]]
