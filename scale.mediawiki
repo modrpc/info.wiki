@@ -1,12 +1,29 @@
+{| class="wikitable" style="text-align: right; color: green;"
+|-
+!colspan="2"|overview 
+|-
+| sites
+| [[hyperscale|https://www.hyperscale.com]], [[louis-gardner|https://imodeler.com/members/lgardner/]]
+|- 
+| shops
+| [[amazon-authentic-models|https://www.amazon.com/stores/AuthenticModels/page/F893A108-2F5B-4A5D-97F8-3027325193AE?ref_=ast_bln]],
+[[plafactory|https://plafactory.com/]] (alclad-metal-paints),
+[[higgsstore|https://www.higgsstore.com:14045/shop/main/index.php]] (ipp-super-fine-metal-paints)
+|- 
+!colspan="2" | stash
+|-
+| 🎲  '''<u>[[health]]</u>'''
+|  [[music]], [[movies]], [[books]], <u>[[travel]]</u> ([[earth|https://earth.google.com/web/]]), <u>[[languages]]</u>, [[photo]], [[scale]], [[wish]]. <u>[[business]]</u>
+|}
+
+
+
 = aircraft =
 == websites, blogs ==
-* [[hyperscale|https://www.hyperscale.com]]
-* [[louis-gardner|https://imodeler.com/members/lgardner/]]
+* 
 
 == shops ==
-* [[amazon-authentic-models|https://www.amazon.com/stores/AuthenticModels/page/F893A108-2F5B-4A5D-97F8-3027325193AE?ref_=ast_bln]]
-* [[plafactory|https://plafactory.com/]]: alclad-metal-paints
-* [[higgsstore|https://www.higgsstore.com:14045/shop/main/index.php]]: ipp-super-fine-metal-paints
+* 
 
 == us ww2 ==
 * tamiya 1/48 f4u-2 corsair: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30567792?page=11]]
