@@ -10,7 +10,7 @@
 [[plafactory|https://plafactory.com/]] (alclad-metal-paints),
 [[higgsstore|https://www.higgsstore.com:14045/shop/main/index.php]] (ipp-super-fine-metal-paints)
 |- 
-!colspan="2" | works
+!colspan="2" | benchmarks
 |-
 | us-ww2
 |
@@ -31,6 +31,11 @@
 |
 * [[ssoza|http://ssoza.com/index.html]]
 * [[레프리카|https://replicas.co.kr/]]
+|- 
+!colspan="2" | works
+|-
+| tamiya-32-p51
+|
 |- 
 !colspan="2" | stash/aircraft
 |-
