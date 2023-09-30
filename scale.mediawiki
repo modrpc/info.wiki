@@ -10,10 +10,22 @@
 [[plafactory|https://plafactory.com/]] (alclad-metal-paints),
 [[higgsstore|https://www.higgsstore.com:14045/shop/main/index.php]] (ipp-super-fine-metal-paints)
 |- 
-!colspan="2" | stash
+!colspan="2" | stash/aircraft
 |-
-| 🎲  '''<u>[[health]]</u>'''
-|  [[music]], [[movies]], [[books]], <u>[[travel]]</u> ([[earth|https://earth.google.com/web/]]), <u>[[languages]]</u>, [[photo]], [[scale]], [[wish]]. <u>[[business]]</u>
+|🎲  <u>1/32</u>
+|  tamiya-a6m2(1), tamiya-a6m5(1)
+|-
+|🎲  <u>1/48</u>
+|
+* tamiya-spitfire-mk.i-new(2), tamiya-spitfire-mk.i-old(2), tamiya-spitfire-mk.vb(2), tamiya-spitfire-mk.vb-trop(1), tamiya-bf109g-6(2), tamiya-bf-109e-4/7-trop(1), tamiya-fw190a(1), tamiya-a6m3(3), tamiya-a6m5(1), tamiya-f4u-a1(1), tamiya-f4f-4(1), tamiya-p47d-razorback(1), tamiya-p47d-bubbletop(1)
+* hasegawa-bf109g-6(1), hasegawa-bf109f-2(1), hasegawa-hurricane-mk.i(1), hasegawa-hurriance-trop(1), hasegawa-a6m2(1)
+* academy-p-40n(2), academy-a6m2(1), academy-sbd-2(2), academy-sbd-3(2), academy-sbd-5(1), academy-sb2u-3(2), academy-tbm-3(1), academy-b-25b(1), accurate-miniatures-tbf/m(1)
+* hobbyboss-hurricane-mk.i(2), eduard-f6f(1)
+|-
+| 🎲  <u>1/72</u>
+|
+* tamiya-spitfire-mk.i(1), tamiya-spitfire-mk.vb(1), tamiya-bf109e-4/7trop(1), tamiya-bf109g-6(1), tamiya-a6m2(3), tamiya-a6m3(2), tamiya-a6m5(2), tamiya-f4u-1(1), tamiya-f4u-1a(2), tamiya-f16cj-b50(1), tamiya-p47d-bubbletop(1)
+* dragon-f6f-3(2), hasegawa-b-25j(1), fine-molds-a6m2(1), fine-molds-bf109f-4trop(1)
 |}
 
 
@@ -42,13 +54,9 @@
 * [[레프리카|https://replicas.co.kr/]]
 
 == stash ==
-* <u>1/32</u>: 
-** tamiya-a6m2(1), tamiya-a6m5(1)
+* : 
+** 
 * <u>1/48</u>: 
-** tamiya-spitfire-mk.i-new(2), tamiya-spitfire-mk.i-old(2), tamiya-spitfire-mk.vb(2), tamiya-spitfire-mk.vb-trop(1), tamiya-bf109g-6(2), tamiya-bf-109e-4/7-trop(1), tamiya-fw190a(1), tamiya-a6m3(3), tamiya-a6m5(1), tamiya-f4u-a1(1), tamiya-f4f-4(1), tamiya-p47d-razorback(1), tamiya-p47d-bubbletop(1)
-** hasegawa-bf109g-6(1), hasegawa-bf109f-2(1), hasegawa-hurricane-mk.i(1), hasegawa-hurriance-trop(1), hasegawa-a6m2(1)
-** academy-p-40n(2), academy-a6m2(1), academy-sbd-2(2), academy-sbd-3(2), academy-sbd-5(1), academy-sb2u-3(2), academy-tbm-3(1), academy-b-25b(1), accurate-miniatures-tbf/m(1)
-** hobbyboss-hurricane-mk.i(2), eduard-f6f(1)
+*
 * <u>1/72</u>: 
-** tamiya-spitfire-mk.i(1), tamiya-spitfire-mk.vb(1), tamiya-bf109e-4/7trop(1), tamiya-bf109g-6(1), tamiya-a6m2(3), tamiya-a6m3(2), tamiya-a6m5(2), tamiya-f4u-1(1), tamiya-f4u-1a(2), tamiya-f16cj-b50(1), tamiya-p47d-bubbletop(1)
-** dragon-f6f-3(2), hasegawa-b-25j(1), fine-molds-a6m2(1), fine-molds-bf109f-4trop(1)
+*
