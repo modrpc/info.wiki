@@ -40,7 +40,8 @@
 !colspan="2" | stash/aircraft
 |-
 |🎲  <u>1/32</u>
-|  tamiya-a6m2(1), tamiya-a6m5(1)
+|
+* tamiya-a6m2(1), tamiya-a6m5(1)
 |-
 |🎲  <u>1/48</u>
 |
