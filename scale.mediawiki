@@ -35,11 +35,6 @@
 * meng 1/48 f/a-18f vfa-2 bounty hunter: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30569300?search_type=subject&search_key=1%2F48]]
 * hasegawa 1/48 f/a-18f super hornet jolly rogers: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30568887?search_type=subject&search_key=1%2F48]]
 |- 
-!colspan="2" | works
-|-
-| 1/32 tamiya-p51
-|
-|- 
 !colspan="2" | stash/aircraft
 |-
 |🎲  <u>1/32</u>
@@ -64,5 +59,10 @@
 * tamiya-f4u-1(1), tamiya-f4u-1a(2), tamiya-p47d-bubbletop(1)
 * tamiya-f16cj-b50(1)
 * dragon-f6f-3(2), hasegawa-b-25j(1), fine-molds-a6m2(1), fine-molds-bf109f-4trop(1)
+|- 
+!colspan="2" | projects
+|-
+| 1/32 tamiya-p51
+|
 |}
 
