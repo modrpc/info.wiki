@@ -34,7 +34,7 @@
 |- 
 !colspan="2" | works
 |-
-| tamiya-32-p51
+| 1/32 tamiya-p51
 |
 |- 
 !colspan="2" | stash/aircraft
