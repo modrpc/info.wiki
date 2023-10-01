@@ -38,11 +38,11 @@
 |- 
 !colspan="2" | stash/aircraft
 |-
-|🎲  <u>1/32</u>
+|⭕<u>1/32</u>
 |
 * [[tamiya-a6m2|https://www.tamiyausa.com/shop/132-aircraft/mitsubishi-a6m2b-zero-fighter/model-21-zeke/]](1), [[tamiya-a6m5|https://www.tamiyausa.com/shop/132-aircraft/mistubishi-a6m5-zero-fighter/model-52-zeke/]](1)
 |-
-|🎲  <u>1/48</u>
+| ⭕<u>1/48</u>
 |
 * [[tamiya-spitfire-mk.i-new|https://www.tamiyausa.com/shop/148-aircraft/supermarine-spitfire-mki-2/]](2), tamiya-spitfire-mk.i-old(2), tamiya-spitfire-mk.vb(2), tamiya-spitfire-mk.vb-trop(1)
 * tamiya-bf109g-6(2), tamiya-bf-109e-4/7-trop(1), tamiya-fw190a(1)
@@ -52,7 +52,7 @@
 * academy-p-40n(2), academy-a6m2(1), academy-sbd-2(2), academy-sbd-3(2), academy-sbd-5(1), academy-sb2u-3(2), academy-tbm-3(1), academy-b-25b(1), accurate-miniatures-tbf/m(1)
 * hobbyboss-hurricane-mk.i(2), eduard-f6f(1)
 |-
-| 🎲  <u>1/72</u>
+| ⭕<u>1/72</u>
 |
 * tamiya-spitfire-mk.i(1), tamiya-spitfire-mk.vb(1)
 * tamiya-bf109e-4/7trop(1), tamiya-bf109g-6(1)
@@ -65,6 +65,6 @@
 |-
 | 1/32 [[tamiya-p51d|https://www.tamiyausa.com/shop/132-aircraft/north-american-p-51d-mustang-5/none/]]
 |
-* ⭕
+* 
 |}
 
