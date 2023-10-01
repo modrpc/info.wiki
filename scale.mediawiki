@@ -46,7 +46,7 @@
 * [[tamiya-spitfire-mk.i-new|https://www.tamiyausa.com/shop/148-aircraft/supermarine-spitfire-mki-2/]](2), tamiya-spitfire-mk.i-old(2), tamiya-spitfire-mk.vb(2), tamiya-spitfire-mk.vb-trop(1)
 * tamiya-bf109g-6(2), tamiya-bf-109e-4/7-trop(1), tamiya-fw190a(1)
 * tamiya-a6m3(3), tamiya-a6m5(1)
-* tamiya-f4u-a1(1), tamiya-f4f-4(1), tamiya-p47d-razorback(1), tamiya-p47d-bubbletop(1)
+* [[tamiya-f4u-a1|https://www.tamiyausa.com/shop/148-aircraft/vought-f4u-1a-corsair/none/]](1), tamiya-f4f-4(1), tamiya-p47d-razorback(1), tamiya-p47d-bubbletop(1)
 * hasegawa-bf109g-6(1), hasegawa-bf109f-2(1), hasegawa-hurricane-mk.i(1), hasegawa-hurriance-trop(1), hasegawa-a6m2(1)
 * academy-p-40n(2), academy-a6m2(1), academy-sbd-2(2), academy-sbd-3(2), academy-sbd-5(1), academy-sb2u-3(2), academy-tbm-3(1), academy-b-25b(1), accurate-miniatures-tbf/m(1)
 * hobbyboss-hurricane-mk.i(2), eduard-f6f(1)
