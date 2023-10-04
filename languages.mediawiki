@@ -27,6 +27,9 @@
 |-
 | topics
 | [[alpha#1|https://www.youtube.com/watch?v=qknSOsPesi0&t=1s]] ([[alpha#2|https://www.youtube.com/watch?v=PaOVHdpRAK8]])
+|-
+| vocabulary
+| [[numbers|https://www.youtube.com/watch?v=wtoWhTOco9A&list=PLV1-QgpUU7N2d1Cna1cxGfDm_aJh3L-hp]]
 |- 
 !colspan="2"| italian
 |-
