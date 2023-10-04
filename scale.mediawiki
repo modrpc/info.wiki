@@ -3,9 +3,7 @@
 !colspan="2"|overview 
 |-
 | sites
-| 
-* [[hyperscale|https://www.hyperscale.com]]
-* [[louis-gardner|https://imodeler.com/members/lgardner/]]
+| [[mmzone|https://www.mmzone.co.kr]], [[hyperscale|https://www.hyperscale.com]], [[louis-gardner|https://imodeler.com/members/lgardner/]]
 |- 
 | shops
 | 
