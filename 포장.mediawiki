@@ -2,7 +2,7 @@
 !colspan="2" | 구매
 |-
 | 케이스
-| [[장원포장|https://jwpd.co.kr/]], [[새로피엔엘|https://www.saeropnl.com/shop/]], [[경일포장|https://www.kyungilpack.co.kr/]], [[포장119|http://package119.com/]], , [[미투박스|http://www.me2box.com]], [[베이킹스쿨|https://www.bakingschool.co.kr/]], [[경일포장|https://www.kyungilpack.co.kr/]], [[페이퍼맥스|http://papermax.co.kr/index.html]], [[현진제업(셰이크컵)|http://www.hyunjin.co.kr/]], [[유즈팩(샌드위치)|https://smartstore.naver.com/usepack]], <u>[[더봉투|https://xn--9m1b37p2vr.com/shop/]] (미니케익박스)</u>, 
+| [[장원포장|https://jwpd.co.kr/]], [[새로피엔엘|https://www.saeropnl.com/shop/]], [[경일포장|https://www.kyungilpack.co.kr/]], [[포장119|http://package119.com/]], , [[미투박스|http://www.me2box.com]], [[베이킹스쿨|https://www.bakingschool.co.kr/]], [[경일포장|https://www.kyungilpack.co.kr/]], [[페이퍼맥스|http://papermax.co.kr/index.html]], [[유즈팩(샌드위치)|https://smartstore.naver.com/usepack]], <u>[[더봉투|https://xn--9m1b37p2vr.com/shop/]] (미니케익박스)</u>, 
 |-
 | 카페용품
 |  [[냅킨코리아|http://napkinkorea.co.kr/]]
@@ -11,9 +11,13 @@
 | 
 * 12oz 음료컵 주문생산: [[온누리산업|https://onnuricup.co.kr/product/detail.html?product_no=268&cate_no=83&display_group=1]]
 * 12oz 음료컵/뚜껑: [[대흥포장|http://www.pojang.co.kr/shop/shopdetail.html?branduid=655&xcode=014&mcode=001&scode=&type=X&sort=manual&cur_code=014001&GfDT=bW93Vw%3D%3D]]
+* [[현진제업(셰이크컵)|http://www.hyunjin.co.kr/]]: 12oz 생산중단
 |-
 | OPP/택배상자
-| [[박스몰(15x40)|http://www.boxmall.net/]], [[비닐닷컴|https://xn--ij1bycz62bkyq.com/category/opp%EB%B4%89%ED%88%AC%EB%B9%84%EC%A0%91%EC%B0%A9%EC%8B%9D/101/]], [[패키지오션|https://www.packageocean.com/mall/_system/shop/list.php?ca1=1&ca2=7&ca3=307]]
+| 
+* [[박스몰(15x40)|http://www.boxmall.net/]]
+* [[비닐닷컴|https://xn--ij1bycz62bkyq.com/category/opp%EB%B4%89%ED%88%AC%EB%B9%84%EC%A0%91%EC%B0%A9%EC%8B%9D/101/]]
+* [[패키지오션|https://www.packageocean.com/mall/_system/shop/list.php?ca1=1&ca2=7&ca3=307]]
 |- 
 | 인쇄물 
 | [[핑거데이|https://fingerday.co.kr/]]
