@@ -101,7 +101,9 @@ Detected flash size: 1MB
 
 == bpi-leaf-s3 ==
 * download micropython
-  sudo ./esptool.py --chip esp32s3 --port /dev/ttypACM0 --baud 460800 --before=usb_reset --after=no_reset write_flash 0x0 ESP32_GENERIC_S3-20231005-v1.21.0.bin
+  sudo ./esptool.py --chip esp32s3 --port /dev/ttypACM0 --baud 460800
+    --before=usb_reset --after=no_reset write_flash 0x0
+    ESP32_GENERIC_S3-20231005-v1.21.0.bin
 
 = troubleshooting =
 * 파란 LED가 깜빡이는 것은 UART rx/tx 가 일어나고 있다는 것
