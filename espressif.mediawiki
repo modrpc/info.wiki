@@ -35,6 +35,7 @@
 [[loading-code-from-filesystem|https://www.digikey.com/en/maker/projects/micropython-basics-load-files-run-code/fb1fcedaf11e4547943abfdd8ad825ce]],
 <u>[[webrepl|http://micropython.org/webrepl/]]</u>,
 [[ampy-load-save-files|https://learn.adafruit.com/micropython-basics-load-files-and-run-code/overview]]
+* [[esp32-s3-firmware|https://micropython.org/download/ESP32_GENERIC_S3/]]
 |-
 | [[nodemcu|http://www.esp8266.com/wiki/doku.php?id=nodemcu]]
 | [[nodemc- unofficial-faq|http://www.esp8266.com/wiki/doku.php?id=nodemcu-unofficial-faq]], [[api|http://www.nodemcu.com/docs/]], [[eLua|http://www.eluaproject.net/doc/master/en_arch_ltr.html]]
