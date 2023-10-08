@@ -37,6 +37,9 @@
 ** forum: [[https://forum.micropython.org/viewtopic.php?f=15&t=85]]
 ** '''tutorial (great!)''': <u>[[https://github.com/peterhinch/micropython-async/blob/master/TUTORIAL.md]]</u>
 
+= CircuitPython =
+* [[Cooperative Multitasking in CircuitPython with asyncio|https://learn.adafruit.com/cooperative-multitasking-in-circuitpython-with-asyncio]]
+
 = QuickThreads =
 * qt: use version inside SystemC package
 * [file:///C:/Users/cjeong/Documents/Dropbox/Parallel%20Systems/Threads/CONCUR-keppel-quickthreads.pdf David Keppel's TR]

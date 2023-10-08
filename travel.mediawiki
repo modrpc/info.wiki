@@ -8,7 +8,7 @@
 !colspan="2" | japan
 |-
 | general
-| [[나무위키:일본관광|https://namu.wiki/w/%EC%9D%BC%EB%B3%B8/%EA%B4%80%EA%B4%91]],  [[일본 관광 배울점|https://jsksoft.tistory.com/13680]], [[japan-travel|https://www.japan.travel/ko/kr/]], [[호텔온센료칸 예약|https://hotelonsen.com/]],  <u>[[일본에서 한달 살기]]</u>, [[일본 소도시들|https://brunch.co.kr/@expediakr/237]]
+| [[일본관광|https://namu.wiki/w/%EC%9D%BC%EB%B3%B8/%EA%B4%80%EA%B4%91]],  [[일본 관광 배울점|https://jsksoft.tistory.com/13680]], [[japan-travel|https://www.japan.travel/ko/kr/]], [[호텔온센료칸 예약|https://hotelonsen.com/]],  <u>[[일본에서 한달 살기]]</u>, [[일본 소도시들|https://brunch.co.kr/@expediakr/237]]
 |-
 | '''plan'''
 | [[2023_09_japan|2023-09-japan]]
@@ -16,11 +16,11 @@
 | tokyo
 | [[도쿄 숙소|https://uh.dcmys.kr/1129]], [[GoTokyo 교통정보|https://www.gotokyo.org/kr/plan/getting-around/index.html]], 
 [[도쿄 교통 완전정복|https://triple.guide/regions/23c5965b-01ad-486b-a694-a2ced15f245c/articles/d6e6b300-4fd1-4398-8843-7f37a1191039]], 
-[[도쿄 여행 패스 정리|https://uh.dcmys.kr/494]], [[도쿄 라멘 스트리트|https://likejp.com/2334]]
+[[도쿄 여행 패스 정리|https://uh.dcmys.kr/494]], [[도쿄 라멘 스트리트|https://likejp.com/2334]], [[작은 마을/도시|https://www.donga.com/news/Culture/article/all/20231006/121550577/1?ref=main]]
 |-
 | osaka/kyushu
 | [[후쿠오카시|https://namu.wiki/w/%ED%9B%84%EC%BF%A0%EC%98%A4%EC%B9%B4%EC%8B%9C]], 
-[[라멘 스타디움|https://www.google.com/search?q=%EB%9D%BC%EB%A9%98+%EC%8A%A4%ED%83%80%EB%94%94%EC%9B%80&rlz=1C1CHBD_en&oq=%EB%9D%BC%EB%A9%98+%EC%8A%A4%ED%83%80%EB%94%94%EC%9B%80&aqs=chrome..69i57&sourceid=chrome&ie=UTF-8]]
+[[라멘 스타디움|https://www.google.com/search?q=%EB%9D%BC%EB%A9%98+%EC%8A%A4%ED%83%80%EB%94%94%EC%9B%80&rlz=1C1CHBD_en&oq=%EB%9D%BC%EB%A9%98+%EC%8A%A4%ED%83%80%EB%94%94%EC%9B%80&aqs=chrome..69i57&sourceid=chrome&ie=UTF-8]], [[세토내해|https://www.youtube.com/watch?v=T7_eP8KGlJ0&pp=ygUM7IS47Yag64K07ZW0]] ([[Ⓜ️ |https://namu.wiki/w/%EC%84%B8%ED%86%A0%EB%82%B4%ED%95%B4]] [[봄|https://www.youtube.com/watch?v=jOlTmvrwr_w&pp=ygUM7IS47Yag64K07ZW0]] [[여름|https://www.youtube.com/watch?v=9RQHo7riE7g]] [[가을|https://www.youtube.com/watch?v=newJ8UYjWoI]])
 |-
 | hokkaido/etc.
 | 도고온천 (센과 치히로의 모험), [[ginzan onsen|https://www.youtube.com/watch?v=QytjUFgcmWw]], <u>[[the-lake-suit-ko-no-sumika|https://www.youtube.com/watch?v=XK51zTwa7xg]] ([[web|https://www.konosumika.com/en/]])</u>
@@ -28,7 +28,7 @@
 !colspan="2" | taiwan/china
 |-
 | taiwan
-|  지우펀 (센과 치히로의 모험), [[호도협|https://m.blog.naver.com/PostView.nhn?blogId=poet99&logNo=221579524806&navType=tl]]
+|  [[지우펀|https://namu.wiki/w/%EC%A7%80%EC%9A%B0%ED%8E%80]], [[호도협|https://m.blog.naver.com/PostView.nhn?blogId=poet99&logNo=221579524806&navType=tl]]
 |-
 | china
 |-
