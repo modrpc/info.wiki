@@ -33,6 +33,7 @@
 |-
 | sdk
 |
+esp8266_nonos_sdk, esp8266_rtos_sdk
 |-
 | [[circuitpython|https://circuitpython.org/]]
 | 
@@ -42,7 +43,8 @@
 [[micropython-in-esp32|https://docs.micropython.org/en/latest/esp32/tutorial/intro.html]] ([[micropython-in-esp8266|http://docs.micropython.org/en/v1.9.3/esp8266/esp8266/tutorial/intro.html]])
 [[working-with-file-systems|https://docs.micropython.org/en/latest/reference/filesystem.html#esp32]],
 [[loading-code-from-filesystem|https://www.digikey.com/en/maker/projects/micropython-basics-load-files-run-code/fb1fcedaf11e4547943abfdd8ad825ce]],
-<u>[[webrepl|http://micropython.org/webrepl/]]</u>
+<u>[[webrepl|http://micropython.org/webrepl/]]</u>,
+[[ampy-load-save-files|https://learn.adafruit.com/micropython-basics-load-files-and-run-code/overview]]
 |-
 | [[nodemcu|http://www.esp8266.com/wiki/doku.php?id=nodemcu]]
 | [[nodemc- unofficial-faq|http://www.esp8266.com/wiki/doku.php?id=nodemcu-unofficial-faq]], [[api|http://www.nodemcu.com/docs/]], [[eLua|http://www.eluaproject.net/doc/master/en_arch_ltr.html]]
@@ -96,25 +98,11 @@ Device: 4014
 Detected flash size: 1MB
 ```
 |-
-|}
-
-
-== firmwares ==
-=== nodemcu ===
-* lua-based shell
-
-=== micropython ===
-
-=== esp8266_nonos_sdk ===
-=== esp8266_rtos_sdk ===
-
-== ampy ==
-* For loading/saving files to MicroPython
-* [[https://learn.adafruit.com/micropython-basics-load-files-and-run-code/overview]]
-
-== troubleshooting ==
+| troubleshooting
+|
 * 파란 LED가 깜빡이는 것은 UART rx/tx 가 일어나고 있다는 것
 ** 부트 후 계속 깜빡이면 74880 baud로 terminal 연결 (esp8266은 74880으로 boot log를 보냄)
+|}
 
 
 = ESP Software =
