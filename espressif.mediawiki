@@ -52,6 +52,11 @@ esp8266_nonos_sdk, esp8266_rtos_sdk
 | other
 | [[mongoose-os|https://en.wikipedia.org/wiki/Mongoose_OS]] ([[web|https://mongoose-os.com]]), [[risc-v-linux-on-esp32|https://blog.drorgluska.com/2022/07/risc-v-linux-on-esp32.html]]
 |-
+!colspan="2"| boards/devkits
+|-
+| lilygo
+| [[lilygo-t-display-s3|https://www.lilygo.cc/products/t-display-s3]] ([[setup|https://github.com/teastainGit/LilyGO-T-display-S3-setup-and-examples/blob/main/LilyGO%20T-Display-S3%20Setup.txt]], [[github|https://github.com/Xinyuan-LilyGO/T-Display-S3]]), [[lilygo-micropython|https://github.com/Xinyuan-LilyGO/lilygo-micropython]]
+|-
 !colspan="2"| tools
 |-
 | basics
@@ -163,7 +168,3 @@ Detected flash size: 1MB
 == Espressif IoT APP ==
 
 = Devkit =
-* lilygo-t-display-s3: [[https://www.lilygo.cc/products/t-display-s3]]
-** setup: [[https://github.com/teastainGit/LilyGO-T-display-S3-setup-and-examples/blob/main/LilyGO%20T-Display-S3%20Setup.txt]]
-** github: [[https://github.com/Xinyuan-LilyGO/T-Display-S3]]
-* lilygo-micropython: [[https://github.com/Xinyuan-LilyGO/lilygo-micropython]]
