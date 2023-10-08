@@ -17,17 +17,14 @@
 * community: [http://www.esp8266.com]
 ** [[SDK reverse engineering wiki | http://esp8266-re.foogod.com/wiki/Main_Page]]
 |-
-| esp32
-|
-* overview: [http://espressif.com/en/products/hardware/esp32/overview]
-* wiki: [https://en.wikipedia.org/wiki/ESP32]
-* key-features:
-** 240Mhz dual-core LX6 microcontroller w/ 600 DMIPS
-** Wi-Fi/Bluetooth (both classic and BLE)
-** IRAM: 16MB flash (memory-mapped to CPU code space)
-** DRAM: 520KB SRAM
-* esp32.net: [http://esp32.net]
-* '''<u>[[technical reference|https://github.com/modrpc/info/blob/master/docs/esp32-s3-refman.pdf]]</u>'''
+| [[esp32|http://espressif.com/en/products/hardware/esp32/overview]]
+| [[wiki|https://en.wikipedia.org/wiki/ESP32]]
+<u>[[esp32.net|http://esp32.net]]</u>,
+'''<u>[[technical-ref|https://github.com/modrpc/info/blob/master/docs/esp32-s3-refman.pdf]]</u>'''
+* 240Mhz dual-core LX6 microcontroller w/ 600 DMIPS
+* Wi-Fi/Bluetooth (both classic and BLE)
+* IRAM: 16MB flash (memory-mapped to CPU code space)
+* DRAM: 520KB SRAM
 |-
 !colspan="2"| software/firmware
 |-
