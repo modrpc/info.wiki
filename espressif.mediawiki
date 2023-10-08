@@ -31,6 +31,9 @@
 |-
 !colspan="2"| software/firmware
 |-
+| sdk
+| 
+|-
 | micropython
 |
 * micropython-based shell
@@ -38,6 +41,13 @@
 ** [[working-with-file-systems|https://docs.micropython.org/en/latest/reference/filesystem.html#esp32]]
 ** [[loading-code-from-filesystem|https://www.digikey.com/en/maker/projects/micropython-basics-load-files-run-code/fb1fcedaf11e4547943abfdd8ad825ce]]
 * '''WEBREPL''': [[http://micropython.org/webrepl/]]
+|-
+| nodemcu
+|
+* nodemcu: [http://www.esp8266.com/wiki/doku.php?id=nodemcu]
+* [[nodemcu unofficial FAQ | http://www.esp8266.com/wiki/doku.php?id=nodemcu-unofficial-faq]]
+* API: [http://www.nodemcu.com/docs/]
+* [[eLua | http://www.eluaproject.net/doc/master/en_arch_ltr.html]]
 |-
 | other
 | [[mongoose-os|https://en.wikipedia.org/wiki/Mongoose_OS]] ([[web|https://mongoose-os.com]]), [[risc-v-linux-on-esp32|https://blog.drorgluska.com/2022/07/risc-v-linux-on-esp32.html]]
@@ -168,11 +178,6 @@ Detected flash size: 1MB
 == Espressif IoT APP ==
 
 == Other Software ==
-=== NodeMCU ===
-* nodemcu: [http://www.esp8266.com/wiki/doku.php?id=nodemcu]
-* [[nodemcu unofficial FAQ | http://www.esp8266.com/wiki/doku.php?id=nodemcu-unofficial-faq]]
-* API: [http://www.nodemcu.com/docs/]
-* [[eLua | http://www.eluaproject.net/doc/master/en_arch_ltr.html]]
 === MicroPython ===
 * [[micropython | https://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/intro.html]]
 
