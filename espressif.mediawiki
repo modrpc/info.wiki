@@ -164,4 +164,3 @@ Detected flash size: 1MB
 
 == Espressif IoT APP ==
 
-= Devkit =
