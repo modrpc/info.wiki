@@ -3,4 +3,3 @@
 * [[NYT|https://www.nytimes.com/section/business]]
 * [[Barron's|https://www.barrons.com/]]
 * [[MorningStar|https://www.morningstar.com/]] 
-* [[ExtQnt]]
