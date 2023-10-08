@@ -39,18 +39,13 @@
 |-
 | [[micropython|https://www.micropython.org/]]
 |
-* micropython-based shell
-* [[micropython-in-esp32|https://docs.micropython.org/en/latest/esp32/tutorial/intro.html]] ([[micropython-in-esp8266|http://docs.micropython.org/en/v1.9.3/esp8266/esp8266/tutorial/intro.html]])
-** [[working-with-file-systems|https://docs.micropython.org/en/latest/reference/filesystem.html#esp32]]
-** [[loading-code-from-filesystem|https://www.digikey.com/en/maker/projects/micropython-basics-load-files-run-code/fb1fcedaf11e4547943abfdd8ad825ce]]
-* '''WEBREPL''': [[http://micropython.org/webrepl/]]
+[[micropython-in-esp32|https://docs.micropython.org/en/latest/esp32/tutorial/intro.html]] ([[micropython-in-esp8266|http://docs.micropython.org/en/v1.9.3/esp8266/esp8266/tutorial/intro.html]])
+[[working-with-file-systems|https://docs.micropython.org/en/latest/reference/filesystem.html#esp32]],
+[[loading-code-from-filesystem|https://www.digikey.com/en/maker/projects/micropython-basics-load-files-run-code/fb1fcedaf11e4547943abfdd8ad825ce]],
+ <u>[[webrepl|http://micropython.org/webrepl/]]</u>
 |-
-| nodemcu
-|
-* nodemcu: [http://www.esp8266.com/wiki/doku.php?id=nodemcu]
-* [[nodemcu unofficial FAQ | http://www.esp8266.com/wiki/doku.php?id=nodemcu-unofficial-faq]]
-* API: [http://www.nodemcu.com/docs/]
-* [[eLua | http://www.eluaproject.net/doc/master/en_arch_ltr.html]]
+| [[nodemcu|http://www.esp8266.com/wiki/doku.php?id=nodemcu]]
+| [[nodemc- unofficial-faq|http://www.esp8266.com/wiki/doku.php?id=nodemcu-unofficial-faq]], [api|http://www.nodemcu.com/docs/]], [[[eLua|http://www.eluaproject.net/doc/master/en_arch_ltr.html]]
 |-
 | other
 | [[mongoose-os|https://en.wikipedia.org/wiki/Mongoose_OS]] ([[web|https://mongoose-os.com]]), [[risc-v-linux-on-esp32|https://blog.drorgluska.com/2022/07/risc-v-linux-on-esp32.html]]
