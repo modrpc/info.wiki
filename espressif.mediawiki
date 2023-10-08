@@ -7,15 +7,13 @@
 |-
 !colspan="2"| hardware 
 |-
-| esp8299
+| [[esp8299|http://www.esp8266.com]]
 |
-* key-features
-** tensilica Xtensa Diamond Standard 106 micro at 80Mhz (L106)
-** 64KB instruction RAM, 96KB data RAM
-** 1MB built-in flash (some has 4MB)
-* wiki: [https://en.wikipedia.org/wiki/ESP8266]
-* community: [http://www.esp8266.com]
-** [[SDK reverse engineering wiki | http://esp8266-re.foogod.com/wiki/Main_Page]]
+[[wiki|https://en.wikipedia.org/wiki/ESP8266]],
+<u>[[sdk-reverse-engineering|http://esp8266-re.foogod.com/wiki/Main_Page]]</u>
+* tensilica xtensa diamond standard 106 micro at 80mhz (l106)
+* 64kb instruction ram, 96kb data ram
+* 1mb built-in flash (some has 4mb)
 |-
 | [[esp32|http://espressif.com/en/products/hardware/esp32/overview]]
 | [[wiki|https://en.wikipedia.org/wiki/ESP32]],
