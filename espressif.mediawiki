@@ -55,7 +55,10 @@
 | other
 | [[mongoose-os|https://en.wikipedia.org/wiki/Mongoose_OS]] ([[web|https://mongoose-os.com]]), [[risc-v-linux-on-esp32|https://blog.drorgluska.com/2022/07/risc-v-linux-on-esp32.html]]
 |-
-!colspan="2"| tools 
+!colspan="2"| tools
+|-
+| basics
+|  [[esp8266-on-linux|https://warmcat.com/2016/07/22/esp8266-wifi-module-on-linux.html]], <u>[[esp32-toolchain-setup-for-linux|https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/linux-macos-setup.html]]</u>
 |-
 | esptool.py
 |
@@ -89,11 +92,10 @@ Manufacturer: c8
 Device: 4014
 Detected flash size: 1MB
 ```
+|-
 |}
 
 = using-esp  =
-* [[esp8266-on-linux|https://warmcat.com/2016/07/22/esp8266-wifi-module-on-linux.html]]
-* '''<u>[[esp32-toolchain-setup-for-linux-macos|https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/linux-macos-setup.html]]</u>'''
 
 == terminal ==
 * python-terminal:
