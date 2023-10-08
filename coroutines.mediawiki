@@ -38,7 +38,7 @@
 ** '''tutorial (great!)''': <u>[[https://github.com/peterhinch/micropython-async/blob/master/TUTORIAL.md]]</u>
 
 = CircuitPython =
-* [[asyncio-with-circuitpython|https://learn.adafruit.com/cooperative-multitasking-in-circuitpython-with-asyncio]]
+* [[Cooperative Multitasking in CircuitPython with asyncio|https://learn.adafruit.com/cooperative-multitasking-in-circuitpython-with-asyncio]]
 
 = QuickThreads =
 * qt: use version inside SystemC package
