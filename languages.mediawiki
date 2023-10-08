@@ -29,7 +29,7 @@
 | [[alpha#1|https://www.youtube.com/watch?v=qknSOsPesi0&t=1s]] ([[alpha#2|https://www.youtube.com/watch?v=PaOVHdpRAK8]])
 |-
 | vocabulary
-| [[numbers|https://www.youtube.com/watch?v=wtoWhTOco9A&list=PLV1-QgpUU7N2d1Cna1cxGfDm_aJh3L-hp]], [[basic|https://www.youtube.com/watch?v=lDJOEMVf-AI]], [[voca#1|https://www.youtube.com/watch?v=hoxNH9idBYA&list=PLtJL6GKh6j0WGGvMlwbyPnBpGj-2mDIOi]]
+| [[numbers|https://www.youtube.com/watch?v=wtoWhTOco9A&list=PLV1-QgpUU7N2d1Cna1cxGfDm_aJh3L-hp]], [[basic|https://www.youtube.com/watch?v=lDJOEMVf-AI]], <u>[[voca#1|https://www.youtube.com/watch?v=hoxNH9idBYA&list=PLtJL6GKh6j0WGGvMlwbyPnBpGj-2mDIOi]]</u>
 |- 
 !colspan="2"| italian
 |-
@@ -37,7 +37,7 @@
 | [[italianpod101|https://www.youtube.com/@italianpod101]], [[lucrezia|https://www.youtube.com/@lucreziaoddone]], [[valentina|https://www.youtube.com/@ItalianTeacherValentina]] 
 |-
 | topics
-| [[restaurant|https://www.youtube.com/watch?v=RaR8hVFEbjA&list=PLVkEaAAyHQYUkJ85aWAyOH_eV-kREjgP4]], [[voca#1|https://www.youtube.com/watch?v=L_xLEN66z8M&list=PLmoRqMgshPH7Mg-VFuND_4ivJk4nKK--C&index=2]], [[voca#2|https://www.youtube.com/watch?v=qI61sHROnTI&list=PLmoRqMgshPH7Mg-VFuND_4ivJk4nKK--C&index=3]], [[voca#3|https://www.youtube.com/watch?v=pnDbauVW8x4]], [[voca#4|https://www.youtube.com/watch?v=QLrvIwRUyAU]], [[voca#5|https://www.youtube.com/watch?v=EVf1mmqhjFo]], [[voca#6|https://www.youtube.com/watch?v=F1GrDz8ZxDI]], [[voca#7|https://www.youtube.com/watch?v=qDqhie0v9I8]], [[voca#8|https://www.youtube.com/watch?v=H_B0_tmRDdY]], [[voca#9|https://www.youtube.com/watch?v=vx1ytqGMnXs]], [[voca#10|https://www.youtube.com/watch?v=uNvZXdvWryA]], [[voca#11|https://www.youtube.com/watch?v=2Q1ZXjT0m_0]], [[voca#12|https://www.youtube.com/watch?v=wQM6v99hEL4]]
+| [[restaurant|https://www.youtube.com/watch?v=RaR8hVFEbjA&list=PLVkEaAAyHQYUkJ85aWAyOH_eV-kREjgP4]], <u>[[voca#1|https://www.youtube.com/watch?v=L_xLEN66z8M&list=PLmoRqMgshPH7Mg-VFuND_4ivJk4nKK--C&index=2]]</u>
 |-  
 !colspan="2"| spanish
 |-
