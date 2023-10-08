@@ -31,7 +31,6 @@
 |-
 !colspan="2"| software/firmware
 |-
-| 
 | micropython
 |
 * micropython-based shell
