@@ -62,7 +62,7 @@
 |-
 | python-terminal
 |
- <u>[[pyserial|http://pyserial.readthedocs.io/en/latest/shortintro.html]]</u>
+<u>[[pyserial|http://pyserial.readthedocs.io/en/latest/shortintro.html]]</u>
 ```bash
    $ pip install pyserial
    $ python -m serial.tools.list_ports -v
@@ -104,9 +104,6 @@ Detected flash size: 1MB
 |-
 |}
 
-
-== terminal ==
-* python-terminal:
 
 == firmwares ==
 === nodemcu ===
