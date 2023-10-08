@@ -1,9 +1,9 @@
 {| class="wikitable" style="text-align: right; color: green;"
 |-
-!colspan="2"| documentation 
+!colspan="2"| basics 
 |-
 | docs
-| <u>[[esp-documentation|http://espressif.com/en/support/download/documents]]</u>
+| <u>[[esp-documentation|http://espressif.com/en/support/download/documents]]</u>, <u>[[esp32-toolchain-setup-for-linux|https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/linux-macos-setup.html]]</u>, [[esp8266-on-linux|https://warmcat.com/2016/07/22/esp8266-wifi-module-on-linux.html]]
 |-
 !colspan="2"| hardware 
 |-
@@ -51,11 +51,6 @@
 |-
 | banana-pi
 | [[bpi-leaf-s3|https://wiki.banana-pi.org/BPI-Leaf-S3]], <u>use "--baud 460800"</u>
-|-
-!colspan="2"| tools
-|-
-| basics
-|  <u>[[esp32-toolchain-setup-for-linux|https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/linux-macos-setup.html]]</u>, [[esp8266-on-linux|https://warmcat.com/2016/07/22/esp8266-wifi-module-on-linux.html]]
 |}
 
 
