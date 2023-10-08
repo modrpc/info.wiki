@@ -23,6 +23,11 @@
 |  shops
 | [[adafruit|https://www.adafruit.com]], [[sparkfun|https://www.sparkfun.com]], [[robotshop|https://www.robotshop.com/]], [[devicemart|https://www.devicemart.co.kr]], [[eleparts|https://www.eleparts.co.kr/main/index]], [[pcbway|https://www.pcbway.com/orderonline.aspx]]
 |-
+!colspan="2"| device-platforms
+|-
+| <u>'''[[BOARD-LIST|https://www.postscapes.com/internet-of-things-hardware/]]'''</u>
+| '''[[raspberry-pi]]''', <u>'''[[espressif]]'''</u>, [[arduino]], [[artik]], [[node9]], [[intel-edison]], '''[[chip | http://docs.getchip.com/chip.html]]''', [[particle | https://www.particle.io]], [[chromecast]], '''[[mojo]]'''
+|-
 !colspan="2"| software-platforms
 |-
 | <u>'''[[PLATFORM-LIST| https://dzone.com/articles/iot-software-platform-comparison]]'''</u>
@@ -40,11 +45,6 @@
 |-
 | communication theory
 | [[modulation|https://en.wikipedia.org/wiki/Modulation]]
-|-
-!colspan="2"| device-platforms
-|-
-| <u>'''[[BOARD-LIST|https://www.postscapes.com/internet-of-things-hardware/]]'''</u>
-| '''[[raspberry-pi]]''', <u>'''[[espressif]]'''</u>, [[arduino]], [[artik]], [[node9]], [[intel-edison]], '''[[chip | http://docs.getchip.com/chip.html]]''', [[particle | https://www.particle.io]], [[chromecast]], '''[[mojo]]'''
 |-
 !colspan="2"| cloud-platforms
 |-
