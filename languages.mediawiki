@@ -39,6 +39,11 @@
 | topics
 | [[restaurant|https://www.youtube.com/watch?v=RaR8hVFEbjA&list=PLVkEaAAyHQYUkJ85aWAyOH_eV-kREjgP4]], <u>[[voca#1|https://www.youtube.com/watch?v=L_xLEN66z8M&list=PLmoRqMgshPH7Mg-VFuND_4ivJk4nKK--C&index=2]]</u>
 |-  
+!colspan="2"| german
+|-
+| voca
+| [[voca#1|https://www.youtube.com/watch?v=pTrTD81gfSw&pp=ygUSYmFzaWMgZ2VybWFuIHdvcmRz]]
+|-  
 !colspan="2"| spanish
 |-
 | general
