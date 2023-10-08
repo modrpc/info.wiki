@@ -58,7 +58,16 @@
 !colspan="2"| tools
 |-
 | basics
-|  [[esp8266-on-linux|https://warmcat.com/2016/07/22/esp8266-wifi-module-on-linux.html]], <u>[[esp32-toolchain-setup-for-linux|https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/linux-macos-setup.html]]</u>
+|  <u>[[esp32-toolchain-setup-for-linux|https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/linux-macos-setup.html]]</u>, [[esp8266-on-linux|https://warmcat.com/2016/07/22/esp8266-wifi-module-on-linux.html]]
+|-
+| python-terminal
+|
+ <u>[[pyserial|http://pyserial.readthedocs.io/en/latest/shortintro.html]]</u>
+```bash
+   $ pip install pyserial
+   $ python -m serial.tools.list_ports -v
+   $ python -m serial.tools.miniterm /dev/ttyUSB0  
+```
 |-
 | esptool.py
 |
@@ -95,16 +104,9 @@ Detected flash size: 1MB
 |-
 |}
 
-= using-esp  =
 
 == terminal ==
 * python-terminal:
-** '''pyserial''': [http://pyserial.readthedocs.io/en/latest/shortintro.html]
-```bash
-   $ pip install pyserial
-   $ python -m serial.tools.list_ports -v
-   $ python -m serial.tools.miniterm /dev/ttyUSB0  
-```
 
 == firmwares ==
 === nodemcu ===
