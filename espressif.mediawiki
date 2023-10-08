@@ -30,10 +30,10 @@
 esp8266_nonos_sdk, esp8266_rtos_sdk
 |-
 | [[circuitpython|https://circuitpython.org/]]
-| 
+| [[asyncio|https://learn.adafruit.com/cooperative-multitasking-in-circuitpython-with-asyncio]], [[essentials|https://learn.adafruit.com/circuitpython-essentials?view=all]]
 |-
 | [[micropython|https://www.micropython.org/]]
-|
+| [[asyncio|https://docs.micropython.org/en/latest/library/asyncio.html]], 
 [[micropython-in-esp32|https://docs.micropython.org/en/latest/esp32/tutorial/intro.html]] ([[micropython-in-esp8266|http://docs.micropython.org/en/v1.9.3/esp8266/esp8266/tutorial/intro.html]])
 [[working-with-file-systems|https://docs.micropython.org/en/latest/reference/filesystem.html#esp32]],
 [[loading-code-from-filesystem|https://www.digikey.com/en/maker/projects/micropython-basics-load-files-run-code/fb1fcedaf11e4547943abfdd8ad825ce]],
