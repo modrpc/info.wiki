@@ -18,16 +18,12 @@
 | [[esp32|http://espressif.com/en/products/hardware/esp32/overview]]
 | [[wiki|https://en.wikipedia.org/wiki/ESP32]],
 <u>[[esp32.net|http://esp32.net]]</u>,
-'''[[technical-ref|https://github.com/modrpc/info/blob/master/docs/esp32-s3-refman.pdf]]'''
+'''[[techref|https://github.com/modrpc/info/blob/master/docs/esp32-s3-refman.pdf]]'''
 * 240mhz dual-core LX6 microcontroller w/ 600 DMIPS
 * wi-fi/bluetooth (both classic and ble)
 * iram: 16MB flash (memory-mapped to CPU code space), dram: 520KB SRAM
 |-
 !colspan="2"| software/firmware
-|-
-| sdk
-|
-esp8266_nonos_sdk, esp8266_rtos_sdk
 |-
 | [[circuitpython|https://circuitpython.org/]]
 | [[asyncio|https://learn.adafruit.com/cooperative-multitasking-in-circuitpython-with-asyncio]], [[essentials|https://learn.adafruit.com/circuitpython-essentials?view=all]]
@@ -43,8 +39,10 @@ esp8266_nonos_sdk, esp8266_rtos_sdk
 | [[nodemcu|http://www.esp8266.com/wiki/doku.php?id=nodemcu]]
 | [[nodemc- unofficial-faq|http://www.esp8266.com/wiki/doku.php?id=nodemcu-unofficial-faq]], [[api|http://www.nodemcu.com/docs/]], [[eLua|http://www.eluaproject.net/doc/master/en_arch_ltr.html]]
 |-
-| other
-| [[mongoose-os|https://en.wikipedia.org/wiki/Mongoose_OS]] ([[web|https://mongoose-os.com]]), [[risc-v-linux-on-esp32|https://blog.drorgluska.com/2022/07/risc-v-linux-on-esp32.html]]
+| sdk/other
+| esp8266_nonos_sdk, esp8266_rtos_sdk, [[esp-at|https://docs.espressif.com/projects/esp-at/en/latest/esp32/Get_Started/What_is_ESP-AT.html]], <u>[[esp-mesh|https://www.espressif.com/en/products/sdks/esp-wifi-mesh/overview]]</u>, [[esp-touch|https://www.espressif.com/en/products/software/esp-touch/overview]], 
+[[esp-now|https://www.espressif.com/en/solutions/low-power-solutions/esp-now]], [[espressif-iot-app|https://www.espressif.com/en/products/software/espressif%C2%AE-iot-app/overview]],
+[[mongoose-os|https://en.wikipedia.org/wiki/Mongoose_OS]] ([[web|https://mongoose-os.com]]), [[risc-v-linux-on-esp32|https://blog.drorgluska.com/2022/07/risc-v-linux-on-esp32.html]]
 |-
 !colspan="2"| boards/devkits
 |-
@@ -105,62 +103,4 @@ Detected flash size: 1MB
 * 파란 LED가 깜빡이는 것은 UART rx/tx 가 일어나고 있다는 것
 ** 부트 후 계속 깜빡이면 74880 baud로 terminal 연결 (esp8266은 74880으로 boot log를 보냄)
 |}
-
-
-= ESP Software =
-== ESP-SDK ==
-* A bundle of utilities and device-level APIs for ESP8266/ESP32
-* Precompiled libraries and ready-to-compile driver libraries
-* NON-OS version or RTOS version
-** '''NON-OS SDK'''
-*** [[Non-OS SDK API reference| https://github.com/modrpc/info/blob/master/docs/esp8266-non-os-sdk-api.pdf]]
-*** Uses '''timers''' and '''callbacks''' as the main mthoeds for performing functionssuch as nested events and functions triggered by certain conditions.
-*** '''espconn''' interface: add callbacks for network events
-** '''RTOS SDK'''
-*** [[RTOS SDK API reference| https://github.com/modrpc/info/blob/master/docs/esp8266/esp8266-rtos-sdk-api.pdf]]
-*** Based on FreeRTOS -- multi-tasking OS
-**** resource management
-**** recycling operations
-**** execution delays
-**** inter-task messaging and synchronization
-**** supports other task-oriented process design approaches
-*** For networking, users directly use socket interface (no callback) in lwIP API.
-*** cJSON library to make it easy to parse JSON packet
-
-=== SDK Libaries ===
-* '''libairkiss.a''':
-* '''libat.a''':
-* '''libcrypto.a''':
-* '''libdriver.a''':
-* '''libwip.a''', '''libwip_536.a''':
-* '''libmain.a''':
-* '''libmesh.a''':
-* '''libnet80211.a''':
-* '''libphy.a''':
-* '''libpp.a''':
-* '''libpwm.a''':
-* '''libsmartconfig.a''':
-* '''libssl.a''':
-* '''libupgrade.a''':
-* '''libupgrade.a''':
-* '''libwpa.a''', '''libwpa2.a''':
-* '''libwps.a''':
-
-
-
-== ESP-AT ==
-* On top of ESP-SDK has AT processor (with a set of AT commands) to interact with ESP8266/ESP32
-
-== ESP-MESH ==
-* [[Non-OS Mesh API reference| https://github.com/modrpc/info/blob/master/docs/esp8266/esp8266-non-os-mesh-api.pdf]]
-* ESP nodes can establish a network and forward packets. Allows a large number of nodes to connect to the internet without any change to router (typically routers have maximum limit of 32 nodes)
-[[https://github.com/modrpc/info/blob/master/pics/esp-mesh.jpg]]
-
-== ESP-TOUCH ==
-* Implements SmartConfig technology to help connect ESP8266EX-devices to WiFi network through simple configuration on a smartphone
-== ESP-NOW ==
-* Allow devices to communicate without using Wi-Fi. Same 2.4GHz wireless connectivity often used in wireless mice.
-* Pairing between devices needed prior to communication. After pairing is done, connection is persistent, peer-to-peer, no handshake required.
-
-== Espressif IoT APP ==
 
