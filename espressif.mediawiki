@@ -18,13 +18,12 @@
 ** [[SDK reverse engineering wiki | http://esp8266-re.foogod.com/wiki/Main_Page]]
 |-
 | [[esp32|http://espressif.com/en/products/hardware/esp32/overview]]
-| [[wiki|https://en.wikipedia.org/wiki/ESP32]]
+| [[wiki|https://en.wikipedia.org/wiki/ESP32]],
 <u>[[esp32.net|http://esp32.net]]</u>,
-'''<u>[[technical-ref|https://github.com/modrpc/info/blob/master/docs/esp32-s3-refman.pdf]]</u>'''
-* 240Mhz dual-core LX6 microcontroller w/ 600 DMIPS
-* Wi-Fi/Bluetooth (both classic and BLE)
-* IRAM: 16MB flash (memory-mapped to CPU code space)
-* DRAM: 520KB SRAM
+'''[[technical-ref|https://github.com/modrpc/info/blob/master/docs/esp32-s3-refman.pdf]]'''
+* 240mhz dual-core LX6 microcontroller w/ 600 DMIPS
+* wi-fi/bluetooth (both classic and ble)
+* iram: 16MB flash (memory-mapped to CPU code space), dram: 520KB SRAM
 |-
 !colspan="2"| software/firmware
 |-
