@@ -50,7 +50,7 @@
 | [[lilygo-t-display-s3|https://www.lilygo.cc/products/t-display-s3]] ([[setup|https://github.com/teastainGit/LilyGO-T-display-S3-setup-and-examples/blob/main/LilyGO%20T-Display-S3%20Setup.txt]], [[github|https://github.com/Xinyuan-LilyGO/T-Display-S3]]), [[lilygo-micropython|https://github.com/Xinyuan-LilyGO/lilygo-micropython]]
 |-
 | banana-pi
-| [[bpi-leaf-s3|https://wiki.banana-pi.org/BPI-Leaf-S3]], <u>use "--baud 460800"</u>
+| [[bpi-leaf-s3|https://wiki.banana-pi.org/BPI-Leaf-S3]] (<u>use "--baud 460800"</u>)
 |}
 
 
