@@ -59,6 +59,7 @@
 |}
 
 
+= howto =
 == [[pyserial|http://pyserial.readthedocs.io/en/latest/shortintro.html]] ==
 ```bash
    $ pip install pyserial
