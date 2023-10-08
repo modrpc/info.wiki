@@ -104,3 +104,5 @@ Detected flash size: 1MB
 ** 부트 후 계속 깜빡이면 74880 baud로 terminal 연결 (esp8266은 74880으로 boot log를 보냄)
 |}
 
+* bpi-leaf-s3 micropython
+  sudo ./esptool.py --chip esp32s3 --port /dev/ttypACM0 --baud 460800 --before=usb_reset --after=no_reset write_flash 0x0 /tmp/ESP32_GENERIC_S3-20231005-v1.21.0.bin
