@@ -180,13 +180,6 @@ Detected flash size: 1MB
 
 == Espressif IoT APP ==
 
-== Other Software ==
-=== MicroPython ===
-* [[micropython | https://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/intro.html]]
-
-=== CircuitPython ===
-* [[circuitpython|https://circuitpython.org/]]
-
 = Devkit =
 * lilygo-t-display-s3: [[https://www.lilygo.cc/products/t-display-s3]]
 ** setup: [[https://github.com/teastainGit/LilyGO-T-display-S3-setup-and-examples/blob/main/LilyGO%20T-Display-S3%20Setup.txt]]
