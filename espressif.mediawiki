@@ -39,8 +39,8 @@
 | [[nodemcu|http://www.esp8266.com/wiki/doku.php?id=nodemcu]]
 | [[nodemc- unofficial-faq|http://www.esp8266.com/wiki/doku.php?id=nodemcu-unofficial-faq]], [[api|http://www.nodemcu.com/docs/]], [[eLua|http://www.eluaproject.net/doc/master/en_arch_ltr.html]]
 |-
-| sdk/other
-| esp8266_nonos_sdk, esp8266_rtos_sdk, [[esp-at|https://docs.espressif.com/projects/esp-at/en/latest/esp32/Get_Started/What_is_ESP-AT.html]], <u>[[esp-mesh|https://www.espressif.com/en/products/sdks/esp-wifi-mesh/overview]]</u>, [[esp-touch|https://www.espressif.com/en/products/software/esp-touch/overview]], 
+| <u>[[sdk|https://www.espressif.com/en/products/sdks/esp-wifi-mesh/overview]]</u>/other
+| [[esp-at|https://docs.espressif.com/projects/esp-at/en/latest/esp32/Get_Started/What_is_ESP-AT.html]], <u>[[esp-mesh|https://www.espressif.com/en/products/sdks/esp-wifi-mesh/overview]]</u>, [[esp-touch|https://www.espressif.com/en/products/software/esp-touch/overview]], 
 [[esp-now|https://www.espressif.com/en/solutions/low-power-solutions/esp-now]], [[espressif-iot-app|https://www.espressif.com/en/products/software/espressif%C2%AE-iot-app/overview]],
 [[mongoose-os|https://en.wikipedia.org/wiki/Mongoose_OS]] ([[web|https://mongoose-os.com]]), [[risc-v-linux-on-esp32|https://blog.drorgluska.com/2022/07/risc-v-linux-on-esp32.html]]
 |-
