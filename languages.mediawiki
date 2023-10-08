@@ -41,7 +41,7 @@
 |-  
 !colspan="2"| german
 |-
-| voca
+| topics
 | [[voca#1|https://www.youtube.com/watch?v=pTrTD81gfSw&pp=ygUSYmFzaWMgZ2VybWFuIHdvcmRz]]
 |-  
 !colspan="2"| spanish
