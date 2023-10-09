@@ -23,7 +23,7 @@
 * wi-fi/bluetooth (both classic and ble)
 * iram: 16MB flash (memory-mapped to CPU code space), dram: 520KB SRAM
 |-
-!colspan="2"| software/firmware
+!colspan="2"| software/firmware/tools
 |-
 | [[circuitpython|https://circuitpython.org/]]
 | [[asyncio|https://learn.adafruit.com/cooperative-multitasking-in-circuitpython-with-asyncio]], [[essentials|https://learn.adafruit.com/circuitpython-essentials?view=all]]
@@ -44,6 +44,9 @@
 | [[esp-at|https://docs.espressif.com/projects/esp-at/en/latest/esp32/Get_Started/What_is_ESP-AT.html]], <u>[[esp-mesh|https://www.espressif.com/en/products/sdks/esp-wifi-mesh/overview]]</u>, [[esp-touch|https://www.espressif.com/en/products/software/esp-touch/overview]], 
 [[esp-now|https://www.espressif.com/en/solutions/low-power-solutions/esp-now]], [[espressif-iot-app|https://www.espressif.com/en/products/software/espressif%C2%AE-iot-app/overview]],
 [[mongoose-os|https://en.wikipedia.org/wiki/Mongoose_OS]] ([[web|https://mongoose-os.com]]), [[risc-v-linux-on-esp32|https://blog.drorgluska.com/2022/07/risc-v-linux-on-esp32.html]]
+|-
+| tools
+| [[tinyuf2|https://github.com/adafruit/tinyuf2]]
 |-
 !colspan="2"| boards/devkits
 |-
