@@ -12,10 +12,8 @@
 | [[보현쌤과 함께하는 일본어|https://www.youtube.com/@ponyosensei]], [[japanesepod101|https://www.youtube.com/@JapanesePod101]], <u>[[japanese|notes]]</u>
 |-
 | topics
-| [[risa#1|https://www.youtube.com/watch?v=zVPlkDsl5EI]], [[izakaya|https://www.youtube.com/watch?v=fZpxw1BMANM]], [[ramen|https://www.youtube.com/watch?v=woy0a-ZFe14]]
-|-
-| vocabulary
-| [[jlpt-n5|https://www.youtube.com/watch?v=neA7zXsruZQ&list=PLmoRqMgshPH61JRpwZC8CTAlAwbBZCQdk&index=3]]
+| [[voca#1], [[jlpt-n5-voca|https://www.youtube.com/watch?v=neA7zXsruZQ&list=PLmoRqMgshPH61JRpwZC8CTAlAwbBZCQdk&index=3]]
+[[risa#1|https://www.youtube.com/watch?v=zVPlkDsl5EI]], [[izakaya|https://www.youtube.com/watch?v=fZpxw1BMANM]], [[ramen|https://www.youtube.com/watch?v=woy0a-ZFe14]]
 |-
 | books
 | [[일본어단어장|https://www.nexusbook.com/innerFile/book/book_details.asp?bookID=4698]]
