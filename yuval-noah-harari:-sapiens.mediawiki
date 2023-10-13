@@ -1,0 +1,7 @@
+{| class="wikitable" style="text-align: right; color: green;"
+|-
+!colspan="2"| 인지혁명
+|-
+| 별로 중요하지않은 동물
+| 
+|}
