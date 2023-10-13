@@ -6,11 +6,12 @@
 | [[kindle|https://read.amazon.com/kindle-library]], [[ridi|https://select.ridibooks.com/home]], [[yes24|http://www.yes24.com]]
 |-
 | lists
-|
-* [[pulitzer-general-nonfiction-winners|https://en.wikipedia.org/wiki/Pulitzer_Prize_for_General_Nonfiction]]
-* [[노벨연구소 선정 최고의 책|https://namu.wiki/w/%ED%8B%80:%EB%85%B8%EB%B2%A8%EC%97%B0%EA%B5%AC%EC%86%8C%20%EC%84%A0%EC%A0%95%20%EC%97%AD%EB%8C%80%20%EC%B5%9C%EA%B3%A0%EC%9D%98%20%EC%B1%85]]
+| [[pulitzer-general-nonfiction-winners|https://en.wikipedia.org/wiki/Pulitzer_Prize_for_General_Nonfiction]],
+[[노벨연구소 선정 최고의 책|https://namu.wiki/w/%ED%8B%80:%EB%85%B8%EB%B2%A8%EC%97%B0%EA%B5%AC%EC%86%8C%20%EC%84%A0%EC%A0%95%20%EC%97%AD%EB%8C%80%20%EC%B5%9C%EA%B3%A0%EC%9D%98%20%EC%B1%85]]
 |-
-| summary
-| 
-* [[yuval-noah-harari: sapiens]]
+| to-read
+| sapiens
+|-
+| done-read
+|
 |}
