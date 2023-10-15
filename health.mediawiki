@@ -3,7 +3,7 @@
 !colspan="2" | health
 |-
 | info
-| 하안검수술
+| [[서울성모병원 평생건강증진센터|https://www.cmcseoul.or.kr/healthcare/index.do]], 하안검수술
 |-
 | air
 | [[air-pollution-earth|https://www.airvisual.com/earth]], [[earth-nullschool|https://earth.nullschool.net/]]
