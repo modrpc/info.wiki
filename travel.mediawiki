@@ -30,10 +30,15 @@
 | [[北海道|https://namu.wiki/w/%ED%99%8B%EC%B9%B4%EC%9D%B4%EB%8F%84#%EC%A7%80%EB%A6%AC]]/[[東北|https://namu.wiki/w/%EB%8F%84%ED%98%B8%EC%BF%A0]]
 | [[ginzan onsen|https://www.youtube.com/watch?v=QytjUFgcmWw]], <u>[[the-lake-suit-ko-no-sumika|https://www.youtube.com/watch?v=XK51zTwa7xg]] ([[web|https://www.konosumika.com/en/]])</u>
 |-
-!colspan="2" | taiwan/china
+!colspan="2" | taiwan
 |-
-| taiwan
+| general
 |  [[지우펀|https://namu.wiki/w/%EC%A7%80%EC%9A%B0%ED%8E%80]], [[호도협|https://m.blog.naver.com/PostView.nhn?blogId=poet99&logNo=221579524806&navType=tl]]
+|-
+| taipei
+| [[mrt|https://www.metro.taipei]]
+|-
+!colspan="2" | china
 |-
 | china
 |-
