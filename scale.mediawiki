@@ -56,14 +56,23 @@
 * hasegawa-b-25j(1)
 * fine-molds-a6m2(1), fine-molds-bf109f-4trop(1)
 * eduard-mig-15
-|- 
+|-  
+!colspan="2" | stash/afv
+|-
+|⭕<u>1/35</u>
+|
+* [[rfm-tiger-initial-5001u|http://www.ryefield-model.com/thread-722-2.html]](1)
+|-
+|⭕<u>1/48</u>
+|
+|-
 !colspan="2" | projects
 |-
 | aircrafts
 |
 |-
-| tanks 
-| [[rfm-tiger-5001u]]
+| afv
+| [[rfm-tiger-initial-5001u]]
 |-
 * 
 |}
