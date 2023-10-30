@@ -24,15 +24,13 @@
 |-
 | Day#1
 |
-* 11:20a KIX 도착
-* 1:00p 점심식사
-* 3:00p JR특급하루카: 간사이국제공항 -> 교토역 (1시간반 소요)
-* 호텔 체크인: kyoto-century-hotel
+* 11:00a TPE 도착
+* 2:00p 호텔 체크인
 |-
 | Day#2
 |
 *
-* hotel: kyoto-century-hotel
+* 
 |-
 | Day#3
 |
