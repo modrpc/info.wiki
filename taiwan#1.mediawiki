@@ -7,7 +7,8 @@
 |-
 | flight
 | 
-* 
+* ICN->TPE: KE185 9:00a-11:00a
+* TEP->ICN: KE186 12:25p-3:50p
 |-
 | hotel
 | [[new-world-hotel|https://www.expedia.co.kr/trips/egti-2BZ-Q0D-8QYL/details/MDBhMjZjNTItYTYwYy02YzJiLTk3ZWMtMTE1ZGNhYzViNTcyO2NjYzVlMzJmLWM5ZDQtNDYzOS05MzZiLWU1MDhlMzIwYmI1NV8w]] ([[google-map|https://www.google.com/maps/place/New+World+Hotel/@25.0409488,121.4996894,17z/data=!3m1!4b1!4m9!3m8!1s0x3442a9082486e27f:0xe06f3bd71b80ece1!5m2!4m1!1i2!8m2!3d25.040944!4d121.504555!16s%2Fg%2F1tq6b60c?entry=ttu]])
