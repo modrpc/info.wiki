@@ -18,7 +18,7 @@
 | 
 * basics: 여권, backpack, toiletry-bag, 우산, 비옷, 슬리퍼
 * gadgets: ipad-mini, minix-adapter
-* setup: 환전, 데이터로밍, 포켓와이파이 
+* setup: 환전, 데이터로밍, 포켓와이파이
 |-
 !colspan="2"| schedule
 |-
@@ -38,6 +38,9 @@
 |-
 | Day#3
 |
+* 9:00a 호텔출발
+* 10:30a TPE 도착
+* 12:25p TPE 출발
 |-
 !colspan="2"| attractions
 |-
