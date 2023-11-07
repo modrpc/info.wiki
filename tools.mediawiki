@@ -1,3 +1,6 @@
+= Microsoft Windows =
+* ctrl-shift-esc: open '''task manager'''
+
 = Coding Skills =
 == C/C++ ==
 * Eric Raymond: [[The lost art of C structure packing|http://www.catb.org/esr/structure-packing]]
