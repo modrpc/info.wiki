@@ -1,5 +1,6 @@
 = Microsoft Windows =
 * ctrl-shift-esc: open '''task manager'''
+* windows-x: pops up system menu
 
 = Coding Skills =
 == C/C++ ==
