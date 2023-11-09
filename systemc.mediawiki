@@ -42,8 +42,7 @@
 
 = Scheduling =
 * See SystemC LRM for details.
-* The scheduler can execute a spawned or unspawned process instance as a consequence of one of the
-following four causes, and these alone:
+* The scheduler can execute a spawned or unspawned process instance as a consequence of one of the following four causes, and these alone:
 ** In response to the process instance having been made runnable during the '''initialization phase'''
 ** In response to a call to function '''sc_spawn''' during simulation
 ** In response to the '''occurrence of an event''' to which the process instance is sensitive
