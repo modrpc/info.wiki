@@ -177,6 +177,9 @@
 
 
 = Protocols =
+== I2C ==
+* [[wiki|https://en.wikipedia.org/wiki/I%C2%B2C]]
+
 == SPI ==
 === Basics ===
 * SPI connection
