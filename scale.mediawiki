@@ -62,7 +62,7 @@
 |⭕<u>1/35</u>
 | 
 * [[dragon-tiger-initial-6328|http://www.dragon-models.com/d-m-item.asp?pid=DRA6328]](1)
-* [[rfm-tiger-initial-5001u|http://www.ryefield-model.com/thread-722-2.html]](1), [[rfm-m4a3e8-5028|http://www.ryefield-model.com/thread-736-2.html]](1)
+* [[rfm-m4a3e8-5028|http://www.ryefield-model.com/thread-736-2.html]](1)
 * [[afvclub-m16-mgmc|https://www.hobbyfan.com.tw/index.php/Home/Product/detail/id/1811.html]](1)
 |-
 |⭕<u>1/48</u>
@@ -77,7 +77,7 @@
 |
 |-
 | afv
-| [[rfm-tiger-initial-5001u]]
+| [[rfm-tiger-initial-5001u|http://www.ryefield-model.com/thread-722-2.html]]
 |-
 * 
 |}
