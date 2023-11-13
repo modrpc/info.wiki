@@ -78,7 +78,7 @@
 !colspan="2" | projects
 |-
 | aircrafts
-|
+| academy-p40n, academy-sbd-2
 |-
 | afv
 | [[rfm-tiger-initial-5001u|http://www.ryefield-model.com/thread-722-2.html]]
