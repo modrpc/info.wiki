@@ -1,5 +1,12 @@
 {| class="wikitable" style="text-align: right; color: green;"
 |-
+!colspan="2" | findings
+|-
+| food
+| 
+* 닝샤야시장: 모찌빙수(모찌 속 흑임자꿀)
+* 송산문창원구: 지하1층 딤섬카페 (lava-custard/lava-taro)
+|-
 !colspan="2" | overview
 |-
 | date
