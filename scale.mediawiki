@@ -35,7 +35,7 @@
 |-
 | ⭕<u>1/48</u>
 |
-* [[tamiya-spitfire-mk.i-new|https://www.tamiyausa.com/shop/148-aircraft/supermarine-spitfire-mki-2/]](2), tamiya-spitfire-mk.i-old(2), [[tamiya-spitfire-mk.vb|https://www.tamiyausa.com/shop/148-aircraft/supermarine-spitfire-mkvb/none/]](2), tamiya-spitfire-mk.vb-trop(1)
+* [[tamiya-spitfire-mk.i-new|https://www.tamiyausa.com/shop/148-aircraft/supermarine-spitfire-mki-2/]](3), tamiya-spitfire-mk.i-old(2), [[tamiya-spitfire-mk.vb|https://www.tamiyausa.com/shop/148-aircraft/supermarine-spitfire-mkvb/none/]](2), tamiya-spitfire-mk.vb-trop(1)
 * [[tamiya-bf109g-6|https://www.tamiyausa.com/shop/148-aircraft/messerschmitt-bf-109-g-6/none/]](2), [[tamiya-bf-109e-4/7-trop|https://www.tamiyausa.com/shop/148-aircraft/messerschmitt-bf109e-47-trop/none/]](1), [[tamiya-fw190a3|https://www.tamiyausa.com/shop/148-aircraft/fw190-a-3-focke-wulf/none/]](1)
 * [[tamiya-a6m3|https://www.tamiyausa.com/shop/148-aircraft/mitsubishi-a6m33a-zeke/none/]](3), [[tamiya-a6m5|https://www.tamiyausa.com/shop/148-aircraft/mitsubishi-a6m55a-zero/fighter-zeke/]](1)
 * [[tamiya-f4u-1/2-birdcage|https://www.tamiyausa.com/shop/148-aircraft/f4u-12-bird-cage-corsair/chance-vought/]](1), [[tamiya-f4u-a1|https://www.tamiyausa.com/shop/148-aircraft/vought-f4u-1a-corsair/none/]](1), [[tamiya-f4u-1d|https://www.tamiyausa.com/shop/148-aircraft/vought-f4u-1d-corsair-2/wmoto-tug/]](1), [[tamiya-f4f-4|https://www.tamiyausa.com/shop/148-aircraft/grumman-f4f-4-wildcat/none/]](1), tamiya-p47d-razorback(1), [[tamiya-p47d-bubbletop|https://www.tamiyausa.com/shop/148-aircraft/p-47d-thunderbolt-bubbletop/none/]](1), [[tamiya-p51d-8th|https://www.tamiyausa.com/shop/148-aircraft/north-american-p-51d-mustang/8th-air-force/]](1)
@@ -44,6 +44,7 @@
 * hobbyboss-hurricane-mk.i(2), eduard-f6f(1)
 * [[tamiya-f-16c-block25/32|https://www.tamiyausa.com/shop/148-aircraft/lockeed-f-16c-block-2532/fighting-falcon-ang/]](1)
 * hobbyboss-a6e-intruder(1)
+* hasegawa-a4m-skyhawk(1)
 |-
 | ⭕<u>1/72</u>
 |
@@ -62,9 +63,9 @@
 |⭕<u>1/35</u>
 | 
 *[[tamiya-panzer4f|https://www.tamiyausa.com/shop/135-military-miniature/german-panzer-iv-ausff/motorcycle-set-north-africa/]](1), [[tamiya-panzer4g|https://www.tamiyausa.com/shop/135-military-miniature/german-tank-panzer-iv-ausfg/none/]](1), [[tamiya-m4a3e8-korean-war|https://www.tamiyausa.com/shop/135-military-miniature/us-medium-tank-m4a3e8-sherman-2/easy-eight-european-theater/]](1)
-* [[tamiya-challenger2|https://www.tamiyausa.com/shop/135-military-miniature/british-mbt-challenger-2/desertised/]](1)
+* [[tamiya-challenger2|https://www.tamiyausa.com/shop/135-military-miniature/british-mbt-challenger-2/desertised/]](1), tamiya-m1a1/2-iraqi-freedom(1)
 * [[dragon-tiger-initial-6328|http://www.dragon-models.com/d-m-item.asp?pid=DRA6328]](1)
-* [[rfm-m4a3e8-5028|http://www.ryefield-model.com/thread-736-2.html]](1), [[rfm-abrams-m1a1/a2-full-interior|http://www.ryefield-model.com/thread-724-2.html]](1)
+* [[rfm-m4a3e8-5028|http://www.ryefield-model.com/thread-736-2.html]](1), [[rfm-abrams-m1a1/a2-full-interior|http://www.ryefield-model.com/thread-724-2.html]](1), rfm-panzer4j(1)
 * [[afvclub-m16-mgmc|https://www.hobbyfan.com.tw/index.php/Home/Product/detail/id/1811.html]](1)
 |-
 |⭕<u>1/48</u>
