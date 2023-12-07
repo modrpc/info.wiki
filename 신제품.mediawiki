@@ -116,7 +116,7 @@
 * 와사비
 
 = 케이크 =
-[[https://github.com/modrpc/info/blob/master/data/pics/christmas-cakes-2023.jpg]]
+[[https://github.com/modrpc/info/blob/master/pics/christmas-cakes-2023.jpg]]
 
 == 빙수/아이스바 ==
 * Ice Popsicle: Google 검색해서 아이디어 얻을것
