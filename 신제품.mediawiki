@@ -115,6 +115,9 @@
 *** Allspice, Anise, Caraway, Cardamom, Cinnamon, Mace, Poppy seeds, etc.
 * 와사비
 
+= 케이크 =
+[[https://github.com/modrpc/info/blob/master/data/pics/christmas-cakes-2023.jpg]]
+
 == 빙수/아이스바 ==
 * Ice Popsicle: Google 검색해서 아이디어 얻을것
 ** 나무 막대에 인두로 "로고" 넣을것: <u>'''popsicle stick logo'''로 구글검색</u>
