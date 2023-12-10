@@ -1,0 +1,13 @@
+{| class="wikitable"
+!colspan="2" | 생산
+|-
+| R&D
+| 
+|-
+!colspan="2" | 판매
+|-
+| 포장
+|
+|-
+|}
+
