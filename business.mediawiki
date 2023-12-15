@@ -5,7 +5,7 @@
 | [[정부24|https://www.gov.kr/portal/main]], [[프랜차이징]], [[사업자등록|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2444&cntntsId=7777]], [[영업신고|https://www.mokpo.go.kr/www/civil_complaint/general_complaint/civil_manual?idx=441170&search_type=title&search_word=%EC%98%81%EC%97%85%EC%8B%A0%EA%B3%A0&mode=view]], '''[[법인전환]]''', [[기술보증보험|https://www.kibo.or.kr/index.do]], [[law]], [[mokpo]]. <u>[[todo-2024]]</u>
 |-
 | 총무/시설
-| [[todo]], [[식품위생법|https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95]], [[HACCP|https://www.haccp.or.kr/]], [[식품저널|http://www.foodnews.co.kr/]], <u>[[제조공장]]</u>, [[SK매직렌탈|https://www.skmagic.com/mypage/indexMyPage]], [[세스코|https://www.cescomall.co.kr/newmain]], [[kt-router|http://172.30.1.254:8899/login/login]], [[삼성시스템에어컨]]
+| [[atodo]], [[식품위생법|https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95]], [[HACCP|https://www.haccp.or.kr/]], [[식품저널|http://www.foodnews.co.kr/]], <u>[[제조공장]]</u>, [[SK매직렌탈|https://www.skmagic.com/mypage/indexMyPage]], [[세스코|https://www.cescomall.co.kr/newmain]], [[kt-router|http://172.30.1.254:8899/login/login]], [[삼성시스템에어컨]]
 |-
 | 인사/고용
 | [[고용노동부|http://www.moel.go.kr/index.do]] ([[직업훈련포탈|https://www.hrd.go.kr/hrdp/ma/pmmao/indexNew.do]]), [[워크넷|https://www.work.go.kr/]], [[알바천국|http://www.alba.co.kr/]], [[중소기업확인서 발급|https://sminfo.mss.go.kr/]] 
