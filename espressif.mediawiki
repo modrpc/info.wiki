@@ -62,6 +62,7 @@
 == [[pyserial|http://pyserial.readthedocs.io/en/latest/shortintro.html]] ==
 ```bash
    $ pip install pyserial
+
    $ python -m serial.tools.list_ports -v
 
      /dev/ttyACM0        
