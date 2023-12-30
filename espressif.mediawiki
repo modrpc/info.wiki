@@ -63,6 +63,11 @@
 ```bash
    $ pip install pyserial
    $ python -m serial.tools.list_ports -v
+
+     /dev/ttyACM0        
+       desc: Espressif Device - Espressif CDC Device
+       hwid: USB VID:PID=303A:4001 SER=123456 LOCATION=3-1:1.0
+
    $ python -m serial.tools.miniterm /dev/ttyUSB0  
 ```
 == esptool.py ==
