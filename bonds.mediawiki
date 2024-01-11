@@ -7,7 +7,7 @@
 |-
 !colspan="2" | basics
 |-
-| interest rates
+| rates
 | [[예금상품금리비교|https://portal.kfb.or.kr/compare/receiving_deposit_3.php]]
 |-
 | yields
