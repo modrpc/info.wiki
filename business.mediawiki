@@ -1,30 +1,30 @@
 {| class="wikitable"
 !colspan="2" | mgmt
 |-
-| 총무/기초
+| 총무
 | [[정부24|https://www.gov.kr/portal/main]], [[프랜차이징]], [[사업자등록|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2444&cntntsId=7777]], [[영업신고|https://www.mokpo.go.kr/www/civil_complaint/general_complaint/civil_manual?idx=441170&search_type=title&search_word=%EC%98%81%EC%97%85%EC%8B%A0%EA%B3%A0&mode=view]], '''[[법인전환]]''', [[기술보증보험|https://www.kibo.or.kr/index.do]], [[law]], [[mokpo]]. <u>[[todo-2024|todo]]</u>, [[languages]]
 |-
-| 총무/시설
+| 시설
 | [[식품위생법|https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95]], [[HACCP|https://www.haccp.or.kr/]], [[식품저널|http://www.foodnews.co.kr/]], <u>[[제조공장]]</u>, [[SK매직렌탈|https://www.skmagic.com/mypage/indexMyPage]], [[세스코|https://www.cescomall.co.kr/newmain]], [[kt-router|http://172.30.1.254:8899/login/login]], [[삼성시스템에어컨]]
 |-
-| 인사/고용
+| 고용
 | [[고용노동부|http://www.moel.go.kr/index.do]] ([[직업훈련포탈|https://www.hrd.go.kr/hrdp/ma/pmmao/indexNew.do]]), [[워크넷|https://www.work.go.kr/]], [[알바천국|http://www.alba.co.kr/]], [[중소기업확인서 발급|https://sminfo.mss.go.kr/]] 
 |-
-| 인사/급여
+| 급여
 | [[급여계산기|https://www.nodong.or.kr/AnnuaIncomeCal]], [[연차계산|https://www.nodong.or.kr/AnnuaVacationCal]], [[통상임금|https://www.nodong.kr/common_wage_cal?gclid=Cj0KCQjw98ujBhCgARIsAD7QeAigMzPqA5lKz-cFoHZvL_bZz0w4AjRDAhYPhZX9q6qAs9Ut20Sl1qQaAiZEEALw_wcB]], [[농협 퇴직연금|https://ibz.nonghyup.com/]], 4대보험 ([[국민연금공단|https://minwon.nps.or.kr/jsppage/minwon.jsp?MD=login2]], [[4대보험고지내역|https://www.nhis.or.kr/]], [[4대사회보험정보연계센터 (취득/상실/이직확인서 민원)|https://www.4insure.or.kr/ins4/ptl/Main.do]])
 |-
-| 회계/세금
+| 세금
 | [[홈택스|http://www.hometax.go.kr]]. '''[[국세청|https://www.nts.go.kr/]]''' (<u>[[세금정보|https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2224&cntntsId=7664]]</u>), [[납세자연맹|http://www.koreatax.org/tax/index.php3]], [[세무일정]], [[여신금융협회|https://www.cardsales.or.kr/]]
 |-
-| 회계/지원
+| 지원
 | [[고용장려금|https://www.ei.go.kr/ei/eih/cm/hm/main.do]], [[내일채움공제|https://www.sbcplan.or.kr/intro.do]] ([[청년내일채움공제 프로세스|https://m.blog.naver.com/injulsan17/222601645943]]), [[기업지원사업|https://www.bizinfo.go.kr/see/seea/selectSEEA100.do]], [[고향사랑답례품|https://ilovegohyang.go.kr/seller]] (id:mokpo18)
 |-
 !colspan="2" |  r&d/products
 |-
-| 개발/정보 
+| 개발
 | <u>[[benchmarking]]</u>, <u>[[신제품]]</u>, [[제과제빵]] ([[troubleshooting|http://bakery-net.co.kr/2015/consulting/%EC%A0%9C%EA%B3%BC%EC%A0%90%20%EB%AC%B8%EC%A0%9C%20%ED%95%B4%EA%B2%B0%20%EB%B0%A9%EC%95%88.html#3.%20%EC%83%9D%EC%82%B0%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%A0%84%ED%99%98%EC%9C%BC%EB%A1%9C%20%EC%A0%9C%ED%92%88%EB%A0%A5%EC%9D%84%20%EA%B0%95%ED%99%94%ED%95%9C%EB%8B%A4.]])
 |-
-| 재료/소스
+| 재료
 | <u>[[농수산물수입]]</u>, [[비노브레드(유제품)|https://www.beanobread.com/]], [[그린팜/허브|http://grfarm.co.kr/index.html]], [[소스비법]], [[파르마코리아|https://parmakorea.co.kr/index/view/36848]], [[아이푸드넷|http://www.ifoodnetmall.com/main/index.php]], [[v-thai(양파튀김)|https://www.v-thaifood.co.th/]], [[삼정향료|https://www.samjungflavor.co.kr/]], [[다국적식자재|https://www.hani.co.kr/arti/economy/consumer/907034.html?_fr=mt3]]  
 |-
 !colspan="2" | marketing/sales/operations
