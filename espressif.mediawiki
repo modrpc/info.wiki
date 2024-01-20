@@ -105,6 +105,8 @@ Detected flash size: 1MB
 ```
 
 == bpi-leaf-s3 ==
+* [[wiki|https://bpi-steam.com/Leaf_S3_doc/en/]]
+
 === micropython installation (bin file) ===
 * set firmware download mode:
 ** disconnect the board; press boot-button; connect the board w/ USB; unpressw boot-button 
