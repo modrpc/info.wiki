@@ -46,7 +46,7 @@
 [[mongoose-os|https://en.wikipedia.org/wiki/Mongoose_OS]] ([[web|https://mongoose-os.com]]), [[risc-v-linux-on-esp32|https://blog.drorgluska.com/2022/07/risc-v-linux-on-esp32.html]]
 |-
 | tools
-| [[tinyuf2|https://github.com/adafruit/tinyuf2]]
+| [[tinyuf2|https://github.com/adafruit/tinyuf2]], [[pyserial|https://pyserial.readthedocs.io/en/latest/shortintro.html]]
 |-
 !colspan="2"| boards/devkits
 |-
