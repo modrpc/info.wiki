@@ -105,8 +105,11 @@ Detected flash size: 1MB
 ```
 
 == bpi-leaf-s3 ==
+=== who to download micropython (boin) ===
+* set firmware download mode:
+** disconnect the board; press boot-button; connect the board w/ USB; unpressw boot-button 
 * download micropython
-  sudo ./esptool.py --chip esp32s3 --port /dev/ttypACM0 --baud 460800
+  sudo micropython -m esptool --chip esp32s3 --port /dev/ttypACM0 --baud 460800
     --before=usb_reset --after=no_reset write_flash 0x0
     ESP32_GENERIC_S3-20231005-v1.21.0.bin
 
