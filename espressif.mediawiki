@@ -108,6 +108,8 @@ Detected flash size: 1MB
 === who to download micropython (boin) ===
 * set firmware download mode:
 ** disconnect the board; press boot-button; connect the board w/ USB; unpressw boot-button 
+* erase flash
+  sudo micropython -m esptool --chip esp32s3 --port /dev/ttypACM0 --baud 460800 erase_flash
 * download micropython
   sudo micropython -m esptool --chip esp32s3 --port /dev/ttypACM0 --baud 460800
     --before=usb_reset --after=no_reset write_flash 0x0
