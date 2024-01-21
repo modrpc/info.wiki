@@ -1,5 +1,5 @@
 # ModPy
-ModPy is a Python library, based on [asyncio](https://docs.python.org/3/library/asyncio.html), which facilitates programming of autonomous nodes in distributed environments. Creating a service function in a node is as simple as adding a Python decorator <code>@modpy.func</code>. As an example,  
+ModPy is a Python library, based on [asyncio](https://docs.python.org/3/library/asyncio.html), which facilitates programming of autonomous nodes in distributed environments. A service function is one which can be <i>called</i> from either locally or from a remote node. Creating a service function in a node is as simple as adding a Python decorator <code>@modpy.func</code>. As an example,  
 ```python
   @modpy.func
   def sayhello(name):
