@@ -81,7 +81,7 @@
 |-
 | lilygo t7-s3
 | 
-* [[web:https://www.lilygo.cc/products/t7-s3]]
+* [[web|https://www.lilygo.cc/products/t7-s3]]
 |}
 
 
@@ -133,10 +133,6 @@ Detected flash size: 1MB
 
 == esptool.js ==
 * [[https://espressif.github.io/esptool-js/]]
-
-== bpi-leaf-s3 ==
-
-== wemos esp-wroom-32 ==
 
 == troubleshooting ==
 * 파란 LED가 깜빡이는 것은 UART rx/tx 가 일어나고 있다는 것
