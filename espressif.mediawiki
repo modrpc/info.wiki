@@ -104,6 +104,9 @@ Device: 4014
 Detected flash size: 1MB
 ```
 
+== esptool.js ==
+* [[https://espressif.github.io/esptool-js/]]
+
 == bpi-leaf-s3 ==
 * [[wiki|https://bpi-steam.com/Leaf_S3_doc/en/]]
 
