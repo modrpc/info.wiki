@@ -57,11 +57,6 @@
 | 
 * [[bpi-leaf-s3|https://wiki.banana-pi.org/BPI-Leaf-S3]] (<u>use "--baud 460800"</u>)
 * [[wiki|https://bpi-steam.com/Leaf_S3_doc/en/]]
-* download micropython
-  sudo ./esptool.py --chip esp32s3 --port /dev/ttypACM0 --baud 460800
-    --before=usb_reset --after=no_reset write_flash 0x0
-    ESP32_GENERIC_S3-20231005-v1.21.0.bin
-
 * micropython installation (bin file)
 ** set firmware download mode:
 *** disconnect the board; press boot-button; connect the board w/ USB; unpressw boot-button 
