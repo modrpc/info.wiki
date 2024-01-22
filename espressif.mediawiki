@@ -125,6 +125,9 @@ Detected flash size: 1MB
 * [[https://www.wia.io/things/wemos-esp-wroom-32]]
 * setup: [[https://medium.com/@wiaio/set-up-your-wemos-esp-wroom-32-and-post-an-event-to-wia-be1033a7eba1]]
 
+== lilygo t7-s3 ==
+* [[https://www.lilygo.cc/products/t7-s3]]
+
 == troubleshooting ==
 * 파란 LED가 깜빡이는 것은 UART rx/tx 가 일어나고 있다는 것
 ** 부트 후 계속 깜빡이면 74880 baud로 terminal 연결 (esp8266은 74880으로 boot log를 보냄)
