@@ -68,8 +68,7 @@
 |-
 | wemos
 |
-* wemos esp-wroom-32
-** [[web|https://www.wia.io/things/wemos-esp-wroom-32]]
+* [[wemos-esp-wroom-32|https://www.wia.io/things/wemos-esp-wroom-32]]
 ** [[setup|https://medium.com/@wiaio/set-up-your-wemos-esp-wroom-32-and-post-an-event-to-wia-be1033a7eba1]]
 |-
 | lilygo t7-s3
