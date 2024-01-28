@@ -4,9 +4,6 @@
 |-
 | general
 | [[windows-spotlight|https://windows10spotlight.com/]], [[김포공항주차|https://blog.naver.com/minimi_colin/223101332444]]
-|-
-| seoul
-| [[서울재즈|https://secretseoul.com/jazz-bar-seoul/]]
 |- 
 !colspan="2" | japan
 |-
@@ -83,14 +80,9 @@
 | [[드라이브명소|http://www.gasengi.com/main/board.php?bo_table=humor04&wr_id=758751]] 
 |-
 | seoul
-| [[라멘맛집|https://www.mangoplate.com/top_lists/3793_ramen_japanese]], [[강남 산토카|https://blog.naver.com/mh418/221676059677]]
+| [[라멘맛집|https://www.mangoplate.com/top_lists/3793_ramen_japanese]], [[강남 산토카|https://blog.naver.com/mh418/221676059677]], [[서울재즈|https://secretseoul.com/jazz-bar-seoul/]]
 |-
 | 전라도
 | [[밤하늘 은하수명소|http://gasengi.com/main/board.php?bo_table=travel&wr_id=2477]], [[목포요트마리나|http://www.mokpo-marina.com/]], [[수상레저종합정보|https://imsm.kcg.go.kr/WRMS/]], 순천만정원, 도갑사
 |-
-!colspan="2"| gear
-|-
-| overseas
-| '''osprey-stratos-34l''', eagle-creek-shoe-bag (oluKai-sandal), eagle-creek-clean/dirty-pack (Underwear/Socks),  eagle-creek-toiletry-kit (
-marvis-toothpaste, tweezerman, soap, gillette-razor, oral-b-toothbrush, small-perfume, squadron-sanding-stick, laundry-bags (clean-bags)
 |}
