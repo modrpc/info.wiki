@@ -5,4 +5,6 @@
 | general
 | [[Côte d'Azur|https://namu.wiki/w/%EC%BD%94%ED%8A%B8%EB%8B%A4%EC%A5%90%EB%A5%B4]]
 |- 
+| car-rental
+| [[sixt|https://www.sixt.co.kr]]
 |}
