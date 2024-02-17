@@ -1,1 +1,14 @@
-[[road-to-sky|https://japantravel.navitime.com/en/area/jp/spot/02301-1503645/]]
+{| class="wikitable" style="text-align: right; color: green;"
+|- 
+!colspan="2" | general
+|-
+| to-visit
+|
+* 오타루
+* [[road-to-sky|https://japantravel.navitime.com/en/area/jp/spot/02301-1503645/]]
+|-
+| to-eat
+|
+* 삿포로
+* 오타루
+|}
