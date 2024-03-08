@@ -40,9 +40,13 @@
 | taipei
 | [[mrt|https://www.metro.taipei]] ([[kr|https://m.metro.taipei/kr/]])
 |-
-!colspan="2" | china
+!colspan="2" | china/asia
 |-
 | china
+|
+|-
+| thailand
+| [[koh-phi-phi|https://www.youtube.com/watch?v=Sq8dJPtxbBQ]]
 |-
 !colspan="2"|europe
 |-
