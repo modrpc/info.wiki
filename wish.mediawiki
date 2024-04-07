@@ -1,4 +1,15 @@
 {| class="wikitable"
+!colspan="2" | bucketlist
+|-
+| 2024 (55)
+|
+|-
+| 2025 (56)
+|
+|-
+| 2026 (57)
+|
+|-
 !colspan="2" | wishlist
 |-
 | watches
