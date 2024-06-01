@@ -12,7 +12,8 @@
 !colspan="2"| reading 
 |-
 | to-read
-| [[sapiens]]
+| 
+* [[sapiens]]
 |-
 | done-read
 | 
