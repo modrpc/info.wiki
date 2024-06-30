@@ -1,3 +1,8 @@
 = 도구 사용법 =
 == 드릴 ==
 * [[드릴비트의 규격과 종류|https://cafe.daum.net/hanok.com/J7Ys/73?q=%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84%20%EB%B9%84%ED%8A%B8%20%EC%A2%85%EB%A5%98]]
+
+= 전기 =
+* [[천장에서 상시선 찾는법|https://blog.naver.com/PostView.naver?blogId=kjnam100&logNo=223073654642]]
+* [[LED 조명의 일반적인 문제 29가지|https://www.ledyilighting.com/ko/common-problems-with-led-lighting/]]
+* [[전등 전기 결선방법|https://m.blog.naver.com/qhdrltk1709/221482051504]]
