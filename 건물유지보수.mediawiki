@@ -4,6 +4,6 @@
 
 = 전기 =
 * [[LED 조명의 일반적인 문제 29가지|https://www.ledyilighting.com/ko/common-problems-with-led-lighting/]]
-* [[가정용 전기 기초: 활선과 상시선|https://blog.naver.com/kjnam100/223071683335]]
+* [[가정용 전기 기초: 활선과 중성선|https://blog.naver.com/kjnam100/223071683335]]
 * [[천장에서 상시선 찾는법|https://blog.naver.com/PostView.naver?blogId=kjnam100&logNo=223073654642]]
 * [[전등 전기 결선방법|https://m.blog.naver.com/qhdrltk1709/221482051504]]
