@@ -11,7 +11,9 @@
 |-
 | statistic
 | 
-* mean(평균): 하나의 숫자로 모든 데이터를 대표 (산술평균, 기하평균, 제곱평균, 조화평균)
+* mean(평균): 하나의 숫자로 모든 데이터를 대표 (산술평균, 기하평균, 제곱평균, 조화평균)\
+** 데이타 간에 상관관계가 없는 경우, 산술평균이 사용
+** 데이타들이 sequence내의 two consecutive value의 ratio인 경우 (e.g.성장률), 기하평균 사용
 * variance(분산): 
 * standard-deviation(표준편차)
 |- 
