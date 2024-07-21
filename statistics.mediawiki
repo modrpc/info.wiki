@@ -5,7 +5,9 @@
 | general
 | 
 * frequency-table,  histogram
-* statistic(통계량): 숫자 하나로 특징을 대표
+* statistic(통계량): <u>숫자 하나</u>로 특징을 대표
+** 데이터로 나열되어 있는 많은 숫자를 어떤 기준으로 정리해서 의미있는 정보만을 추출
+** 대신 데이터 내의 수치들 자체는 잃어버린다
 |-
 | statistic
 | 
