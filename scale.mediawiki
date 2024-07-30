@@ -48,7 +48,7 @@
 * hasegawa-bf109g-6(1), hasegawa-bf109f-2(1), hasegawa-p40n(1), hasegawa-hurricane-mk.i(1), hasegawa-hurriance-trop(1), hasegawa-a6m2(1)
 * academy-p-40n(2), academy-a6m2(1), academy-sbd-2(1), academy-sbd-3(2), academy-sbd-5(1), academy-sb2u-3(2), academy-tbm-3(1), academy-b-25b(1), accurate-miniatures-tbf/m(1)
 * hobbyboss-hurricane-mk.i(2), eduard-f6f(1)
-* [[tamiya-f-16c-block25/32|https://www.tamiyausa.com/shop/148-aircraft/lockeed-f-16c-block-2532/fighting-falcon-ang/]](1), [[tamiya-f4b-phantom-2|https://www.tamiyausa.com/shop/148-aircraft/mcdonnell-f-4b-phantom-ii/none/]](1)
+* [[tamiya-f-16c-block25/32|https://www.tamiyausa.com/shop/148-aircraft/lockeed-f-16c-block-2532/fighting-falcon-ang/]](1), (1)
 * hobbyboss-a6e-intruder(1)
 * hasegawa-a4m-skyhawk(1)
 |-
@@ -58,7 +58,7 @@
 * tamiya-bf109e-3(1), [[tamiya-bf109e-4/7trop|https://www.tamiyausa.com/shop/172-aircraft/172-messerschmitt-bf109-e-47/trop/]](1), [[tamiya-bf109g-6|https://www.tamiyausa.com/shop/172-aircraft/172-messerschmitt-bf109-g-6/none/]](1), [[tamiya-fw190a-3|https://www.tamiyausa.com/shop/172-aircraft/172-focke-wolf-190-a-3/none/]](1)
 * [[tamiya-a6m2|https://www.tamiyausa.com/shop/172-aircraft/172-a6m2b-zero-fighter-zeke/w8-marking-options/]](3), [[tamiya-a6m3|https://www.tamiyausa.com/shop/172-aircraft/172-mitsubishi-a6m3-hamp/zero-fighter-model-32/]](2), [[tamiya-a6m5|https://www.tamiyausa.com/shop/172-aircraft/172-mitsubishi-a6m5-zeke/zero-fighter/]](2)
 * tamiya-f4u-1(1), [[tamiya-f4u-1a|https://www.tamiyausa.com/shop/172-aircraft/172-vought-f4u-1a-corsair/none/]](3), tamiya-p47d-bubbletop(1), tamiya-p47d-razorback(1)
-* [[tamiya-f16cj-b50|https://www.tamiyausa.com/shop/172-aircraft/172-f-16-cj-fighting-falcon-2/block-50-wfull-equipment/]](1)  
+* [[tamiya-f16cj-b50|https://www.tamiyausa.com/shop/172-aircraft/172-f-16-cj-fighting-falcon-2/block-50-wfull-equipment/]](1)
 * dragon-f6f-3(2)
 * hasegawa-b-25j(1)
 * fine-molds-a6m2(1), fine-molds-bf109f-4trop(1)
@@ -89,6 +89,7 @@
 * academy-p40n
 * academy-sbd-2
 * tamiya-a6m3
+* [[tamiya-f4b-phantom-2|https://www.tamiyausa.com/shop/148-aircraft/mcdonnell-f-4b-phantom-ii/none/]]
 |-
 | afv
 | 
