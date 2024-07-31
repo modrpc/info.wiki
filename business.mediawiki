@@ -23,7 +23,7 @@
 !colspan="2" |  r&d/products
 |-
 | 개발
-| '''[[benchmarking]]''', <u>[[신제품]]</u>, [[제과제빵]] ([[troubleshooting|http://bakery-net.co.kr/2015/consulting/%EC%A0%9C%EA%B3%BC%EC%A0%90%20%EB%AC%B8%EC%A0%9C%20%ED%95%B4%EA%B2%B0%20%EB%B0%A9%EC%95%88.html#3.%20%EC%83%9D%EC%82%B0%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%A0%84%ED%99%98%EC%9C%BC%EB%A1%9C%20%EC%A0%9C%ED%92%88%EB%A0%A5%EC%9D%84%20%EA%B0%95%ED%99%94%ED%95%9C%EB%8B%A4.]])
+| <u>[[benchmarking]]</u>, <u>[[신제품]]</u>, [[제과제빵]] ([[troubleshooting|http://bakery-net.co.kr/2015/consulting/%EC%A0%9C%EA%B3%BC%EC%A0%90%20%EB%AC%B8%EC%A0%9C%20%ED%95%B4%EA%B2%B0%20%EB%B0%A9%EC%95%88.html#3.%20%EC%83%9D%EC%82%B0%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%A0%84%ED%99%98%EC%9C%BC%EB%A1%9C%20%EC%A0%9C%ED%92%88%EB%A0%A5%EC%9D%84%20%EA%B0%95%ED%99%94%ED%95%9C%EB%8B%A4.]])
 |-
 | 재료
 | [[농수산물수입]], [[비노브레드(유제품)|https://www.beanobread.com/]], [[그린팜/허브|http://grfarm.co.kr/index.html]], [[소스비법]], [[파르마코리아|https://parmakorea.co.kr/index/view/36848]], [[아이푸드넷|http://www.ifoodnetmall.com/main/index.php]], [[v-thai(양파튀김)|https://www.v-thaifood.co.th/]], [[삼정향료|https://www.samjungflavor.co.kr/]], [[다국적식자재|https://www.hani.co.kr/arti/economy/consumer/907034.html?_fr=mt3]]  
