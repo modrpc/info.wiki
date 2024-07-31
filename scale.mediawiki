@@ -36,8 +36,9 @@
 |-
 |⭕<u>1/32</u>
 |
-* [[tamiya-a6m2|https://www.tamiyausa.com/shop/132-aircraft/mitsubishi-a6m2b-zero-fighter/model-21-zeke/]](2), [[tamiya-a6m5|https://www.tamiyausa.com/shop/132-aircraft/mistubishi-a6m5-zero-fighter/model-52-zeke/]](1)
+* [[tamiya-a6m2|https://www.tamiyausa.com/shop/132-aircraft/mitsubishi-a6m2b-zero-fighter/model-21-zeke/]](1), [[tamiya-a6m5|https://www.tamiyausa.com/shop/132-aircraft/mistubishi-a6m5-zero-fighter/model-52-zeke/]](1)
 * [[hasegawa-bf109f-4-trop|http://www.hasegawa-model.co.jp/product_g/st31/]](1)
+* [[tamiya-f4b-phantom-2|https://www.tamiyausa.com/shop/148-aircraft/mcdonnell-f-4b-phantom-ii/none/]](1)
 |-
 | ⭕<u>1/48</u>
 |
@@ -89,7 +90,7 @@
 * academy-p40n
 * academy-sbd-2
 * tamiya-a6m3
-* [[tamiya-f4b-phantom-2|https://www.tamiyausa.com/shop/148-aircraft/mcdonnell-f-4b-phantom-ii/none/]]
+* [[tamiya-a6m2|https://www.tamiyausa.com/shop/132-aircraft/mitsubishi-a6m2b-zero-fighter/model-21-zeke/]]
 |-
 | afv
 | 
