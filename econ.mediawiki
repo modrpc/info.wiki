@@ -10,6 +10,9 @@
 | 일본 11개 지표
 |  
 |-
+| etc
+| [[BDI (baltic-dry-index)|https://www.investing.com/indices/baltic-dry]]
+|-
 !colspan="2" | 경제사이클
 |-
 | a 
