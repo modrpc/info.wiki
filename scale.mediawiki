@@ -55,13 +55,11 @@
 | aircrafts
 | 
 * academy-a6m2, academy-p40n, academy-sbd-2, tamiya-a6m3
-* [[tamiya-a6m2|https://www.tamiyausa.com/shop/132-aircraft/mitsubishi-a6m2b-zero-fighter/model-21-zeke/]]
+* [[tamiya-a6m2|https://www.tamiya.com/english/products/60317/index.html]]
 |-
 | afv
 | 
-* [[rfm-tiger-initial-5001u|http://www.ryefield-model.com/thread-722-2.html]]
-* [[tamiya-m1a2|https://www.tamiyausa.com/shop/148-military-miniature/m1a2-abrams/none/]]
-* [[tamiya-challenger2|https://www.tamiyausa.com/shop/148-military-miniature/british-tank-challenger-2/148-desertised/]]
+* [[rfm-tiger-initial-5001u|http://www.ryefield-model.com/thread-722-2.html]], [[tamiya-m1a2|https://www.tamiyausa.com/shop/148-military-miniature/m1a2-abrams/none/]], [[tamiya-challenger2|https://www.tamiyausa.com/shop/148-military-miniature/british-tank-challenger-2/148-desertised/]]
 * tamiya-panzer4h
 * [[rfm-m4a3e8-5028|http://www.ryefield-model.com/thread-736-2.html]]
 |-
