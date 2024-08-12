@@ -15,24 +15,7 @@
 | 
 * [[mmzone|https://www.mmzone.co.kr]], [[hyperscale|https://www.hyperscale.com]], [[louis-gardner|https://imodeler.com/members/lgardner/]], [[amazon-authentic-models|https://www.amazon.com/stores/AuthenticModels/page/F893A108-2F5B-4A5D-97F8-3027325193AE?ref_=ast_bln]], [[plafactory|https://plafactory.com/]] (alclad-metal), [[higgsstore|https://www.higgsstore.com]] (ipp-super-fine-metal), [[ssoza|http://ssoza.com/index.html]] (diecast), [[레프리카|https://replicas.co.kr/]] (diecast)
 |- 
-!colspan="2" | benchmarks
-|-
-| us-ww2
-|
-* tamiya 1/48 f4u-2 corsair: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30567792?page=11]]
-* hobbyboss 1/48 f6f hellcat folded-wing: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30566406?search_type=subject&search_key=1%2F48]]
-* academy 1/48 sbd-5 dauntless: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30566502?search_type=subject&search_key=1%2F48]]
-|-
-| jp-ww2
-|
-* tamiya 1/72 a6m5 zero: [[Ⓜ️|https://mmzone.co.kr/album/showcase.php?dbname=gallerymain&id=55304]]
-|-
-| us-modern
-|
-* meng 1/48 f/a-18f vfa-2 bounty hunter: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30569300?search_type=subject&search_key=1%2F48]]
-* hasegawa 1/48 f/a-18f super hornet jolly rogers: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30568887?search_type=subject&search_key=1%2F48]]
-* hobbyboss 1/48 a-6e intruder: [[Ⓜ️|https://mmzone.co.kr/album/showcase.php?dbname=gallerymain&id=56641]]
-|- 
+
 !colspan="2" | stash/aircraft
 |-
 |⭕<u>1/32</u>
@@ -83,6 +66,24 @@
 * [[dragon-tiger-early|http://www.dragon-models.com/d-m-item.asp?pid=DRA6328]](1)
 * takom-king-tiger-late(1)
 |-
+!colspan="2" | benchmarks
+|-
+| us-ww2
+|
+* tamiya 1/48 f4u-2 corsair: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30567792?page=11]]
+* hobbyboss 1/48 f6f hellcat folded-wing: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30566406?search_type=subject&search_key=1%2F48]]
+* academy 1/48 sbd-5 dauntless: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30566502?search_type=subject&search_key=1%2F48]]
+|-
+| jp-ww2
+|
+* tamiya 1/72 a6m5 zero: [[Ⓜ️|https://mmzone.co.kr/album/showcase.php?dbname=gallerymain&id=55304]]
+|-
+| us-modern
+|
+* meng 1/48 f/a-18f vfa-2 bounty hunter: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30569300?search_type=subject&search_key=1%2F48]]
+* hasegawa 1/48 f/a-18f super hornet jolly rogers: [[Ⓜ️|https://bbs.ruliweb.com/hobby/board/300083/read/30568887?search_type=subject&search_key=1%2F48]]
+* hobbyboss 1/48 a-6e intruder: [[Ⓜ️|https://mmzone.co.kr/album/showcase.php?dbname=gallerymain&id=56641]]
+|- 
 !colspan="2" | projects
 |-
 | aircrafts
