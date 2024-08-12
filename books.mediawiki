@@ -11,6 +11,9 @@
 |-
 !colspan="2"| books | 
 |-
+| math/cs
+|
+|-
 | science
 | [[until-the-end-of-time]], [[sapiens]]
 |-
@@ -23,4 +26,6 @@
 | history
 | 
 |-
+| tech
+|
 |}
