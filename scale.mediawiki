@@ -49,22 +49,7 @@
 * [[tamiya-m1a2|https://tamiya.com/english/products/32592/index.html]](1), [[tamiya-challenger2|https://tamiya.com/english/products/32601/index.html]](1)
 * [[dragon-tiger-early|http://www.dragon-models.com/d-m-item.asp?pid=DRA6328]](1)
 * takom-king-tiger-late(1)
-|-
-!colspan="2" | benchmarks
-|-
-| us-ww2
-|
-* tamiya 1/48 f4u-2 corsair: 
-* hobbyboss 1/48 f6f hellcat folded-wing: 
-* academy 1/48 sbd-5 dauntless: 
-|-
-| jp-ww2
-|
-* tamiya 1/72 a6m5 zero: 
-|-
-| us-modern
-|
-* |- 
+|- 
 !colspan="2" | projects
 |-
 | aircrafts
