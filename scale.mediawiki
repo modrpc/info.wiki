@@ -54,9 +54,7 @@
 |-
 | aircrafts
 | 
-* academy-p40n
-* academy-sbd-2
-* tamiya-a6m3
+* academy-a6m2, academy-p40n, academy-sbd-2, tamiya-a6m3
 * [[tamiya-a6m2|https://www.tamiyausa.com/shop/132-aircraft/mitsubishi-a6m2b-zero-fighter/model-21-zeke/]]
 |-
 | afv
