@@ -9,7 +9,7 @@
 '''[[건물유지보수]]'''
 |-
 | 고용
-| [[고용노동부|http://www.moel.go.kr/index.do]] ([[직업훈련포탈|https://www.hrd.go.kr/hrdp/ma/pmmao/indexNew.do]]), [[워크넷|https://www.work.go.kr/]], [[알바천국|http://www.alba.co.kr/]], [[중소기업확인서 발급|https://sminfo.mss.go.kr/]], [[work.go.kr|https://www.work.go.kr]], [[work24.go.kr|https://www.work24.go.kr]]
+| [[고용노동부|http://www.moel.go.kr/index.do]] ([[직업훈련포탈|https://www.hrd.go.kr/hrdp/ma/pmmao/indexNew.do]]), [[워크넷|https://www.work.go.kr/]], [[알바천국|http://www.alba.co.kr/]], [[중소기업확인서 발급|https://sminfo.mss.go.kr/]], [[work.go.kr|https://www.work.go.kr]], [[work24.go.kr|https://www.work24.go.kr]], [[베이크잡|https://www.bakejob.kr/en]]
 |-
 | 급여
 | [[급여계산기|https://www.nodong.or.kr/AnnuaIncomeCal]], [[연차계산|https://www.nodong.or.kr/AnnuaVacationCal]], [[통상임금|https://www.nodong.kr/common_wage_cal?gclid=Cj0KCQjw98ujBhCgARIsAD7QeAigMzPqA5lKz-cFoHZvL_bZz0w4AjRDAhYPhZX9q6qAs9Ut20Sl1qQaAiZEEALw_wcB]], [[농협 퇴직연금|https://ibz.nonghyup.com/]], 4대보험 ([[국민연금공단|https://minwon.nps.or.kr/jsppage/minwon.jsp?MD=login2]], [[4대보험고지내역|https://www.nhis.or.kr/]], [[4대사회보험정보연계센터 (취득/상실/이직확인서 민원)|https://www.4insure.or.kr/ins4/ptl/Main.do]])
