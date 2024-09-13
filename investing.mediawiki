@@ -2,7 +2,9 @@
 !colspan="2" | investing
 |-
 | general
-| [[KRX|http://www.krx.co.kr/main/main.jsp]], [[금감원 통합연금포털|https://100lifeplan.fss.or.kr/main/main.do]] 
+|
+* [[oaktree-insights|https://www.oaktreecapital.com/insights]]
+* [[KRX|http://www.krx.co.kr/main/main.jsp]], [[금감원 통합연금포털|https://100lifeplan.fss.or.kr/main/main.do]] 
 |-
 | gold
 | [[krx금시장|http://open.krx.co.kr/contents/OPN/01/01050201/OPN01050201.jsp]], [[미래에셋 금현물투자|https://securities.miraeasset.com/imf/300/imf701.do]] 
