@@ -1,5 +1,8 @@
-= General =
+= SNS 마케팅 =
+== 블로그 체험단 ==
+* [[블로그 체험단 업체 비용|https://blog.assaview.co.kr/%EB%B8%94%EB%A1%9C%EA%B7%B8-%EC%B2%B4%ED%97%98%EB%8B%A8-%EC%97%85%EC%B2%B4-%EB%B9%84%EC%9A%A9-%ED%95%9C%EB%B0%A9%EC%97%90-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0]]
 
+= General =
 == 아이템 ==
 * sns로 나오는 시간공지
 * Yelp등을 보고 무엇을 고객이 중요하게 생각하는지 연구
