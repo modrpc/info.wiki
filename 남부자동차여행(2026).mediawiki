@@ -1,0 +1,18 @@
+{| class="wikitable" style="text-align: right; color: green;"
+|- 
+!colspan="2" | overview
+|-
+| general
+| 
+* 프랑스 파리에서 시작, 프랑스 남부, 이탈리아 북중부 여행
+* 2주 예정
+|-
+| togo-list
+| [[Côte d'Azur|https://namu.wiki/w/%EC%BD%94%ED%8A%B8%EB%8B%A4%EC%A5%90%EB%A5%B4]]
+|-
+| todo-list
+| 음악회감상
+|- 
+| car-rental
+| [[sixt|https://www.sixt.co.kr]]
+|}
