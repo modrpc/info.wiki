@@ -32,7 +32,7 @@
 | [[nyfed|https://www.newyorkfed.org/research]] ([[us-econ|https://www.newyorkfed.org/research/snapshot]]), '''[[fred|https://fred.stlouisfed.org/categories]]''' ([[m2sl|https://fred.stlouisfed.org/series/M2SL]], [[t10y2y|https://fred.stlouisfed.org/series/T10Y2Y]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]), [[bok|http://ecos.bok.or.kr/]], <u>[[fed-funds-rate|https://tradingeconomics.com/united-states/interest-rate]]</u> ([[us-yield| https://www.treasury.gov/resource-center/data-chart-center/interest-rates/pages/TextView.aspx?data=yield]])
 |-
 | [[investing]], '''<u>[[taxes]]</u>'''
-| <u>[[stocks]]</u> ([[options]]), <u>[[bonds]]</u>, [[forex]], [[commodities]], <u>[[real-estate]]</u>, [[quant]], [[retirement]] 
+| <u>[[stocks]]</u> ([[options]], [[quant]]), <u>[[bonds]]</u>, [[forex]], [[commodities]], <u>[[real-estate]]</u>, [[retirement]] 
 |- 
 !colspan="2" | life
 |-
