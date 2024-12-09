@@ -20,8 +20,8 @@
 |-
 | ⭕<u>1/72</u>
 |
-* [[tamiya-spitfire-mk.i|https://www.tamiya.com/english/products/60748/index.html]](2), [[tamiya-spitfire-mk.vb|https://www.tamiya.com/english/products/60756/index.html]](2), [[tamiya-mosquito-fb-mk.vi|https://www.tamiya.com/english/products/60747/index.html]](1)
-* [[tamiya-bf109e-3|https://www.tamiya.com/english/products/60750/index.html]](2), [[tamiya-bf109e-4/7trop|https://www.tamiya.com/english/products/60755/index.html]](1), [[tamiya-bf109g-6|https://tamiya.com/english/products/60790/index.html]](1), [[tamiya-fw190a-3|https://www.tamiya.com/english/products/60766/index.html]](1)
+* [[tamiya-spitfire-mk.i|https://www.tamiya.com/english/products/60748/index.html]](3), [[tamiya-spitfire-mk.vb|https://www.tamiya.com/english/products/60756/index.html]](3), [[tamiya-mosquito-fb-mk.vi|https://www.tamiya.com/english/products/60747/index.html]](1)
+* [[tamiya-bf109e-3|https://www.tamiya.com/english/products/60750/index.html]](2), [[tamiya-bf109e-4/7trop|https://www.tamiya.com/english/products/60755/index.html]](2), [[tamiya-bf109g-6|https://tamiya.com/english/products/60790/index.html]](2), [[tamiya-fw190a-3|https://www.tamiya.com/english/products/60766/index.html]](1)
 * [[tamiya-a6m2|https://www.tamiya.com/english/products/60780/index.html]](3), [[tamiya-a6m3|https://www.tamiya.com/english/products/60784/index.html]](2), [[tamiya-a6m5|https://www.tamiya.com/english/products/60779/index.html]](2)
 * tamiya-f4u-1(1), [[tamiya-f4u-1a|https://www.tamiya.com/english/products/60775/index.html]](3), [[tamiya-p47d-bubbletop|https://www.tamiya.com/english/products/60770/index.html]](1), [[tamiya-p47d-razorback|https://www.tamiya.com/english/products/60769/index.html]](1)
 * [[tamiya-f16cj-b50|https://www.tamiya.com/english/products/60788/index.html]](1)
@@ -45,8 +45,8 @@
 |⭕<u>1/48</u>
 |
 * [[tamiya-tiger-late|https://tamiya.com/english/products/32575/index.html]](1), [[tamiya-tiger-early-eastern-front|https://www.tamiya.com/english/products/32603/index.html]](1), [[tamiya-panther-ausfd|https://www.tamiya.com/english/products/32597/index.html]](1), [[tamiya-king-tiger-prduction-turret|https://tamiya.com/english/products/32536/index.html]](1), [[tamiya-jagdpanther-late|https://tamiya.com/english/products/32522/index.html]](1), [[tamiya-elephant|https://www.tamiya.com/english/products/32589/index.html]](1), [[tamiya-nashorn|https://www.tamiya.com/english/products/32600/index.html]](1)
-* [[tamiya-m4a1-sherman|https://tamiya.com/english/products/32523/index.html]](2), [[tamiya-m4a3e8-sherman|https://www.tamiya.com/english/products/32595/index.html]](2), [[tamiya-m4-early|https://tamiya.com/english/products/32505/index.html]](1), [[tamiya-m10-destroyer|https://www.tamiya.com/english/products/32519/index.html]](1)
-* [[tamiya-m1a2|https://tamiya.com/english/products/32592/index.html]](1), [[tamiya-challenger2|https://tamiya.com/english/products/32601/index.html]](1)
+* [[tamiya-m4a1-sherman|https://tamiya.com/english/products/32523/index.html]](2), [[tamiya-m4a3e8-sherman|https://www.tamiya.com/english/products/32595/index.html]](2), [[tamiya-m4-early|https://tamiya.com/english/products/32505/index.html]](1), [[tamiya-m10-destroyer|https://www.tamiya.com/english/products/32519/index.html]](1), tamiya-m5a1-stuart(1)
+* [[tamiya-m1a2|https://tamiya.com/english/products/32592/index.html]](2), [[tamiya-challenger2|https://tamiya.com/english/products/32601/index.html]](2)
 * takom-king-tiger-late(1)
 |- 
 !colspan="2" | projects
