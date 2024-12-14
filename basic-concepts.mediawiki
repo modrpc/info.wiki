@@ -1,7 +1,12 @@
 = Overview =
 ModPy is a Python library for programming software systems in distributed and 
-mobile environments, where a ModPy system is loosely defined to be a collection of ModPy nodes.
-It provides functions which facilitate the development of services of nodes which can be used by remote nodes. Also, it allows to define processes reactive to remote events.
+mobile environments. 
+A ModPy system is loosely defined to be a collection of ModPy nodes, 
+where a ModPy node can 1) provide services by defining functions and 
+2) use services through function calls. 
+ModPy library facilitates development of services of nodes 
+which can be used by remote nodes. 
+Also, it allows to define processes reactive to remote events.
 
 
 == ModPy Nodes ==
