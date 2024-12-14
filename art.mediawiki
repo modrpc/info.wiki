@@ -1,0 +1,4 @@
+= Museums =
+* [[metropolitan-museum|https://www.metmuseum.org/art/collection]]
+* [[louvre|https://collections.louvre.fr/en/]]
+* [[chicago-museum|https://www.artic.edu/collection]]
