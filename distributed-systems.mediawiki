@@ -4,7 +4,7 @@
 !colspan="2"| general
 |-
 | sites
-| <u>[[hackingdistributed.com | http://hackingdistributed.com/2013/12/26/introducing-replicant/]]</u>
+| <u>[[hackingdistributed.com | http://hackingdistributed.com/2013/12/26/introducing-replicant/]]</u>, [[software-design-by-example|https://third-bit.com/sdxpy/]]
 |-
 !colspan="2"| cloud platforms
 |-
@@ -20,7 +20,7 @@
 | [[orchestration|deployment/orchestration]]
 | '''[[kubernetes]]''', [[heat]], [[fleet]], [[maestroNG]], [[tosca]]
 |-
-| consensus, leader election 
+| consensus/leader-election 
 | [[raft]], [[paxos]], '''[[state-machine-replication | https://en.wikipedia.org/wiki/State_machine_replication]]''': [[open-replica | http://openreplica.org/]], [[virtual-synchrony | https://en.wikipedia.org/wiki/Virtual_synchrony]], '''[[failure-semantics | https://en.wikipedia.org/wiki/Failure_semantics]]'''
 |-
 | [[service-discovery|https://en.wikipedia.org/wiki/Service_discovery]]
@@ -32,7 +32,7 @@
 | '''message-queues'''
 | [[ZeroMQ]], [[mqtt]], [[coap]], [[zigbee]], [[btle]], [[http]], [[kafka-pubsub | https://kafka.apache.org/]], [[queues.io | http://queues.io]], [[disruptor/lmax | https://lmax-exchange.github.io/disruptor/]]
 |-
-| [[serialization/wire formats| https://en.wikipedia.org/wiki/Comparison_of_data_serialization_formats]]
+| [[serialization/wire-formats| https://en.wikipedia.org/wiki/Comparison_of_data_serialization_formats]]
 | [[Google protocol buffers|google-protocol-buffers]], [[Python pickle/shelve|python-pickle/shelve]], [[json]], '''[[protobuf]]''', [[grpc]]
 |-
 | '''[[robots]]''' 
