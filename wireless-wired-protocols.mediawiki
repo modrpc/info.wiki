@@ -1,34 +1,7 @@
 = Overview =
-= platforms =
-{| class="wikitable"
-!colspan="2"| physical/link layers
-|-
-| wired
-|
-* ethernet
-* ITU-T G.9903
-* IEEE 1901.2
-* MS/TP
-|-
-| wireless
-|
-* IEEE 802.11
-* IEEE 802.15.3
-* IEEE 802.15.4
-* Bluetooth LE
-* ITU-T G.9959
-* DECT ULE
-* NFC
-|- 
-!colspan="2"| network/transport layers
-|-
-| protocols
-| 
-* IPv6
-* 6LoWPAN
-|}
-
-
+* [[Fundamentals of IOT communication technologies|https://www.scribd.com/document/640613884/Untitled]]
+* [[IOT System Design|https://www.scribd.com/document/646916821/Smart-Sensors-Measurement-and-Instrumentation-41-IoT-System-Design-Project-Based-Approach-James-Seth-Springer-2022]]
+* [[
 
 = Misc =
 
