@@ -28,7 +28,7 @@
 * dragon-f6f-3(2), hasegawa-b-25j(1)
 * fine-molds-a6m2(1), fine-molds-bf109f-4trop(1)
 * eduard-mig-15
-* academy-ea-18g(2), academy-f8(1)
+* academy-ea-18g(2), academy-f8e(1)
 |-  
 !colspan="2" | stash/afv
 |-
