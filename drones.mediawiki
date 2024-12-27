@@ -2,4 +2,5 @@
 * [[한국 드론, SW 기술력 키워야 훨훨 난다|http://biz.khan.co.kr/khan_art_view.html?artid=201802140600005&code=930100&med_id=khan]]
 
 = Tello =
-* [[TelloPilots|https://tellopilots.com/]]
+* [[TelloPilots|https://tellopilots.com/]] ([[wiki|https://tellopilots.com/wiki/index/]])
+* [[TelloProgramming|https://tello.oneoffcoder.com/index.html]]
