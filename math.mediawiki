@@ -16,6 +16,7 @@
 | courses
 | '''[[MIT-strang|https://www.youtube.com/watch?v=ZK3O402wf1c&list=PL49CF3715CB9EF31D]]''', 
 <u>[[3blue1brown|https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab]]</u>
+|-
 | basics
 | 두개의 기본 질문 (2차원을 가정했을때)
 ** AX = B  (where A = (1, -2)^t,  X = (x, y)^t, B = (0, 1)^t) 를 만족하는 x가 존재하는가?
