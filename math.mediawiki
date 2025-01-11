@@ -22,12 +22,9 @@
 ** AX = B  (where A = (1, -2)^t,  X = (x, y)^t, B = (0, 1)^t) 를 만족하는 x가 존재하는가?
 ** 모든 X의 값의 range (all x, y values)에 대해 Ax는 2차원 전체를 fill-in 할수 있는가?
 |-
-!colspan="2"|probability and statistics 
+!colspan="2"|probability 
 |-
-| statistics
-| [[harvard|https://projects.iq.harvard.edu/stat110/youtube]], <u>[[데이터사이언스 스쿨|https://datascienceschool.net/]]</u>, [[wiki|https://namu.wiki/w/%ED%86%B5%EA%B3%84%ED%95%99]] ([[terminology|https://ko.wikipedia.org/wiki/%EB%B6%84%EB%A5%98:%ED%86%B5%EA%B3%84%ED%95%99_%EC%9A%A9%EC%96%B4]], [[theorems|https://ko.wikipedia.org/wiki/%EB%B6%84%EB%A5%98:%ED%86%B5%EA%B3%84%ED%95%99_%EC%9A%A9%EC%96%B4]])
-|-
-| probability
+| info
 | [[wiki|https://ko.wikipedia.org/wiki/%EB%B6%84%EB%A5%98:%ED%99%95%EB%A5%A0%EB%A1%A0_%EC%A0%95%EB%A6%AC]], '''[[random-walk|https://en.wikipedia.org/wiki/Random_walk]]'''
 |-
 | discrete distn
@@ -44,6 +41,14 @@
 * [[continous-uniform-distribution|http://mathworld.wolfram.com/UniformDistribution.html]]
 * [[normal-distribution|https://en.wikipedia.org/wiki/Normal_distribution]]
 * [[chi-squared-distribution|https://en.wikipedia.org/wiki/Chi-squared_distribution]]
+|-
+!colspan="2"|statistics 
+|-
+| courses
+| [[harvard|https://projects.iq.harvard.edu/stat110/youtube]]
+|-
+| info
+| <u>[[데이터사이언스 스쿨|https://datascienceschool.net/]]</u>, [[wiki|https://namu.wiki/w/%ED%86%B5%EA%B3%84%ED%95%99]] ([[terminology|https://ko.wikipedia.org/wiki/%EB%B6%84%EB%A5%98:%ED%86%B5%EA%B3%84%ED%95%99_%EC%9A%A9%EC%96%B4]], [[theorems|https://ko.wikipedia.org/wiki/%EB%B6%84%EB%A5%98:%ED%86%B5%EA%B3%84%ED%95%99_%EC%9A%A9%EC%96%B4]])
 |-
 !colspan="2"|applied math
 |-
