@@ -1,11 +1,19 @@
-= 수학기초 =
-* [[Logarithm|https://en.wikipedia.org/wiki/Logarithm]]
-* [[Exponential function|https://en.wikipedia.org/wiki/Exponential_function]]
-* [[Euler's number ''e''|https://en.wikipedia.org/wiki/E_(mathematical_constant)]]
-** [[Compound rate|https://en.wikipedia.org/wiki/Compound_interest]]
+{| class="wikitable" style="text-align: right; color: green;"
+|-
+!colspan="2"|basics 
+|-
+| concepts
+| [[logarithm|https://en.wikipedia.org/wiki/Logarithm]], [[exponential-function|https://en.wikipedia.org/wiki/Exponential_function]], 
+[[Euler's-number, ''e''|https://en.wikipedia.org/wiki/E_(mathematical_constant)]],  [[compound- rate|https://en.wikipedia.org/wiki/Compound_interest]]
+|-
+| calculus
+| '''[[3blue1brown calculus|https://www.youtube.com/watch?v=WUvTyaaNkzM]]'''
+|- 
+|}
+
 
 = 미적분 =
-* '''[[3blue1brown calculus|https://www.youtube.com/watch?v=WUvTyaaNkzM]]'''
+* 
 
 = 선형대수학 =
 * '''[[Gibert Strang MIT lectures|https://www.youtube.com/watch?v=ZK3O402wf1c&list=PL49CF3715CB9EF31D]]'''
