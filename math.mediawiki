@@ -28,7 +28,7 @@
 | 
 * [[wiki|https://ko.wikipedia.org/wiki/%EB%B6%84%EB%A5%98:%ED%99%95%EB%A5%A0%EB%A1%A0_%EC%A0%95%EB%A6%AC]], '''[[random-walk|https://en.wikipedia.org/wiki/Random_walk]]'''
 * [[MIT 18.175 (2014)|https://ocw.mit.edu/courses/18-175-theory-of-probability-spring-2014/]]
-* [[rick durett's book|https://services.math.duke.edu/~rtd/PTE/]]
+* [[rick durrett's book|https://services.math.duke.edu/~rtd/PTE/pte.html]]
 |-
 | discrete distn
 |
