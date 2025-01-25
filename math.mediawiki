@@ -19,8 +19,8 @@
 |-
 | basics
 | 두개의 기본 질문 (2차원을 가정했을때)
-** AX = B  (where A = (1, -2)^t,  X = (x, y)^t, B = (0, 1)^t) 를 만족하는 x가 존재하는가?
-** 모든 X의 값의 range (all x, y values)에 대해 Ax는 2차원 전체를 fill-in 할수 있는가?
+* AX = B  (where A = (1, -2)^t,  X = (x, y)^t, B = (0, 1)^t) 를 만족하는 x가 존재하는가?
+* 모든 X의 값의 range (all x, y values)에 대해 Ax는 2차원 전체를 fill-in 할수 있는가?
 |-
 !colspan="2"|probability 
 |-
