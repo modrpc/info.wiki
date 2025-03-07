@@ -1,6 +1,6 @@
 {| class="wikitable" style="text-align: right; color: green;"
 |-
-!colspan="2" | health
+!colspan="2" | basics
 |-
 | info
 | [[서울성모병원 평생건강증진센터|https://www.cmcseoul.or.kr/healthcare/index.do]], 하안검수술
@@ -26,12 +26,12 @@
 |-
 !colspan="2" | 건강검진결과 (C)
 |-
-| 2025-02
+| 02/2025
 | 고혈압(금단현상 확인), 당뇨전단계, 고지혈증, 안과검진
 |-
 !colspan="2" | 건강검진결과 (H)
 |-
-| 2025-02
+| 02/2025
 | 자궁호르몬과다 (정밀검진)
 |}
 
