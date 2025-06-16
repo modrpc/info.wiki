@@ -18,7 +18,7 @@
 !colspan="2"| KR-market
 |-
 | general
-| [[dart|http://dart.fss.or.kr]], [[kind|http://kind.krx.co.kr]], [[krx|http://krx.co.kr]], [[금융포털 파인|http://fine.fss.or.kr/main/index.jsp]] (금융사기 판별시 사용), [[나이스평가정보|http://niceinfo.co.kr]], 
+| <u>'''[[dart|http://dart.fss.or.kr]]'''</u>, [[kind|http://kind.krx.co.kr]], [[krx|http://krx.co.kr]], [[금융포털 파인|http://fine.fss.or.kr/main/index.jsp]] (금융사기 판별시 사용), [[나이스평가정보|http://niceinfo.co.kr]], 
 [[네이버-etfinfo|https://finance.naver.com/sise/etf.nhn]], <u>[[kofia|https://freesis.kofia.or.kr/stat/FreeSIS.do?parentDivId=MSIS10000000000000&serviceId=STATSCU0100000070]]</u>
 |-
 !colspan="2"| sectors
