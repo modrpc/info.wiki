@@ -5,6 +5,9 @@
 * [[tunein|https://www.tunein.com]]
 * [[kkacl|http://www.kkacl.com/]]
 
+= opera = 
+* 벨리니: [[노르마|https://namu.wiki/w/%EB%85%B8%EB%A5%B4%EB%A7%88(%EC%98%A4%ED%8E%98%EB%9D%BC)]]
+
 = audio =
 == general ==
 * [[fullrange|http://www.fullrange.kr/]], [[hifinet|http://www.hifinet.co.kr]]
@@ -25,6 +28,3 @@
 ** 임피던스 매칭의 기본원칙: <u>에너지를 주는 쪽(앰프)가 받는 쪽(스피커)보다 같거나 높아야 한다</u>
 = amplifiers =
 * [[amp|https://content.v.kakao.com/v/5c525059ed94d2000159c197]]
-
-= opera = 
-* 벨리니: [[노르마|https://namu.wiki/w/%EB%85%B8%EB%A5%B4%EB%A7%88(%EC%98%A4%ED%8E%98%EB%9D%BC)]]
