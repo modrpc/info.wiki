@@ -10,18 +10,6 @@
 * ominous: describes something that suggests/portends evil or harm; it implies a feeling of impending danger/disaster
 * <u>queasy</u>: feaing nauseous/uneasy/uncomfortable
 
-= 시사 =
-* antisemitism: 반유대주의
-* oligarchy: 과두정치; a small group of people having control of a country/organization
-
-
-= 생활용품 =
-* skillet: 무쇠로 만든 프라이팬 (cast iron pan; e.g. 르쿠루제)
-* ladle: 국자
-* tray: 쟁반
-* plate: 접시
-* bowl: 공기/사발 -- salad bowl, soup bowl, rice bowl
-* spatula: 주걱, 헤라
 
 = 상용어구 =
 * His bark is worse than his byte: 겉보기보다 순한 사람이다. 말은 세지만 그렇지 않다.
@@ -34,3 +22,17 @@
 * goody two shoes: 지나치게 착한 사람 (부정적인 의미)
 * <u>hit a nerve</u>: 아픈데를 찌르다, 감정을 자극하다
 * force <u>to be reckoned with</u>: 무시할수 없는 (significant, influential, not-to-be-underestimated, not-to-be-ignored) 힘
+
+
+= 시사 =
+* antisemitism: 반유대주의
+* oligarchy: 과두정치; a small group of people having control of a country/organization
+
+
+= 생활용품 =
+* skillet: 무쇠로 만든 프라이팬 (cast iron pan; e.g. 르쿠루제)
+* ladle: 국자
+* tray: 쟁반
+* plate: 접시
+* bowl: 공기/사발 -- salad bowl, soup bowl, rice bowl
+* spatula: 주걱, 헤라
