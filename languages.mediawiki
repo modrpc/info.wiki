@@ -4,7 +4,7 @@
 !colspan="2" | english
 |-
 | general
-| [[500-sentences]]
+| [[500-sentences]], [[engoish-notes]]
 |-
 !colspan="2" | japanese
 |-
