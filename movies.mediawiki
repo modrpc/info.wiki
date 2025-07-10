@@ -16,6 +16,9 @@
 |- 
 !colspan="2"|tv 
 |-
+| usa/europe
+| game-of-thrones
+|-
 | japan
 | [[dorama-kr|https://dorama.kr]]
 |}
