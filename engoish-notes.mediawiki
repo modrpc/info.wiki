@@ -1,11 +1,11 @@
 = news = 
 * far-reaching: 광범위한
-* bar none: with no exceptions; 예외없이 (e.g. the greest American poet bar none)
+* '''bar none''': with no exceptions; 예외없이 (e.g. the greest American poet bar none)
 * mollify: 달래다, appease the anger/anxiety of
 * protean: tending or able to change frequently/easily; 변화무쌍한
 * rankle: cause annoyance or resentment that persists
 * "catch-22": paradoxical situation or no-win scenario; 진퇴양나 (Joseph Heller 동명소설 (1961) 에서 유래)
-* banner year: a particularly good/successful period of time (e.g. 2004 was a banner year for astronomy)
+* <u>banner year</u>: a particularly good/successful period of time (e.g. 2004 was a banner year for astronomy)
 
 
 = 시사 =
@@ -15,7 +15,7 @@
 
 = 생활용품 =
 * skillet: 무쇠로 만든 프라이팬 (cast iron pan; e.g. 르쿠루제)
-* ladele: 국자
+* ladle: 국자
 * tray: 쟁반
 * plate: 접시
 * bowl: 공기/사발 -- salad bowl, soup bowl, rice bowl
