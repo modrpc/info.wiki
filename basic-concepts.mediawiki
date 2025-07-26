@@ -4,7 +4,7 @@ mobile environments.  ModPy library facilitates development of
 distrubted services which can be used remotely. 
 Also, it allows to define processes reactive to remote events.
 
-= ModPy Systems ==
+= ModPy Systems =
 A ModPy system is loosely defined to be a collection of ModPy nodes.
 where a ModPy node can 1) provide services by defining functions and 
 2) use services through function calls. 
