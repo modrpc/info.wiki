@@ -323,6 +323,11 @@ sudo apt-get install lcdf-typetools
     \renewcommand{\sfdefault}{Myriad-LF}
 ```
 
+= virtualbox =
+* scale-mode에서 window-mode로 돌아가려면 Host+C
+** Host 키는 right-ctrl
+* scale-mode에서는 메뉴 표시줄이 사라짐; 메뉴 표시줄을 보려면 Host+Home
+
 = 한글 인코딩 문제 =
 ```bash
 for f in *.py
