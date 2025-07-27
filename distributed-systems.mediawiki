@@ -24,7 +24,7 @@
 | [[raft]], [[paxos]], '''[[state-machine-replication | https://en.wikipedia.org/wiki/State_machine_replication]]''': [[open-replica | http://openreplica.org/]], [[virtual-synchrony | https://en.wikipedia.org/wiki/Virtual_synchrony]], '''[[failure-semantics | https://en.wikipedia.org/wiki/Failure_semantics]]'''
 |-
 | [[service-discovery|https://en.wikipedia.org/wiki/Service_discovery]]
-| [[netflix-eureka | https://github.com/Netflix/eureka]], [[consul | https://www.consul.io/]], [[etcd | https://github.com/coreos/etcd]], [[zooKeeper | https://zookeeper.apache.org/]], [[DNS]], '''[[mDNS | mDNS (ChromeCast)]]''', '''[[gossip-protocol]]''', [[beacon-frames|https://en.wikipedia.org/wiki/Beacon_frame]]
+| [[netflix-eureka | https://github.com/Netflix/eureka]], [[consul | https://www.consul.io/]], [[etcd | https://github.com/coreos/etcd]], [[zookeeper | https://zookeeper.apache.org/]], [[DNS]], '''[[mDNS | mDNS (ChromeCast)]]''', '''[[gossip-protocol]]''', [[beacon-frames|https://en.wikipedia.org/wiki/Beacon_frame]]
 |-
 | '''[[microservices]]'''
 | [[Micro microservices framework|micro-framework]], [[Cloud Native Go|cloud-native-go]], [[Enterprise JavaBeans|enterprise-javabeans]], [[Spring Framework|spring-framework]], [[hibernate]], [[go-kit | http://gokit.io]], [[parse.com]]  
