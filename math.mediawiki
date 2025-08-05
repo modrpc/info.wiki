@@ -45,6 +45,10 @@
 * [[normal-distribution|https://en.wikipedia.org/wiki/Normal_distribution]]
 * [[chi-squared-distribution|https://en.wikipedia.org/wiki/Chi-squared_distribution]]
 |-
+| topics 
+|
+* [[st. petersburg paradox|https://en.wikipedia.org/wiki/St._Petersburg_paradox]] ([[note|https://plato.stanford.edu/archives/fall2004/entries/paradox-stpetersburg/]])
+|-
 !colspan="2"|statistics 
 |-
 | courses
