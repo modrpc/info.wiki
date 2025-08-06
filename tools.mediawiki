@@ -1,6 +1,8 @@
 = Microsoft Windows =
 * ctrl-shift-esc: open '''task manager'''
 * windows-x: pops up system menu
+* ctrl-capslock swap: see onedrive/amazondrive/tools/swap.reg
+* remove gallery from explore: [[web|https://www.top-password.com/blog/remove-gallery-from-windows-11-file-explorer/#:~:text=How%20do%20I%20remove%20the,4e20%2D9aa6%2Dedcd0212c87c%7D%20.]]
 
 = Coding Skills =
 == C/C++ ==
