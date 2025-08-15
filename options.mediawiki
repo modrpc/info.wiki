@@ -3,9 +3,12 @@
 * [[CME 그룹 선물소개 (good)|https://www.cmegroup.com/ko/education/learn-about-trading/courses/introduction-to-futures.html]]
 
 = Call Option Strategies =
+== Call option basics ==
+
 == Covered call writing ==
 
 = Put Option Strategies =
+== Put option basics ==
 == Put option buying ==
 
 == Put buying in conjunction with common stock ownership ==
