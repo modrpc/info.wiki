@@ -8,6 +8,17 @@
 | wear
 | [[ralph-lauren|https://www.ralphlauren.co.kr/]]
 |- 
+!colspan="2"| korea
+|-
+| general 
+| [[드라이브명소|http://www.gasengi.com/main/board.php?bo_table=humor04&wr_id=758751]], [[제주교통편]]
+|-
+| seoul
+| [[라멘맛집|https://www.mangoplate.com/top_lists/3793_ramen_japanese]], [[강남 산토카|https://blog.naver.com/mh418/221676059677]], [[서울재즈|https://secretseoul.com/jazz-bar-seoul/]]
+|-
+| 전라도
+| [[밤하늘 은하수명소|http://gasengi.com/main/board.php?bo_table=travel&wr_id=2477]], [[목포요트마리나|http://www.mokpo-marina.com/]], [[수상레저종합정보|https://imsm.kcg.go.kr/WRMS/]], 순천만정원, 도갑사, <u>[[해남땅끝오토캠핑장(캐러밴예약)|https://autocamp.haenam.go.kr/main/index.html]]</u>
+|-
 !colspan="2" | japan
 |-
 | general
@@ -80,15 +91,4 @@
 | general 
 | [[하와이가족여행(2026)]], [[미국대륙탐방|http://www.koreadaily.com/news/list.asp?page=1&branch=NEWS&source=&category=&sortDate=&region=&photonews=&movienews=&audionews=&rel_id=7183&searchtxt=]], <u>'''[[us-route-50|http://gasengi.com/main/board.php?bo_table=humor04&wr_id=952034]]'''</u>
 |- 
-!colspan="2"| korea
-|-
-| general 
-| [[드라이브명소|http://www.gasengi.com/main/board.php?bo_table=humor04&wr_id=758751]], [[제주교통편]]
-|-
-| seoul
-| [[라멘맛집|https://www.mangoplate.com/top_lists/3793_ramen_japanese]], [[강남 산토카|https://blog.naver.com/mh418/221676059677]], [[서울재즈|https://secretseoul.com/jazz-bar-seoul/]]
-|-
-| 전라도
-| [[밤하늘 은하수명소|http://gasengi.com/main/board.php?bo_table=travel&wr_id=2477]], [[목포요트마리나|http://www.mokpo-marina.com/]], [[수상레저종합정보|https://imsm.kcg.go.kr/WRMS/]], 순천만정원, 도갑사
-|-
 |}
