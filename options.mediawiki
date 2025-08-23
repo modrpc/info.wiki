@@ -12,5 +12,9 @@
 == Covered call writing ==
 
 = Put Option Strategies (매입) =
+* 주식(시장)이 하락할 것으로 예상할 때, 할 수 있는 세가지 방법
+** 주식 매각 (손실 회피)
+** 공매도 (sell short)
+** 풋옵션 매입 (long put)
 
 = Put Option Strategies (매도) = 
