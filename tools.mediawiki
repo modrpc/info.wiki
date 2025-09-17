@@ -116,6 +116,10 @@ wget ftp://ftp.adobe.com/pub/adobe/reader/unix/9.x/9.5.5/enu/AdbeRdr9.5.5-1_i386
 == /proc file system ==
 * <code>/proc/pid</code>
 
+== File renaming ==
+* rename
+* <u>[[mmv|https://unix.stackexchange.com/questions/491273/renaming-files-by-extracting-parts-of-filenames-that-match-with-a-pattern]]</u> 
+
 == Shared library debugging ==
 * export LD_DEBUG=files
 * export LD_DEBUG=bindings
