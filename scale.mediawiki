@@ -54,11 +54,11 @@
 |-
 | tamiya-acrylic
 | 
-* x-1(black)(2), x-10(gun-metal), x-11(chrome-silver)(2), x-13(metallic-blue)
+* x-1(black)(2), x-7(red), x-10(gun-metal), x-11(chrome-silver)(2), x-13(metallic-blue)
 * xf-1(flat-black), xf-3(flat-yellow), xf-5(flat-green), xf-6(copper), xf-7(flat-red), xf-10(flat-brown), 
-* xf-11(jn-green), xf-12(jn-grey), xf-15(flat-flesh), 9xf-18(medium-blue), xf-19(sky-grey), xf-20(medium-grey), xf-21(sky), xf-22(rlm-grey), xf-23(light-blue), xf-27(black-green) 
-* xf-50(field-blue), xf-51(khaki-drab), xf-52(flat-earth), xf-53(neutral-grey), xf-56(metallic-grey), xf-59(desert-yellow), xf-60(dark-yellow), xf-61(dark-green), xf-62(olive-drab), xf-63(german-grey), xf-67(nato-green), xf-68(nato-brown), xf-69 (nato-black)
-* xf-76(gray-green-ijn)(2), xf-84(dark-iron), xf-85(rubber-black), 
+* xf-11(jn-green), xf-12(jn-grey), xf-15(flat-flesh), xf-16(flat-aluminium), xf-18(medium-blue), xf-19(sky-grey), xf-20(medium-grey), xf-21(sky), xf-22(rlm-grey), xf-23(light-blue), xf-24(dark-grey), xf-27(black-green) 
+* xf-50(field-blue), xf-51(khaki-drab), xf-52(flat-earth), xf-53(neutral-grey), xf-56(metallic-grey)(2), xf-59(desert-yellow), xf-60(dark-yellow), xf-61(dark-green), xf-62(olive-drab), xf-63(german-grey), xf-64(red-brown), xf-67(nato-green), xf-68(nato-brown), xf-69 (nato-black)
+* xf-76(gray-green-ijn)(2), xf-84(dark-iron)(2), xf-85(rubber-black), 
 |-
 | gunze-mr-hobby-color(lacquer)
 | 
