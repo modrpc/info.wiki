@@ -66,7 +66,7 @@
 |-
 | mig-jimenez-acrylic
 |
-* a.mig-125(rlm-04-gelb), a.mig-222(rlm-79-sandgelb), a.mig-247(rlm-78-hellblau), a.mig-248(rlm-80-olivgr\"un)
+* a.mig-125(rlm-04-gelb), a.mig-222(rlm-79-sandgelb), a.mig-247(rlm-78-hellblau), a.mig-248(rlm-80-olivgr&uuml;n)
 |-
 !colspan="2"|info
 |-
