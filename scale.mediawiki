@@ -62,8 +62,30 @@
 |-
 | gunze-mr-hobby-color(lacquer)
 | 
-* c316(fs17875-white-us-navy-aircraft-gloss)
-* c119(rlm79-sand-yellow-semi-gloss)
+* c92(semi-gloss-black)
+* '''US Navy/USAF colors''':
+c307(fs36320-gray-usaf-semi-gloss),
+c308(fs36375-gray-semi-gloss),
+c315(fs16440-gray-gloss)
+c316(fs17875-white-us-navy-gloss), 
+c317(fs36231-us-navy-flat),
+c352(fs33481-chromate-yellow-primer-usaf/raf-flat-75%)
+c451(fs34151-zinc-chromate-flat-75%)
+* '''RAF colors''':
+c361(bs641-dark-green-flat-75%),
+c362(ocean-gray-flat-75%),
+c364(bs293-aircraft-gray-green-usaf/raf-aircraft-flat-75%),
+c368(bs381c/210-sky-flat-75%),
+c369(bs381c/450-dark-earth-flat-75%)
+* '''RLM colors''': 
+c36(rlm74-gray-green-semi-gloss),
+c37(rlm75-gray-violet-semi-gloss),
+c60(rlm02-gray-semi-gloss),
+c113(rlm04-yellow-semi-gloss),
+c115(rlm65-light-blue-semi-gloss), 
+c117(rlm76-light-blue-semi-gloss)
+c116(rlm66-black-gray-semi-gloss), 
+c119(rlm79-sand-yellow-semi-gloss)
 |-
 | mig-jimenez-acrylic
 |
@@ -72,6 +94,10 @@
 * '''RAF-WWII-early-colors''': a.mig-070(bs450-medium-brown-dark-earth), a.mig-243(bs210-sky-type-s), a.mig-244(bs216-duck-egg-green), a.mig-915(bs241-dark-green)
 * '''US-NAVY-WWII-colors''': a.mig-047(fs37875-white), a.mig-221(fs33481-interior-color), a-mig-227(fs25042), a-mig-228(fs35164)
 * '''US-AAF-colors''': a.mig-220(fs34151-zinc-chromate-interior-green), a.mig-237(usaaf-olive-drab)
+|-
+| ak-metallic
+|
+* ak-476(white-aluminium), ak-479(aluminium), ak-481(polished-aluminium)(2)
 |-
 !colspan="2"|info
 |-
