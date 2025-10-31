@@ -50,18 +50,23 @@
 * [[tamiya-m1a2|https://tamiya.com/english/products/32592/index.html]](2), [[tamiya-challenger2|https://tamiya.com/english/products/32601/index.html]](2)
 * takom-king-tiger-late(1)
 |- 
-!colspan="2" | projects
+!colspan="2" | paints
 |-
-| aircrafts
+| tamiya-acrylic
 | 
-* academy-a6m2, academy-p40n, academy-sbd-2, tamiya-a6m3
-* [[tamiya-a6m2|https://www.tamiya.com/english/products/60317/index.html]]
+* x-1(black)(2), x-10(gun-metal), x-11(chrome-silver)(2), x-13(metallic-blue)
+* xf-1(flat-black), xf-3(flat-yellow), xf-5(flat-green), xf-6(copper), xf-7(flat-red), xf-10(flat-brown), 
+* xf-11(jn-green), xf-12(jn-grey), xf-15(flat-flesh), 9xf-18(medium-blue), xf-19(sky-grey), xf-20(medium-grey), xf-21(sky), xf-22(rlm-grey), xf-23(light-blue), xf-27(black-green) 
+* xf-50(field-blue), xf-51(khaki-drab), xf-52(flat-earth), xf-53(neutral-grey), xf-56(metallic-grey), xf-59(desert-yellow), xf-60(dark-yellow), xf-61(dark-green), xf-62(olive-drab), xf-63(german-grey), xf-67(nato-green), xf-68(nato-brown), xf-69 (nato-black)
+* xf-76(gray-green-ijn)(2), xf-84(dark-iron), xf-85(rubber-black), 
 |-
-| afv
+| gunze-acrylic
 | 
-* [[tamiya-m1a2|https://tamiya.com/english/products/32592/index.html]], [[tamiya-challenger2|https://tamiya.com/english/products/32601/index.html]]
-|-
 * 
+|-
+| mig-jimenez-acrylic
+|
+* a.mig-125(rlm-04-gelb), a.mig-222(rlm-79-sandgelb), a.mig-247(rlm-78-hellblau), a.mig-248(rlm-80-olivgr\"un)
 |-
 !colspan="2"|info
 |-
