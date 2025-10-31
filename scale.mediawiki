@@ -60,12 +60,12 @@
 * xf-50(field-blue), xf-51(khaki-drab), xf-52(flat-earth), xf-53(neutral-grey), xf-56(metallic-grey)(2), xf-59(desert-yellow), xf-60(dark-yellow), xf-61(dark-green), xf-62(olive-drab), xf-63(german-grey), xf-64(red-brown), xf-67(nato-green), xf-68(nato-brown), xf-69 (nato-black)
 * xf-76(gray-green-ijn)(2), xf-84(dark-iron)(2), xf-85(rubber-black), 
 |-
-| gunze-mr-hobby-color(lacquer)
+| mr-hobby-color(lacquer)
 | 
 * c92(semi-gloss-black)
-* '''US Navy/USAF colors''': c307(fs36320-gray-usaf-semi-gloss), c308(fs36375-gray-semi-gloss), c315(fs16440-gray-gloss), c316(fs17875-white-us-navy-gloss),  c317(fs36231-us-navy-flat), c352(fs33481-chromate-yellow-primer-usaf/raf-flat-75%), c451(fs34151-zinc-chromate-flat-75%)
-* '''RAF colors''': c361(bs641-dark-green-flat-75%), c362(ocean-gray-flat-75%), c364(bs293-aircraft-gray-green-usaf/raf-aircraft-flat-75%), c368(bs381c/210-sky-flat-75%), c369(bs381c/450-dark-earth-flat-75%)
-* '''RLM colors''':  c36(rlm74-gray-green-semi-gloss), c37(rlm75-gray-violet-semi-gloss), c60(rlm02-gray-semi-gloss), c113(rlm04-yellow-semi-gloss), c115(rlm65-light-blue-semi-gloss), c117(rlm76-light-blue-semi-gloss), c116(rlm66-black-gray-semi-gloss), c119(rlm79-sand-yellow-semi-gloss)
+* '''US Navy/USAF colors''': c307(fs36320-gray-usaf), c308(fs36375-gray), c315(fs16440-gray), c316(fs17875-white-us-navy),  c317(fs36231-us-navy), c352(fs33481-chromate-yellow-primer-usaf/raf), c451(fs34151-zinc-chromate)
+* '''RAF colors''': c361(bs641-dark-green), c362(ocean-gray), c364(bs293-aircraft-gray-green-usaf/raf-aircraft), c368(bs381c/210-sky), c369(bs381c/450-dark-earth)
+* '''RLM colors''':  c36(rlm74-gray-green), c37(rlm75-gray-violet), c60(rlm02-gray), c113(rlm04-yellow), c115(rlm65-light-blue), c117(rlm76-light-blue), c116(rlm66-black-gray), c119(rlm79-sand-yellow)
 |-
 | mig-jimenez-acrylic
 |
@@ -77,8 +77,12 @@
 |-
 | ipp-lacquer
 |
-* '''NATO-colors''': 055(nato-brown), 
-* '''US-tanks''': 061(olive-drab2)
+* 001(super-black-gloss),  002(super-black-semi-gloss), 003(super-black-matt), 004(super-white-gloss), 005(super-white-semi-gloss),  006(super-white-matt), 059(light-sand-matt), 
+* '''NATO-modern-tanks''':  054(nato-green), 055(nato-brown),  056(nato-black), 
+* '''US-WWII-tanks''': 061(olive-drab2)
+* '''USAF-WWII-aircrafts''': 060(olive-drab1)
+* '''USAF-modern-aircrafts''': 062(fs34087-olive-drab-weapon), 063(fs36118-gunship-gray), 064(fs36270-medium-gray), 065(fs36320-dark-ghost-gray),  066(fs36375-light-ghost-gray)
+* '''german-WWII-tanks''':  043(dark-green), 044(german-gray) 045(dark-yellow), 046(red-brown), 
 |-
 | ak-metallic
 |
