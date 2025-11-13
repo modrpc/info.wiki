@@ -343,3 +343,6 @@ do
   echo "$(tail -n + 3 $f)" > $f
 done
 ```
+
+= Logitech K780 Keyboard =
+* scroll lock: Fn + CapsLock
