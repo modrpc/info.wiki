@@ -342,6 +342,8 @@ sudo apt install texlive-xetex
 ```
 * use '''xelatex''' to compile, which will generate PDF
 
+* see ztmp/finance/doc/lang/japanese/jp.tex for example
+
 = virtualbox =
 * scale-mode에서 window-mode로 돌아가려면 Host+C
 ** Host 키는 right-ctrl
