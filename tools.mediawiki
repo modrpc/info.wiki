@@ -329,6 +329,19 @@ sudo apt-get install lcdf-typetools
     \renewcommand{\sfdefault}{Myriad-LF}
 ```
 
+== 한/중/일 문자 ==
+* install xetex
+```
+sudo apt install texlive-xetex
+```
+* add following
+```latex
+\usepackage{xeCJK}
+%\setCJKmainfont{Noto Serif CJK SC}                                             
+\setCJKmainfont{Noto Sans CJK SC}
+```
+* use '''xelatex'' to compile, which will generate PDF
+
 = virtualbox =
 * scale-mode에서 window-mode로 돌아가려면 Host+C
 ** Host 키는 right-ctrl
