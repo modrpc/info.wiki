@@ -340,7 +340,7 @@ sudo apt install texlive-xetex
 %\setCJKmainfont{Noto Serif CJK SC}                                             
 \setCJKmainfont{Noto Sans CJK SC}
 ```
-* use '''xelatex'' to compile, which will generate PDF
+* use '''xelatex''' to compile, which will generate PDF
 
 = virtualbox =
 * scale-mode에서 window-mode로 돌아가려면 Host+C
