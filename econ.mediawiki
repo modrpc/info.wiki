@@ -1,6 +1,8 @@
 {| class="wikitable" style="text-align: right; color: green;"
 |-
-!colspan="2" | us-numbers
+!colspan="2" | us-data
+| fed
+| [[beige-book|https://www.federalreserve.gov/monetarypolicy/publications/beige-book-default.htm]] [[nyfed|https://www.newyorkfed.org/]], 
 |-
 | [[tradingeconomics|https://tradingeconomics.com/]]
 | [[cpi|https://tradingeconomics.com/united-states/consumer-price-index-cpi]] ([[core-cpi|https://tradingeconomics.com/united-states/core-consumer-prices]])
