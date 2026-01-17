@@ -28,7 +28,7 @@
 |  
 |-
 | etc
-| [[BDI (baltic-dry-index)|https://www.investing.com/indices/baltic-dry]]
+| [[bdi (baltic-dry-index)|https://www.investing.com/indices/baltic-dry]]
 |-
 |}
 
