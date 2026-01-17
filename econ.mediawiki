@@ -34,14 +34,6 @@
 | etc
 | [[BDI (baltic-dry-index)|https://www.investing.com/indices/baltic-dry]]
 |-
-!colspan="2" | 경제사이클
-|-
-| a 
-| b
-|- 
-| c
-| d
-|-
 |}
 
 
