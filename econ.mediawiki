@@ -1,5 +1,10 @@
 {| class="wikitable" style="text-align: right; color: green;"
 |-
+!colspan="2" | us-numbers
+|-
+| [[tradingeconomics|https://tradingeconomics.com/]]
+| [[cpi|https://tradingeconomics.com/united-states/consumer-price-index-cpi]] ([[core-cpi|https://tradingeconomics.com/united-states/core-consumer-prices]])
+|-
 !colspan="2" | kr-numbers
 |-
 | [[한은경제통계|http://ecos.bok.or.kr/]]
@@ -7,11 +12,6 @@
 |- 
 | [[KOSIS국가통계포털|https://kosis.kr/index/index.do]]
 | [[주제별통계|https://kosis.kr/statisticsList/statisticsListIndex.do?vwcd=MT_ZTITLE&menuId=M_01_01]], [[기관별통계|https://kosis.kr/statisticsList/statisticsListIndex.do?vwcd=MT_ZTITLE&menuId=M_01_01]]
-|-
-!colspan="2" | us-numbers
-|-
-| [[tradingeconomics|https://tradingeconomics.com/]]
-| [[cpi|https://tradingeconomics.com/united-states/consumer-price-index-cpi]] ([[core-cpi|https://tradingeconomics.com/united-states/core-consumer-prices]])
 |-
 |}
 
