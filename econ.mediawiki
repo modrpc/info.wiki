@@ -3,7 +3,7 @@
 !colspan="2" | us-data
 |-
 | fed
-| [[beige-book|https://www.federalreserve.gov/monetarypolicy/publications/beige-book-default.htm]], <b><ul>[[fomc|https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm]]</ul></b> <b>[[nyfed|https://www.newyorkfed.org/]]</b>, [[fred|https://fred.stlouisfed.org/categories]] ([[m2sl|https://fred.stlouisfed.org/series/M2SL]], [[t10y2y|https://fred.stlouisfed.org/series/T10Y2Y]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]), [[chicagofed|https://www.chicagofed.org/]]
+| [[beige-book|https://www.federalreserve.gov/monetarypolicy/publications/beige-book-default.htm]], <b><ul>[[fomc|https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm]]</ul></b>, <b>[[nyfed|https://www.newyorkfed.org/]]</b>, [[fred|https://fred.stlouisfed.org/categories]] ([[m2sl|https://fred.stlouisfed.org/series/M2SL]], [[t10y2y|https://fred.stlouisfed.org/series/T10Y2Y]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]), [[chicagofed|https://www.chicagofed.org/]]
 |-
 | [[tradingeconomics|https://tradingeconomics.com/]]
 | [[cpi|https://tradingeconomics.com/united-states/consumer-price-index-cpi]] ([[core-cpi|https://tradingeconomics.com/united-states/core-consumer-prices]])
