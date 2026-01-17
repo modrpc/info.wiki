@@ -16,11 +16,7 @@
 | [[KOSIS국가통계포털|https://kosis.kr/index/index.do]]
 | [[주제별통계|https://kosis.kr/statisticsList/statisticsListIndex.do?vwcd=MT_ZTITLE&menuId=M_01_01]], [[기관별통계|https://kosis.kr/statisticsList/statisticsListIndex.do?vwcd=MT_ZTITLE&menuId=M_01_01]]
 |-
-|}
-
-
-{| class="wikitable" style="text-align: right; color: green;"
-!colspan="2"| CLI (Composite Leading Indicator; 경기선행지수)
+!colspan="2"| cli; 경기선행지수
 |-
 | 한국 7개 지표
 | '''[[재고순환지표|]]''' 
