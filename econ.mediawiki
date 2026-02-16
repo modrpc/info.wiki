@@ -9,7 +9,7 @@
 | [[cpi|https://www.bls.gov/cpi/]], [[ppi|https://www.bls.gov/ppi}], [[inflation-history|www.usinflationcalculator.com]]
 |-
 | etc
-| [[tradingeconomics|https://tradingeconomics.com/]] ([[cpi|https://tradingeconomics.com/united-states/consumer-price-index-cpi]] ([[core-cpi|https://tradingeconomics.com/united-states/core-consumer-prices]]), [[central-banking-journal|The International Journal of Central Banking]]
+| [[tradingeconomics|https://tradingeconomics.com/]] ([[cpi|https://tradingeconomics.com/united-states/consumer-price-index-cpi]] ([[core-cpi|https://tradingeconomics.com/united-states/core-consumer-prices]]), [[central-banking-journal|https://www.ijcb.org/]]
 |-
 !colspan="2" | kr-data
 |-
