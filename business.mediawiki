@@ -42,7 +42,7 @@
 | 디자인
 | [[adobe-spark|https://spark.adobe.com/sp/]], [[크몽|https://kmong.com/]], '''[[colors]]''', [[smallpdf|http://www.smallpdf.com]], '''[[pixlr|http://www.pixlr.com]]''', [[bboom(merge-pics)|http://www.bboom.com]], [[flaticon|http://www.flaticon.com]], <u>[[foodpic|http://www.foodpic.com]]</u> 
 |-
-| 구매
-| <u>[[포장]]</u>, [[나비엠알오|https://www.navimro.com/]], [[네모닉|https://nemonicbiz.com/]], [[ULINE-shipping|https://www.uline.com/cls_shipping/]], [[r.s.hughes|https://www.rshughes.com/]]
+| 구매/판매
+| <u>[[포장]]</u>, [[나비엠알오|https://www.navimro.com/]], [[네모닉|https://nemonicbiz.com/]], [[ULINE-shipping|https://www.uline.com/cls_shipping/]], [[r.s.hughes|https://www.rshughes.com/]], <u>[[로젠택배|https://logis.ilogen.com/]]</u>
 |}
 
