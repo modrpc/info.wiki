@@ -8,5 +8,8 @@
 * [[ChatGPT|https://openai.com/blog/chatgpt/]]
 * [[openai-api-docs|https://platform.openai.com/docs/introduction]]
 
+= Algorithms =
+* [[turboquant|https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/]]
+
 = AI art generation =
 * [[https://dreaminfo.tistory.com/1160]]
