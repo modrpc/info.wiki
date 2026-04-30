@@ -217,6 +217,14 @@ WantedBy=multi-user.target
 ```
 
 = Ubuntu =
+== Clutter-cleanup ==
+* To hide home folders from being shown on the Desktop screen:
+```bash
+   mkdir ~/.hidden
+   xdg-user-dirs-update --set DESKTOP "$HOME/.hidden"
+```
+** log-out and log back in
+** This updates ./config/user-dirs.dirs
 == WSL (Windows) ==
 * [[vi/emacs에서 en locale 폰트 사용|https://myskan.tistory.com/95]]
 
