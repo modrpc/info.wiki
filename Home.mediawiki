@@ -24,7 +24,7 @@
 | [[go]], <u>[[python]]</u>, [[lua]], [[erlang/otp/elixir]], [[scala/akka]], [[javascript/node.js]],  [[smlnj/cps]] 
 |-
 | etc
-| [[machine-learning]], [[llvm]], '''[[cuda]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]], <u>[[statistics]]</u>, [[drones]]
+| <u>[[machine-learning]]</u>, [[llvm]], '''[[cuda]]''', [[libffi | http://badlogicgames.com/downloads/libffi.pdf ]], <u>[[statistics]]</u>, [[drones]]
 |-
 !colspan="2" | finance
 |-
