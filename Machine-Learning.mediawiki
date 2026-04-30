@@ -1,16 +1,15 @@
 = Overview =
 * [[wikipedia|https://en.wikipedia.org/wiki/Machine_learning]]
 * [[hugging-face|https://huggingface.co/]]
+* [[chatgpt|https://openai.com/blog/chatgpt/]]
+* [[openai-api-docs|https://platform.openai.com/docs/introduction]]
 
 = TensorFlow =
 * [[TensorFlow|https://www.tensorflow.org/]]
 
-= ChatGPT =
-* [[ChatGPT|https://openai.com/blog/chatgpt/]]
-* [[openai-api-docs|https://platform.openai.com/docs/introduction]]
-
 = Algorithms =
 * [[turboquant|https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/]]
 
-= AI art generation =
-* [[https://dreaminfo.tistory.com/1160]]
+= AI Tools =
+* [[kohya_ss]], [[ComfyUI]], [[scikit-learn]], [[PyTorch]]
+* [[AI art generation|https://dreaminfo.tistory.com/1160]]
