@@ -11,5 +11,5 @@
 * [[turboquant|https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/]]
 
 = AI Tools =
-* [[kohya_ss]], [[ComfyUI]], [[scikit-learn]], [[PyTorch]]
+* [[kohya_ss]], [[ComfyUI|https://wikidocs.net/book/18999]], [[scikit-learn]], [[PyTorch]]
 * [[AI art generation|https://dreaminfo.tistory.com/1160]]
