@@ -6,7 +6,7 @@
 | rowspan="3" | '''1. Loaders'''<br />(데이터 로딩)
 | '''Load Checkpoint''' || ckpt_name || '''Base ROM.''' 사용할 주 모델(두뇌)을 선택합니다. 
 |-
-| '''Load LoRA''' || strength_model || '''Patch/Filter.''' 특정 특징(예: 홍진주)을 입히는 강도입니다. 
+| '''Load LoRA''' || strength_model || '''Patch/Filter.''' 특정 특징(예: 특정인물)을 입히는 강도입니다. 
 |-
 | '''Load Image''' || image || '''Input Signal.''' img2img 작업 시 입력으로 사용할 외부 소스입니다. 
 |-
