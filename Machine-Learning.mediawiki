@@ -1,11 +1,8 @@
 = Overview =
 * [[wikipedia|https://en.wikipedia.org/wiki/Machine_learning]]
-* [[hugging-face|https://huggingface.co/]]
-* [[chatgpt|https://openai.com/blog/chatgpt/]]
-* [[openai-api-docs|https://platform.openai.com/docs/introduction]]
-
-= TensorFlow =
-* [[TensorFlow|https://www.tensorflow.org/]]
+* [[chatgpt|https://openai.com/blog/chatgpt/]], [[openai-api-docs|https://platform.openai.com/docs/introduction]], [[gemini|gemini.google.com]], [[claude|https://www.use.ai]]
+* [[tensorflow|https://www.tensorflow.org/]]
+* [[hugging-face|https://huggingface.co/]], [[chivitai|https://chivitai.com]]
 
 = Algorithms =
 * [[turboquant|https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/]]
