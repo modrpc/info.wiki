@@ -7,7 +7,7 @@
 * [[tensorflow|https://www.tensorflow.org/]]
 
 = AI tools =
-* [[kohya_ss]], [[ComfyUI|https://wikidocs.net/book/18999]], [[scikit-learn]], [[PyTorch]], [[ai-toolkit]]
+* [[kohya_ss]], [[ComfyUI]], [[scikit-learn]], [[PyTorch]], [[ai-toolkit]]
 * [[AI art generation|https://dreaminfo.tistory.com/1160]]
 
 = AI model architectures =
