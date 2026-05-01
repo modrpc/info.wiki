@@ -1,13 +1,12 @@
 = Overview =
-* [[wikipedia|https://en.wikipedia.org/wiki/Machine_learning]]
-* [[chatgpt|https://openai.com/blog/chatgpt/]], [[openai-api-docs|https://platform.openai.com/docs/introduction]], [[gemini|gemini.google.com]], [[claude|https://www.use.ai]]
+* [[wiki|https://en.wikipedia.org/wiki/Machine_learning]], [[chatgpt|https://openai.com/blog/chatgpt/]], [[openai-api-docs|https://platform.openai.com/docs/introduction]], [[gemini|https://gemini.google.com]], [[claude|https://www.use.ai]]
 * [[tensorflow|https://www.tensorflow.org/]]
 * [[hugging-face|https://huggingface.co/]], [[chivitai|https://chivitai.com]]
 
-= Algorithms =
+= AI algorithms =
 * [[turboquant|https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/]]
 
-= AI Tools =
+= AI tools =
 * [[kohya_ss]], [[ComfyUI|https://wikidocs.net/book/18999]], [[scikit-learn]], [[PyTorch]], [[ai-toolkit]]
 * [[AI art generation|https://dreaminfo.tistory.com/1160]]
 
