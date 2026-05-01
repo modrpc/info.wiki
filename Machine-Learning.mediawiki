@@ -3,6 +3,7 @@
 * [[hugging-face|https://huggingface.co/]], [[chivitai|https://chivitai.com]]. [[openart.ai|https://openart.ai/]]
 
 = AI technologies/algorithms =
+* [[ai-basics]]
 * [[turboquant|https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/]]
 * [[tensorflow|https://www.tensorflow.org/]]
 
