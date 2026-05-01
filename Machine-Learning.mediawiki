@@ -11,10 +11,10 @@
 * [[turboquant|https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/]]
 
 = AI Tools =
-* [[kohya_ss]], [[ComfyUI|https://wikidocs.net/book/18999]], [[scikit-learn]], [[PyTorch]]
+* [[kohya_ss]], [[ComfyUI|https://wikidocs.net/book/18999]], [[scikit-learn]], [[PyTorch]], [[ai-toolkit]]
 * [[AI art generation|https://dreaminfo.tistory.com/1160]]
 
-= AI models =
+= AI model architectures =
 {| class="wikitable" style="width: 100%; text-align: left;"
 |+ '''주요 AI 모델 아키텍처 및 특징 비교'''
 |- style="background: #f2f2f2;"
