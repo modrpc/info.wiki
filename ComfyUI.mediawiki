@@ -1,0 +1,38 @@
+{| class="wikitable" style="width: 100%; text-align: left;"
+|+ '''ComfyUI 노드 유형 및 핵심 파라미터 가이드'''
+|- style="background: #f2f2f2;"
+! 분류 !! 노드명 !! 핵심 파라미터 !! 하드웨어적 비유 및 설명
+|-
+| rowspan="3" | '''1. Loaders'''<br />(데이터 로딩)
+| '''Load Checkpoint''' || ckpt_name || '''Base ROM.''' 사용할 주 모델(두뇌)을 선택합니다. 
+|-
+| '''Load LoRA''' || strength_model || '''Patch/Filter.''' 특정 특징(예: 홍진주)을 입히는 강도입니다. 
+|-
+| '''Load Image''' || image || '''Input Signal.''' img2img 작업 시 입력으로 사용할 외부 소스입니다. 
+|-
+| rowspan="3" | '''2. Conditioning'''<br />(제어 신호)
+| '''CLIP Text Encode''' || text (Prompt) || '''Op-code.''' 언어를 기계가 이해하는 텐서(벡터)로 변환합니다. 
+|-
+| '''CLIP Vision''' || image || '''Visual Context.''' 이미지를 가이드라인으로 제공합니다. 
+|-
+| '''ControlNet Apply''' || strength || '''Hardware Constraint.''' 물리적 제약 조건을 강제로 설정합니다. 
+|-
+| rowspan="3" | '''3. Latent'''<br />(공간 설계)
+| '''Empty Latent Image''' || width / height || '''Frame Buffer Size.''' 생성할 이미지의 해상도를 설정합니다. 
+|-
+| '''VAE Encode''' || pixels || '''Encoder.''' 픽셀을 연산 효율이 좋은 잠재 공간으로 압축합니다. 
+|-
+| '''Latent Upscale''' || upscale_method || '''Resizing.''' 잠재 공간 내에서 해상도의 틀을 확장합니다. 
+|-
+| rowspan="3" | '''4. Sampling'''<br />(핵심 연산)
+| rowspan="3" | '''KSampler''' || steps || '''Clock Cycles.''' 노이즈를 정제하는 반복 횟수입니다. 
+|-
+| cfg || '''Signal Gain.''' 설계도(프롬프트)에 맞추는 엄격함입니다. 
+|-
+| denoise || '''Input Overwrite Ratio.''' 입력 데이터를 변형하는 비율(img2img 핵심)입니다. 
+|-
+| rowspan="2" | '''5. VAE'''<br />(출력 및 저장)
+| '''VAE Decode''' || samples || '''DAC (Digital-to-Analog).''' 잠재 데이터를 픽셀로 복원합니다. 
+|-
+| '''Save Image''' || filename_prefix || '''Write to Disk.''' 최종 데이터를 파일로 저장합니다. 
+|}
