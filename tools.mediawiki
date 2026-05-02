@@ -290,7 +290,7 @@ sudo apt-get install lcdf-typetools
 ```  
 * MnSymbol installation
 ```sh
-  wget ftp://ftp.kaist.ac.kr/pub/tex-archive/fonts/mnsymbol.zip
+  wget ftp://ftp.kaist.ac.kr/tex-archive/fonts/mnsymbol.zip
   unzip mnsymbol.zip
   cd mnsymbol/tex
   latex MnSymbol.ins
