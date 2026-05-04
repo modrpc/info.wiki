@@ -6,10 +6,11 @@
 * [[ai-basics]]
 * [[turboquant|https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/]]
 * [[tensorflow|https://www.tensorflow.org/]]
+* [[stable-diffusion|https://jalammar.github.io/illustrated-stable-diffusion/]] ([[github|https://github.com/CompVis/latent-diffusion]])
 
 = AI tools =
 * [[kohya_ss]], [[ComfyUI]], [[scikit-learn]], [[PyTorch]], [[ai-toolkit]]
-* [[AI art generation|https://dreaminfo.tistory.com/1160]]
+* [[ai-art-generation|https://dreaminfo.tistory.com/1160]]
 
 = AI model architectures =
 {| class="wikitable" style="width: 100%; text-align: left;"
