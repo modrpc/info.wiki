@@ -1,6 +1,11 @@
-= NVIDIA =
+= nvidia =
+== overview =
+* [[nvidia-developer|https://developer.nvidia.com/]]
+** [[cuda-docs|https://docs.nvidia.com/cuda/doc/index.html]]
+
 
 == nvidia-rtx-5090 ==
+
 {| class="wikitable" style="width:100%;"
 ! 계층 (Level) !! 구성 요소 (Component) !! 주요 역할 및 역량 (Capability) !! 비유/특징
 |-
