@@ -5,7 +5,16 @@
 
 
 == nvidia-rtx-5090 ==
+* hp-omen-max-45L system
+** ryzen 9 9950x3d (max 5.7ghz boost clock, 16 core, 32 threds, 128mb l3-cache (2nd-gen v-cache))
+*** 
+** kingston-fury 128gb (32gb x 4): ddr5-5200m5/s expo udimm rgb
+** geforce rtx 5090 gddr7 32gb - up to 3352 tops (hp oem)
+** gen4 pcie 4.0 tlc m.2 nvme ssd 4tb
+** b850 chipset
+** 1200w gold 80 modular power supply
 
+* structure\
 {| class="wikitable" style="width:100%;"
 ! 계층 (Level) !! 구성 요소 (Component) !! 주요 역할 및 역량 (Capability) !! 비유/특징
 |-
