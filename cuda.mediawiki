@@ -1,6 +1,34 @@
-= Overview =
+= NVIDIA =
 
-== Basics ==
+== nvidia-rtx-5090 ==
+{| class="wikitable" style="width:100%;"
+! 계층 (Level) !! 구성 요소 (Component) !! 주요 역할 및 역량 (Capability) !! 비유/특징
+|-
+| rowspan="3" | '''Level 1: 시스템 레벨'''(Graphic Card) || '''Blackwell 아키텍처''' || 차세대 GPU 설계도로, AI 연산 효율 및 하드웨어 가속 최적화  || 시스템의 전체 설계도
+|-
+| '''32GB GDDR7 VRAM''' || 대규모 AI 모델(Llama 3.1 70B 등)을 적재하는 초고속 메모리 창고  || 데이터 저장 창고
+|-
+| '''PCIe 5.0 x16 인터페이스''' || 메인보드 및 시스템 RAM과 통신하는 외부 연결 통로 (약 64 GB/s)  || 공장 외부 도로
+|-
+| rowspan="2" | '''Level 2: 데이터 전송'''(Interconnect) || '''메모리 버스 (512-bit)''' || GPU 칩과 VRAM을 직접 잇는 전용 인터페이스 기술  || 전용 고속도로
+|-
+| '''1.79 TB/s 대역폭''' || VRAM의 데이터를 GPU 코어로 초당 1.79TB 속도로 실어 나름  || 초고속 컨베이어 벨트
+|-
+| rowspan="3" | '''Level 3: GPU 다이 내부'''(On-Chip Logic) || '''GPC (Processing Clusters)''' || GPU 내부의 가장 큰 물리적/논리적 블록 단위  || 대형 작업 구역
+|-
+| '''L2 캐시 (L2 Cache)''' || VRAM까지 가지 않고 데이터를 즉시 처리하는 칩 중앙의 임시 저장소  || 코어 옆 간이 보관소
+|-
+| '''SM (Multiprocessors)''' || 수만 개의 코어가 집약되어 실제 연산이 일어나는 핵심 단위  || 핵심 작업반
+|-
+| rowspan="3" | '''Level 4: 연산 코어 레벨'''(Core Unit) || '''5세대 텐서 코어''' || AI 행렬 연산을 전용으로 가속하는 장치  || AI 전용 숙련공
+|-
+| '''Native FP4 지원''' || 4비트 부동소수점 연산을 하드웨어 레벨에서 직접 가속  || 고속 양자화 처리 능력
+|-
+| '''추론 역량 (Capability)''' || Llama 3.1 70B(양자화) 구동 시 초당 8~15자 이상의 속도 구현  || 실시간 대화 가능 속도
+|}
+
+= CUDA =
+== basics ==
 * verify if you have CUDA-capable GPU
 ```bash
   $ lspci | grep -i nvidia
