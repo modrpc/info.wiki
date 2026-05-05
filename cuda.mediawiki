@@ -64,6 +64,18 @@
 |}
 
 = CUDA =
+== blocking vs non-blocking i/o ==
+{| class="wikitable" style="width:100%;"
+! 구분 !! Blocking (cudaMemcpy) !! Non-blocking (cudaMemcpyAsync)
+|-
+| '''CPU 제어권''' || 전송 완료 후 복귀 || 명령 전달 후 즉시 복귀
+|-
+| '''메모리 요구사항''' || 일반 Pageable 메모리 가능 || Pinned Memory 필수 (OS 페이징 방지)
+|-
+| '''병렬성''' || 순차 실행 (I/O 후 연산) || 중첩 가능 (I/O와 연산 동시 수행)
+|-
+| '''구현 난이도''' || 낮음 || 높음 (Stream 및 동기화 관리 필요)
+|}
 == basics ==
 * verify if you have CUDA-capable GPU
 ```bash
