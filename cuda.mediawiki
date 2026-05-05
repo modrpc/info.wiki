@@ -13,6 +13,17 @@
 ** b850 chipset
 ** 1200w gold 80 modular power supply
 
+* cores:
+{| class="wikitable" style="width:100%;"
+! 코어 종류 !! 정식 명칭 !! 주 역할 (Specialty) !! AI/그래픽 활용 예시
+|-
+| '''GPU 코어''' || '''CUDA Cores''' || 범용 연산 (General Purpose)수학적 사칙연산과 논리 연산을 처리하는 기본 단위입니다. || 전통적인 3D 그래픽 렌더링, 물리 엔진 계산, 일반 범용 연산
+|-
+| '''Tensor 코어''' || '''Tensor Cores''' || 행렬 연산 가속 (Deep Learning)AI 모델의 핵심인 거대 행렬 곱셈($A \times B + C$)을 초고속으로 처리합니다. || LLM(Llama 3.1) 추론, 이미지 업스케일링(DLSS), 학습(Fine-tuning)
+|-
+| '''RT 코어''' || '''Ray Tracing Cores''' || 빛 추적 가속 (Visual Realism)빛의 반사, 굴절, 그림자 등 광선 추적 알고리즘을 하드웨어로 계산합니다. || 게임 내 실시간 반사 효과, 고퀄리티 3D 렌더링 시각화
+|}
+
 * structure:
 {| class="wikitable" style="width:100%;"
 ! 계층 (Level) !! 구성 요소 (Component) !! 주요 역할 및 역량 (Capability) !! 비유/특징
