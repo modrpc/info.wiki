@@ -63,7 +63,7 @@
 | '''추론 역량 (Capability)''' || Llama 3.1 70B(양자화) 구동 시 초당 8~15자 이상의 속도 구현  || 실시간 대화 가능 속도
 |}
 
-= CUDA =
+= cuda =
 == blocking vs non-blocking i/o ==
 {| class="wikitable" style="width:100%;"
 ! 구분 !! Blocking (cudaMemcpy) !! Non-blocking (cudaMemcpyAsync)
@@ -77,40 +77,13 @@
 | '''구현 난이도''' || 낮음 || 높음 (Stream 및 동기화 관리 필요)
 |}
 == basics ==
-* verify if you have CUDA-capable GPU
+* lspci
 ```bash
   $ lspci | grep -i nvidia
 ```
-* '''nvidia-smi'''
-```bash
-$ nvidia-smi
-Fri Dec 15 02:27:40 2017       
-+-----------------------------------------------------------------------------+
-| NVIDIA-SMI 375.88                 Driver Version: 375.88                    |
-|-------------------------------+----------------------+----------------------+
-| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
-| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
-|===============================+======================+======================|
-|   0  GeForce GTX 745     Off  | 0000:01:00.0      On |                  N/A |
-| 27%   58C    P8    N/A /  N/A |    631MiB /  4040MiB |     32%      Default |
-+-------------------------------+----------------------+----------------------+
-                                                                               
-+-----------------------------------------------------------------------------+
-| Processes:                                                       GPU Memory |
-|  GPU       PID  Type  Process name                               Usage      |
-|=============================================================================|
-|    0      1788    G   /usr/lib/xorg/Xorg                             312MiB |
-|    0      3495    G   compiz                                         163MiB |
-|    0      4384    G   ...el-token=110D4BD24CB7A4C31736EA85BC0837EB   150MiB |
-|    0     10622    G   /opt/firefox/firefox                             1MiB |
-|    0     14229    G   /opt/firefox/firefox                             1MiB |
-+-----------------------------------------------------------------------------+
-```
-
-== Installation directory ==
-* /usr/local/cuda-10.1
-
-== Misc ==
+* nvidia-smi
+  $ nvidia-smi
+* deviceQuery
 * ~/work/code/cuda/local에서 deviceQuery 수행
 ```
 deviceQuery Starting...
