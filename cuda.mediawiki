@@ -2,7 +2,7 @@
 == overview ==
 * [[nvidia-developer|https://developer.nvidia.com/]] ([[cuda-docs|https://docs.nvidia.com/cuda/doc/index.html]]), <u>[[nvidia-research-papers|https://research.nvidia.com/publications]]</u>
 * [[cuda-programming-guide|https://docs.nvidia.com/cuda/cuda-programming-guide/]]
-* [[gpudirect-storage-https://docs.nvidia.com/gpudirect-storage/design-guide/index.html]]
+* [[gpudirect-storage|https://docs.nvidia.com/gpudirect-storage/design-guide/index.html]]: nvme-ssd<->gpu without cpu intervention
 * [[how-to-overlap-data-transfer|https://developer.nvidia.com/blog/how-overlap-data-transfers-cuda-cc/]]
 * [[flash-attention|https://arxiv.org/abs/2205.14135]]
 
