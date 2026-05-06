@@ -99,7 +99,7 @@ make -j$(nproc)
 cd Samples/1_Utilities/deviceQuery
 ./deviceQuery
 ```
-** results:
+* rtx 5090 results:
 ```
 ./deviceQuery Starting...
 
