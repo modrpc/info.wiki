@@ -2,6 +2,7 @@
 == overview ==
 * [[nvidia-developer|https://developer.nvidia.com/]] ([[cuda-docs|https://docs.nvidia.com/cuda/doc/index.html]])
 * <u>[[nvidia-research-papers|https://research.nvidia.com/publications]]</u>
+* [[cuda-programming-guide|https://docs.nvidia.com/cuda/cuda-programming-guide/]]
 
 
 == nvidia-rtx-5090 ==
