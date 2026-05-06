@@ -1,8 +1,7 @@
 = nvidia =
 == overview ==
-* [[nvidia-developer|https://developer.nvidia.com/]]
-** [[cuda-docs|https://docs.nvidia.com/cuda/doc/index.html]]
-* [[nvidia-research-papers|https://research.nvidia.com/publications]]
+* [[nvidia-developer|https://developer.nvidia.com/]] ([[cuda-docs|https://docs.nvidia.com/cuda/doc/index.html]])
+* <u>[[nvidia-research-papers|https://research.nvidia.com/publications]]</u>
 
 
 == nvidia-rtx-5090 ==
