@@ -153,7 +153,7 @@ deviceQuery, CUDA Driver = CUDART, CUDA Driver Version = 13.2, CUDA Runtime Vers
 Result = PASS
 ```
 
-= CUDA on WSL-2 =
+== cuda on wsl-2 ==
 * download installer for Linux WSL-Ubuntu 2.0 x86_64
 ```
 wget https://developer.download.nvidia.com/compute/cuda/repos/wsl-ubuntu/x86_64/cuda-wsl-ubuntu.pin
