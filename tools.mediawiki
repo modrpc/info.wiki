@@ -116,6 +116,15 @@ wget ftp://ftp.adobe.com/pub/adobe/reader/unix/9.x/9.5.5/enu/AdbeRdr9.5.5-1_i386
   for i in {1..10}; do echo -n "This is a test in loop $i "; date ; sleep 5; done
 ```
 
+== processes ==
+* <code>/proc/pid</code>: shows full command for the given process
+* <code>cat /proc/11688/cmdline | tr '\0' ' '</code>: shows the full command without truncation (due to limited column)
+* <code>pstree -ahs 11688</code>: shows process tree
+
+== nvidia-smi ==
+* <code>nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv</code>: shows full command for each nvidia gpu processes
+
+
 == /proc file system ==
 * <code>/proc/pid</code>
 
