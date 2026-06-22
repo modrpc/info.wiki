@@ -10,7 +10,7 @@
 * [[stable-diffusion|https://jalammar.github.io/illustrated-stable-diffusion/]] ([[github|https://github.com/CompVis/latent-diffusion]])
 
 = AI tools =
-* [[kohya_ss]], [[ComfyUI]], [[scikit-learn]], [[PyTorch]], [[ai-toolkit]], [[llama.cpp|https://github.com/ggml-org/llama.cpp]]
+* [[kohya_ss]], [[ComfyUI]], [[scikit-learn]], [[PyTorch]], [[ai-toolkit|https://github.com/ostris/ai-toolkit]], [[llama.cpp|https://github.com/ggml-org/llama.cpp]]
 * [[ai-art-generation|https://dreaminfo.tistory.com/1160]]
 
 = AI model architectures =
