@@ -2,7 +2,7 @@
 |-
 !colspan="2" | us-data
 |-
-| federal-reseerve 
+| fed 
 | [[fed|https://www.federalreserve.gov/]] (<u>[[beige-book|https://www.federalreserve.gov/monetarypolicy/publications/beige-book-default.htm]]</u>, <u>[[fomc|https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm]]</u>, [[h8|https://www.federalreserve.gov/releases/h8/current/default.htm]]), <b>[[nyfed|https://www.newyorkfed.org/]]</b>, [[fred|https://fred.stlouisfed.org/categories]] ([[m2sl|https://fred.stlouisfed.org/series/M2SL]], [[t10y2y|https://fred.stlouisfed.org/series/T10Y2Y]], [[t10y3m|https://fred.stlouisfed.org/series/T10Y3M]]), [[chicagofed|https://www.chicagofed.org/]], [[philadelphiafed|https://www.philadelphiafed.org/]]
 |-
 | bls/inflation
@@ -13,8 +13,8 @@
 |-
 !colspan="2" | kr-data
 |-
-| [[한은경제통계|http://ecos.bok.or.kr/]]
-| [[100대지표|https://ecos.bok.or.kr/#/StatisticsByTheme/KoreanStat100]], <u>[[금통위의사록|https://www.bok.or.kr/portal/bbs/P0000093/list.do?menuNo=200789]]</u>
+| 한국경제
+| [[채권/외환|https://news.einfomax.co.kr/news/articleList.html?page=1&total=182724&sc_section_code=S1N16&sc_sub_section_code=&sc_serial_code=&sc_area=&sc_level=&sc_article_type=&sc_view_level=&sc_sdate=&sc_edate=&sc_serial_number=&sc_word=&box_idxno=&sc_multi_code=&sc_is_image=&sc_is_movie=&sc_user_name=&sc_order_by=E]], [[한은경제통계|http://ecos.bok.or.kr/]], [[100대지표|https://ecos.bok.or.kr/#/StatisticsByTheme/KoreanStat100]], <u>[[금통위의사록|https://www.bok.or.kr/portal/bbs/P0000093/list.do?menuNo=200789]]</u>
 |- 
 | [[KOSIS국가통계포털|https://kosis.kr/index/index.do]]
 | [[주제별통계|https://kosis.kr/statisticsList/statisticsListIndex.do?vwcd=MT_ZTITLE&menuId=M_01_01]], [[기관별통계|https://kosis.kr/statisticsList/statisticsListIndex.do?vwcd=MT_ZTITLE&menuId=M_01_01]]
