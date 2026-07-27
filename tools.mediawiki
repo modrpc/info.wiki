@@ -28,6 +28,12 @@
 
 == Git ==
 * [[http://eagain.net/articles/git-for-computer-scientists/]]
+* linut setting:
+```
+  git config --global user.name "Cheoljoo Jeong"
+  git config --global user.email "cjeongkr@gmail.com"
+  git config --global init.defaultBranch main
+```
 * '''[[https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud|bit bucket intro ]]: great'''
 ** '''[[GIT SUMMARY]]'''
 ** [[git-book|https://git-scm.com/book/en/v2]]
