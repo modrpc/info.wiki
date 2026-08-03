@@ -18,7 +18,7 @@
 | [[xtensa]], [[arm]], [[embedded-linux]], <u>[[IoT|platforms]]</u>, <u>[[maker]]</u> ([[beacon]], [[modpy]]) 
 |-
 |  [[soc-design]] 
-|  '''[[digital-systems]]''' , [[systemc]], [[tlm]], [[uvm]], [[systemverilog]], [[deepchip|http://www.deepchip.com/]]
+|  '''[[digital-systems]]''', [[risc-v]], [[systemc]], [[tlm]], [[uvm]], [[systemverilog]], [[deepchip|http://www.deepchip.com/]]
 |-
 | languages
 | [[go]], <u>[[python]]</u>, [[lua]], [[erlang/otp/elixir]], [[scala/akka]], [[javascript/node.js]],  [[smlnj/cps]] 
