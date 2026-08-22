@@ -23,7 +23,7 @@ New-NetFirewallRule -DisplayName "Tailscale WSL SSH Allow" -Direction Inbound -A
 ```
 -WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\Users\cjeon\OneDrive\Documents\A0 KR\B3 시스템\scripts\wsl-ssh-start.txt"
 ```
-== Terminal Fonts ==
+== terminal fonts ==
 * use "Cascadia Mono", size 12
 
 = Coding Skills =
