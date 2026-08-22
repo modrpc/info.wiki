@@ -1,18 +1,12 @@
 = overview =
-* [[wiki|https://en.wikipedia.org/wiki/Machine_learning]], [[chatgpt|https://openai.com/blog/chatgpt/]], [[openai-api-docs|https://platform.openai.com/docs/introduction]], [[gemini|https://gemini.google.com]], [[claude|https://www.use.ai]]
-* [[hugging-face|https://huggingface.co/]], [[chivitai|https://chivitai.com]]. [[openart.ai|https://openart.ai/]]
-* [[gwern-essays|https://gwern.net/?utm_source=chatgpt.com]]
+* [[wiki|https://en.wikipedia.org/wiki/Machine_learning]], [[chatgpt|https://openai.com/blog/chatgpt/]], [[openai-api-docs|https://platform.openai.com/docs/introduction]], [[gemini|https://gemini.google.com]], [[claude|https://www.use.ai]], <u>[[hugging-face|https://huggingface.co/]]</u>, [[chivitai|https://chivitai.com]]. [[openart.ai|https://openart.ai/]], [[gwern-essays|https://gwern.net/?utm_source=chatgpt.com]]
 
 = AI technologies/algorithms =
-* [[ai-basics]]
-* [[turboquant|https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/]]
-* [[tensorflow|https://www.tensorflow.org/]]
-* [[stable-diffusion|https://jalammar.github.io/illustrated-stable-diffusion/]] ([[github|https://github.com/CompVis/latent-diffusion]])
+* [[ai-basics]], [[turboquant|https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/]], [[tensorflow|https://www.tensorflow.org/]], [[stable-diffusion|https://jalammar.github.io/illustrated-stable-diffusion/]] ([[github|https://github.com/CompVis/latent-diffusion]])
+* <u>[[diffusion/flow 기반 이미지 생성]]</u>
 
 = AI tools =
-* [[kohya_ss]], [[ComfyUI]], [[scikit-learn]], [[PyTorch]], [[ai-toolkit|https://github.com/ostris/ai-toolkit]], [[llama.cpp|https://github.com/ggml-org/llama.cpp]]
-* [[ai-art-generation|https://dreaminfo.tistory.com/1160]]
-* <u>[[deep-learning-basics]]</u>
+* [[kohya_ss]], [[ComfyUI]], [[scikit-learn]], [[PyTorch]], [[ai-toolkit|https://github.com/ostris/ai-toolkit]], [[llama.cpp|https://github.com/ggml-org/llama.cpp]], [[ai-art-generation|https://dreaminfo.tistory.com/1160]]
 
 = AI model architectures =
 {| class="wikitable" style="width: 100%; text-align: left;"
