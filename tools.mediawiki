@@ -3,7 +3,25 @@
 * windows-x: pops up system menu
 * ctrl-capslock swap: see onedrive/amazondrive/tools/swap.reg
 * remove gallery from win11 explore: [[web|https://www.top-password.com/blog/remove-gallery-from-windows-11-file-explorer/#:~:text=How%20do%20I%20remove%20the,4e20%2D9aa6%2Dedcd0212c87c%7D%20.]]:
-
+* ssh server 깔기
+** c:\Users\cjeong\.wslconfig
+```
+[wsl2]
+networkingMode=mirrored
+autoProxy=true
+```
+** run powershell with admin role
+```
+New-NetFirewallRule -DisplayName "Tailscale WSL SSH Allow" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 22
+```
+** add task in windows "Task Scheduler"
+*** name: wsl-ssh-autostart
+*** trigger: 컴퓨터 시작시 선택
+*** program: powershell.exe
+*** parameter: 
+```
+-WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\Users\cjeon\OneDrive\Documents\A0 KR\B3 시스템\scripts\wsl-ssh-start.txt"
+```
 == Terminal Fonts ==
 * use "Cascadia Mono", size 12
 
