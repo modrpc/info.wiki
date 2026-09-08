@@ -1,4 +1,11 @@
-= Microsoft Windows =
+= hostnames =
+'''
+plato erdos polya gauss boole
+zeus hades theseus athena apollo atlas pandora
+medusa naxos homer kronos aegis uranos gaia eros  
+'''
+ 
+= microsoft windows =
 == basics ==
 * ctrl-shift-esc: open '''task manager'''
 * windows-x: pops up system menu
